@@ -39,6 +39,7 @@ export function SidebarLayout({
 
   useEffect(() => {
     setIsCollapsed(defaultCollapsed);
+    setMobileMenuOpen(false);
   }, [defaultCollapsed, location.pathname]);
 
   // Scroll reset
@@ -57,7 +58,7 @@ export function SidebarLayout({
 
   return (
     <div className={`bg-kapwa-bg-surface min-h-screen ${className}`}>
-      <div className='container mx-auto py-6 sm:px-4 md:py-8'>
+      <div className='container mx-auto px-4 py-6 md:py-8'>
         {/* HEADER LOGIC: Custom Node OR Default ModuleHeader */}
         {headerNode ? (
           <div className='mb-8'>{headerNode}</div>
@@ -107,16 +108,16 @@ export function SidebarLayout({
           <aside
             className={cn(
               'shrink-0',
-              mobileMenuOpen ? 'block' : 'hidden',
-              'md:sticky md:top-[6rem] md:block md:self-start',
-              'transition-all duration-500 ease-[cubic-bezier(0.4,0,0.2,1)]',
-              'overflow-hidden',
+              mobileMenuOpen ? 'mb-4 block' : 'hidden',
+              'md:sticky md:top-[8.25rem] md:mb-0 md:block md:max-h-[calc(100vh-9rem)] md:self-start md:overflow-y-auto md:overscroll-contain',
+              'transition-[width,margin,opacity] duration-300 ease-[cubic-bezier(0.4,0,0.2,1)]',
+              'overflow-x-hidden',
               collapsible && isCollapsed
                 ? 'md:mr-12 md:w-0 md:opacity-0'
                 : 'md:mr-8 md:w-64 md:opacity-100 lg:w-72'
             )}
           >
-            <div className='w-64 lg:w-72'>
+            <div className='w-full md:w-64 lg:w-72'>
               {collapsible && (
                 <div className='mb-2 hidden justify-end md:flex'>
                   <button
@@ -132,7 +133,7 @@ export function SidebarLayout({
           </aside>
 
           {/* Main Content */}
-          <main className='min-w-0 flex-1 transition-all duration-500 ease-in-out'>
+          <main className='min-w-0 flex-1'>
             <div
               id='layout-content'
               className='border-kapwa-border-weak bg-kapwa-bg-surface min-h-[50vh] rounded-2xl border p-4 shadow-sm md:p-8'

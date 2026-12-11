@@ -41,6 +41,7 @@ functions/wrangler.toml
 functions/.wrangler
 .wrangler/
 wrangler.toml
+.vercel
 
 # Dev
 .cursor/*

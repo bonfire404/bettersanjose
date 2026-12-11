@@ -122,27 +122,27 @@ const Ticker: FC = () => {
   if (!currentRate) return null;
 
   return (
-    <div className='bg-kapwa-blue-950 py-1.5'>
-      <div className='container flex justify-end px-4 mx-auto'>
-        <div className='flex justify-end items-center'>
+    <div className='bg-kapwa-blue-950 py-1.5 text-white'>
+      <div className='container mx-auto flex items-center justify-between gap-2 px-4 sm:justify-end sm:gap-4'>
+        <div className='flex w-full items-center justify-between gap-3 sm:w-auto sm:justify-end sm:gap-4'>
           {/* Forex ticker */}
-          <div className='overflow-hidden flex-1 pr-4'>
-            <div className='flex relative items-center h-6'>
+          <div className='overflow-hidden pr-2 sm:pr-4'>
+            <div className='relative flex h-6 items-center'>
               <div
-                className={`flex items-center transition-all duration-200 ${
+                className={`flex items-center transition-[opacity,transform] duration-200 will-change-[opacity,transform] ${
                   isAnimating
-                    ? 'opacity-0 translate-y-2'
-                    : 'opacity-100 translate-y-0'
+                    ? 'translate-y-2 opacity-0'
+                    : 'translate-y-0 opacity-100'
                 }`}
               >
-                <div className='inline-flex items-center space-x-1'>
-                  <span className='opacity-80 text-kapwa-yellow-500'>
+                <div className='inline-flex items-center space-x-1 whitespace-nowrap'>
+                  <span className='text-kapwa-yellow-400'>
                     {getCurrencyIcon(currentRate.code)}
                   </span>
-                  <span className='text-kapwa-text-inverse kapwa-body-xs-default kapwa-body-xs-strong'>
+                  <span className='kapwa-body-xs-default kapwa-body-xs-strong text-white'>
                     {currentRate.code}
                   </span>
-                  <span className='opacity-90 text-kapwa-text-inverse kapwa-body-xs-default'>
+                  <span className='kapwa-body-xs-default text-white/90 tabular-nums'>
                     ₱{currentRate.rate.toFixed(2)}
                   </span>
                 </div>
@@ -151,17 +151,17 @@ const Ticker: FC = () => {
           </div>
 
           {/* Weather information */}
-          <div className='flex items-center pl-4 space-x-6 border-l border-kapwa-border-inverse'>
+          <div className='flex items-center gap-3 border-l border-white/20 pl-3 sm:gap-6 sm:pl-4'>
             {weatherLoading ? (
-              <div className='flex items-center space-x-2'>
-                <LoaderIcon className='w-3 h-3 opacity-80 animate-spin text-kapwa-text-inverse' />
-                <span className='opacity-80 text-kapwa-text-inverse kapwa-body-xs-default'>
+              <div className='flex items-center space-x-2 whitespace-nowrap'>
+                <LoaderIcon className='h-3 w-3 animate-spin text-white/80' />
+                <span className='kapwa-body-xs-default text-white/80'>
                   Loading weather...
                 </span>
               </div>
             ) : weatherError ? (
-              <div className='flex items-center space-x-2'>
-                <span className='opacity-80 text-kapwa-text-inverse kapwa-body-xs-default'>
+              <div className='flex items-center space-x-2 whitespace-nowrap'>
+                <span className='kapwa-body-xs-default text-white/80'>
                   Weather unavailable
                 </span>
               </div>
@@ -169,12 +169,12 @@ const Ticker: FC = () => {
               weatherData.slice(0, 4).map(data => (
                 <div
                   key={data.location}
-                  className='flex flex-col justify-center items-center space-x-0 uppercase sm:flex-row sm:space-x-2'
+                  className='flex items-center gap-1.5 whitespace-nowrap uppercase'
                 >
-                  <span className='opacity-90 text-kapwa-text-inverse kapwa-body-xs-default kapwa-body-xs-strong'>
+                  <span className='kapwa-body-xs-default kapwa-body-xs-strong text-white/90'>
                     {data.location}
                   </span>
-                  <span className='text-kapwa-text-inverse kapwa-body-xs-default'>
+                  <span className='kapwa-body-xs-default text-white tabular-nums'>
                     {data.temperature}°C
                   </span>
                 </div>

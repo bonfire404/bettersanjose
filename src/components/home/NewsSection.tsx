@@ -22,7 +22,7 @@ const NewsSection: FC = () => {
   );
 
   return (
-    <section className='bg-kapwa-bg-surface py-12'>
+    <section className='border-kapwa-border-weak bg-kapwa-bg-surface border-t py-10 md:py-16'>
       <div className='container mx-auto px-4'>
         <div className='mb-8 flex flex-col md:flex-row md:items-center justify-between gap-4'>
           <div>

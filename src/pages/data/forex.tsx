@@ -1,6 +1,14 @@
 import { ComponentType, FC, useEffect, useState } from 'react';
 
-import * as LucideIcons from 'lucide-react';
+import {
+  DollarSign,
+  Euro,
+  JapaneseYen,
+  PoundSterling,
+  Search,
+  SearchX,
+  X,
+} from 'lucide-react';
 import {
   CartesianGrid,
   Legend,
@@ -28,16 +36,18 @@ const ForexPage: FC = () => {
   const [phpAmount, setPhpAmount] = useState<string>('1000');
 
   // Function to get currency icon
+  const currencyIcons: Record<string, ComponentType<{ className?: string }>> = {
+    DollarSign,
+    JapaneseYen,
+    Euro,
+    PoundSterling,
+  };
+
   const getCurrencyIcon = (code: string, size = 'h-6 w-6') => {
     const iconName = getCurrencyIconName(code);
     if (!iconName) return null;
 
-    const Icon = (
-      LucideIcons as unknown as Record<
-        string,
-        ComponentType<{ className?: string }>
-      >
-    )[iconName];
+    const Icon = currencyIcons[iconName];
     return Icon ? <Icon className={size} /> : null;
   };
 
@@ -210,13 +220,13 @@ const ForexPage: FC = () => {
                       onClick={() => setIsSearchOpen(true)}
                       className='text-kapwa-text-disabled hover:bg-kapwa-bg-hover hover:text-kapwa-text-support rounded-md p-2 transition-colors'
                     >
-                      <LucideIcons.Search className='h-5 w-5' />
+                      <Search className='h-5 w-5' />
                     </button>
                   </div>
                 ) : (
                   <div className='relative'>
                     <div className='pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3'>
-                      <LucideIcons.Search className='text-kapwa-text-disabled h-5 w-5' />
+                      <Search className='text-kapwa-text-disabled h-5 w-5' />
                     </div>
                     <input
                       type='text'
@@ -239,7 +249,7 @@ const ForexPage: FC = () => {
                         }}
                         className='hover:text-kapwa-text-support text-kapwa-text-disabled'
                       >
-                        <LucideIcons.X className='h-4 w-4' />
+                        <X className='h-4 w-4' />
                       </button>
                     </div>
                   </div>
@@ -277,7 +287,7 @@ const ForexPage: FC = () => {
                   </div>
                 ) : (
                   <div className='flex h-full flex-col items-center justify-center pt-8 text-center'>
-                    <LucideIcons.SearchX className='text-kapwa-text-disabled mb-4 h-12 w-12' />
+                    <SearchX className='text-kapwa-text-disabled mb-4 h-12 w-12' />
                     <h3 className='text-kapwa-text-support mb-2 text-lg font-medium'>
                       No currencies found
                     </h3>

@@ -39,7 +39,7 @@ const SearchInput = ({
   };
 
   return (
-    <div className={cn('relative w-full', className)}>
+    <div className={cn('relative w-full rounded-xl', className)}>
       <div className='pointer-events-none absolute inset-y-0 left-0 flex items-center pl-4'>
         {icon}
       </div>
@@ -48,9 +48,9 @@ const SearchInput = ({
         value={value}
         onChange={e => onChangeValue(e.target.value)}
         className={cn(
-          'border-kapwa-border-weak bg-kapwa-bg-surface/50 w-full rounded-xl border transition-all duration-200',
+          'border-kapwa-border-weak bg-kapwa-bg-surface/95 w-full rounded-xl border shadow-xs transition-[border-color,box-shadow,background-color] duration-200',
           'text-kapwa-text-strong placeholder:text-kapwa-text-disabled',
-          'focus:border-kapwa-border-brand focus:ring-kapwa-border-brand/5 focus:bg-kapwa-bg-surface outline-none focus:ring-4',
+          'focus:border-kapwa-border-brand focus:ring-kapwa-border-brand/15 focus:bg-kapwa-bg-surface outline-none focus:ring-4',
           sizes[size],
           'pl-11',
           clearable && value ? 'pr-10' : 'pr-4'

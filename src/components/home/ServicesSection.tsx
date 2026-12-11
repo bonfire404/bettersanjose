@@ -2,7 +2,7 @@ import { FC, useMemo } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import * as LucideIcons from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent, CardGrid } from '@/components/ui/Card';
@@ -38,9 +38,9 @@ const ServicesSection: FC = () => {
   const displayedCategories = categoriesWithCount.slice(0, 8);
 
   return (
-    <section className='bg-kapwa-bg-surface py-12'>
+    <section className='bg-kapwa-bg-surface py-10 md:py-16'>
       <div className='container mx-auto px-4'>
-        <div className='mb-12 text-center'>
+        <div className='mb-8 text-center md:mb-12'>
           <h2 className='text-kapwa-text-strong mb-4 kapwa-heading-lg font-bold'>
             {t('services.governmentServices')}
           </h2>
@@ -77,7 +77,7 @@ const ServicesSection: FC = () => {
 
                     <div className='text-kapwa-text-link group-hover:text-kapwa-text-link-hover flex items-center text-sm font-medium group-hover:underline'>
                       View Services
-                      <LucideIcons.ArrowRight className='ml-1 h-4 w-4 transition-transform group-hover:translate-x-1' />
+                      <ArrowRight className='ml-1 h-4 w-4 transition-transform group-hover:translate-x-1' />
                     </div>
                   </CardContent>
                 </Card>

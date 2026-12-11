@@ -37,14 +37,16 @@ export const Footer: FC = () => {
 
   return (
     <footer className='bg-kapwa-bg-surface-bold selection:bg-primary-500 text-kapwa-text-inverse selection:text-kapwa-text-inverse'>
-      <div className='container px-4 pt-16 pb-12 mx-auto'>
-        <div className='grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6'>
+      <div className='container mx-auto px-4 pt-12 pb-10 md:pt-16 md:pb-12'>
+        <div className='grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6'>
           {/* Brand Column */}
-          <div className='col-span-2 space-y-6 md:col-span-3 lg:col-span-2'>
+          <div className='col-span-1 space-y-5 sm:col-span-2 md:col-span-3 lg:col-span-2'>
             <div className='flex flex-col space-y-2'>
               <img
                 src={config.portal.logoWhitePath}
                 alt={config.portal.name}
+                loading='lazy'
+                decoding='async'
                 className='h-10 w-auto max-w-[220px] object-contain object-left md:h-12'
               />
               <div className='text-[10px] font-bold tracking-widest text-kapwa-text-disabled uppercase'>
@@ -85,14 +87,14 @@ export const Footer: FC = () => {
                         href={link.href}
                         target='_blank'
                         rel='noreferrer'
-                        className='flex gap-1 items-center text-sm transition-colors hover:text-kapwa-text-link-hover text-kapwa-text-support'
+                        className='flex items-center gap-1 text-sm text-kapwa-gray-300 transition-colors hover:text-white'
                       >
                         {link.label}
                       </a>
                     ) : (
                       <Link
                         to={link.href}
-                        className='text-sm transition-colors hover:text-kapwa-text-link-hover text-kapwa-text-support'
+                        className='text-sm text-kapwa-gray-300 transition-colors hover:text-white'
                       >
                         {link.label}
                       </Link>
@@ -105,11 +107,11 @@ export const Footer: FC = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className='flex flex-col gap-6 justify-between items-center pt-8 mt-16 border-t border-kapwa-border-strong md:flex-row'>
+        <div className='mt-12 flex flex-col items-center justify-between gap-4 border-t border-white/15 pt-8 text-center md:mt-16 md:flex-row md:text-left'>
           <p className='text-[10px] font-bold tracking-widest text-kapwa-text-disabled uppercase'>
             {t('footer.copyright')}
           </p>
-          <div className='flex gap-6'>
+          <div className='flex flex-wrap items-center justify-center gap-4 sm:gap-6'>
             <a
               href='https://bonfire.base69.studio'
               target='_blank'

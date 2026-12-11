@@ -7,51 +7,13 @@
 
 :root {
   --font-kapwa-sans:
-    'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
-    sans-serif;
+    'Figtree', 'Inter', ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, sans-serif;
   --font-kapwa-mono:
     'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-@layer base {
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
-    border-color: var(--color-border-kapwa-border-weak, currentcolor);
-  }
-}
-
-/* --- LEAFLET MAP OVERRIDES --- */
-.leaflet-popup-content-wrapper {
-  border-radius: 12px !important;
-  box-shadow:
-    0 10px 15px -3px rgba(0, 0, 0, 0.1),
-    0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
-}
-
-.leaflet-popup-content {
-  margin: 0 !important;
-  line-height: 1.5 !important;
-  font-family: var(--font-sans) !important;
-  font-size: 14px !important;
-  color: var(--color-text-kapwa-text-support) !important;
-  padding: 16px;
-  min-width: 280px;
-}
-
-.leaflet-popup-tip {
-  background: white !important;
-  box-shadow: none !important;
-}
-
-.leaflet-popup-close-button {
-  color: var(--color-text-kapwa-text-disabled) !important;
-  padding: 8px !important;
-}
-
-/* --- SAN JOSE DE BUENAVISTA GREEN THEME OVERRIDES & ANIMATIONS --- */
+/* --- SAN JOSE DE BUENAVISTA GREEN THEME OVERRIDES & KAPWA SEMANTIC TOKENS --- */
 @theme {
   /* Official San Jose de Buenavista Emerald/Forest Green Brand Tokens */
   --color-kapwa-brand-50: #ecfdf5;
@@ -65,6 +27,106 @@
   --color-kapwa-brand-800: #065f46;
   --color-kapwa-brand-900: #064e3b;
   --color-kapwa-brand-950: #022c22;
+
+  /* Register Kapwa semantic tokens for Tailwind v4 utility generation */
+  --color-kapwa-text-strong: var(--color-kapwa-gray-950);
+  --color-kapwa-text-default: var(--color-kapwa-gray-900);
+  --color-kapwa-text-support: var(--color-kapwa-gray-700);
+  --color-kapwa-text-weak: var(--color-kapwa-gray-600);
+  --color-kapwa-text-disabled: var(--color-kapwa-gray-500);
+  --color-kapwa-text-on-disabled: var(--color-kapwa-gray-600);
+  --color-kapwa-text-inverse: var(--color-kapwa-neutral-50);
+  --color-kapwa-text-inverse-strong: #ffffff;
+  --color-kapwa-text-inverse-subtle: var(--color-kapwa-gray-400);
+  --color-kapwa-text-link: var(--color-kapwa-brand-600);
+  --color-kapwa-text-link-hover: var(--color-kapwa-brand-700);
+  --color-kapwa-text-link-visited: var(--color-kapwa-brand-800);
+  --color-kapwa-text-brand: var(--color-kapwa-brand-600);
+  --color-kapwa-text-brand-600: var(--color-kapwa-brand-600);
+  --color-kapwa-text-brand-bold: var(--color-kapwa-brand-950);
+  --color-kapwa-text-success: var(--color-kapwa-green-600);
+  --color-kapwa-text-danger: var(--color-kapwa-red-600);
+  --color-kapwa-text-warning: var(--color-kapwa-orange-600);
+  --color-kapwa-text-info: var(--color-kapwa-blue-600);
+  --color-kapwa-text-accent-purple: var(--color-kapwa-purple-700);
+  --color-kapwa-text-accent-green: var(--color-kapwa-green-700);
+  --color-kapwa-text-accent-red: var(--color-kapwa-red-700);
+  --color-kapwa-text-accent-orange: var(--color-kapwa-orange-700);
+  --color-kapwa-text-accent-yellow: var(--color-kapwa-yellow-700);
+  --color-kapwa-text-accent-blue: var(--color-kapwa-blue-700);
+
+  --color-kapwa-bg-surface: #ffffff;
+  --color-kapwa-bg-surface-raised: var(--color-kapwa-gray-50);
+  --color-kapwa-bg-subtle: var(--color-kapwa-gray-50);
+  --color-kapwa-bg-surface-brand: var(--color-kapwa-brand-100);
+  --color-kapwa-bg-surface-brand-weak: var(--color-kapwa-brand-50);
+  --color-kapwa-bg-surface-brand-active: var(--color-kapwa-brand-50);
+  --color-kapwa-bg-surface-bold: var(--color-kapwa-gray-950);
+  --color-kapwa-bg-surface-adaptive: var(--color-kapwa-neutral-100);
+  --color-kapwa-bg-hover: var(--color-kapwa-gray-100);
+  --color-kapwa-bg-hover-weak: var(--color-kapwa-gray-50);
+  --color-kapwa-bg-selected: var(--color-kapwa-brand-50);
+  --color-kapwa-bg-active: var(--color-kapwa-gray-200);
+  --color-kapwa-bg-disabled: var(--color-kapwa-gray-200);
+  --color-kapwa-bg-focus: var(--color-kapwa-yellow-500);
+
+  --color-kapwa-bg-gray-default: var(--color-kapwa-gray-50);
+  --color-kapwa-bg-gray-hover: var(--color-kapwa-gray-100);
+  --color-kapwa-bg-gray-active: var(--color-kapwa-gray-200);
+  --color-kapwa-bg-gray-disabled: var(--color-kapwa-gray-300);
+
+  --color-kapwa-bg-brand-default: var(--color-kapwa-brand-600);
+  --color-kapwa-bg-brand-hover: var(--color-kapwa-brand-700);
+  --color-kapwa-bg-brand-active: var(--color-kapwa-brand-800);
+  --color-kapwa-bg-brand-weak: var(--color-kapwa-brand-50);
+
+  --color-kapwa-bg-info-default: var(--color-kapwa-blue-600);
+  --color-kapwa-bg-info-hover: var(--color-kapwa-blue-700);
+  --color-kapwa-bg-info-active: var(--color-kapwa-blue-800);
+  --color-kapwa-bg-info-weak: var(--color-kapwa-blue-50);
+
+  --color-kapwa-bg-danger-default: var(--color-kapwa-red-700);
+  --color-kapwa-bg-danger-hover: var(--color-kapwa-red-800);
+  --color-kapwa-bg-danger-active: var(--color-kapwa-red-900);
+  --color-kapwa-bg-danger-weak: var(--color-kapwa-red-50);
+
+  --color-kapwa-bg-warning-default: var(--color-kapwa-orange-600);
+  --color-kapwa-bg-warning-hover: var(--color-kapwa-orange-700);
+  --color-kapwa-bg-warning-active: var(--color-kapwa-orange-800);
+  --color-kapwa-bg-warning-weak: var(--color-kapwa-orange-50);
+
+  --color-kapwa-bg-success-default: var(--color-kapwa-green-600);
+  --color-kapwa-bg-success-hover: var(--color-kapwa-green-700);
+  --color-kapwa-bg-success-active: var(--color-kapwa-green-800);
+  --color-kapwa-bg-success-weak: var(--color-kapwa-green-50);
+
+  --color-kapwa-bg-accent-purple-default: var(--color-kapwa-purple-700);
+  --color-kapwa-bg-accent-purple-weak: var(--color-kapwa-purple-50);
+  --color-kapwa-bg-accent-green-default: var(--color-kapwa-green-600);
+  --color-kapwa-bg-accent-green-weak: var(--color-kapwa-green-50);
+  --color-kapwa-bg-accent-red-default: var(--color-kapwa-red-500);
+  --color-kapwa-bg-accent-red-weak: var(--color-kapwa-red-50);
+  --color-kapwa-bg-accent-orange-default: var(--color-kapwa-orange-600);
+  --color-kapwa-bg-accent-orange-hover: var(--color-kapwa-orange-700);
+  --color-kapwa-bg-accent-orange-weak: var(--color-kapwa-orange-50);
+  --color-kapwa-bg-accent-blue-default: var(--color-kapwa-blue-600);
+  --color-kapwa-bg-accent-blue-weak: var(--color-kapwa-blue-50);
+  --color-kapwa-bg-accent-yellow-default: var(--color-kapwa-yellow-500);
+  --color-kapwa-bg-accent-yellow-weak: var(--color-kapwa-yellow-50);
+
+  --color-kapwa-border-strong: var(--color-kapwa-gray-400);
+  --color-kapwa-border-default: var(--color-kapwa-gray-300);
+  --color-kapwa-border-weak: var(--color-kapwa-gray-200);
+  --color-kapwa-border-inverse: var(--color-kapwa-gray-50);
+  --color-kapwa-border-on-disabled: var(--color-kapwa-gray-400);
+  --color-kapwa-border-focus: var(--color-kapwa-brand-500);
+  --color-kapwa-border-brand: var(--color-kapwa-brand-600);
+  --color-kapwa-border-success: var(--color-kapwa-green-600);
+  --color-kapwa-border-danger: var(--color-kapwa-red-700);
+  --color-kapwa-border-warning: var(--color-kapwa-orange-600);
+  --color-kapwa-border-info: var(--color-kapwa-blue-600);
+  --color-kapwa-border-accent-orange: var(--color-kapwa-orange-400);
+  --color-kapwa-border-accent-yellow: var(--color-kapwa-yellow-400);
 
   @keyframes marquee {
     0% {
@@ -96,11 +158,103 @@
   }
 }
 
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 7.75rem;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  body {
+    overflow-x: clip;
+    overscroll-behavior-x: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--color-kapwa-border-weak, currentcolor);
+  }
+}
+
+/* Responsive fluid typography overrides for mobile -> desktop */
+@utility kapwa-heading-xl {
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  font-family: var(--font-kapwa-sans);
+}
+
+@utility kapwa-heading-lg {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  font-family: var(--font-kapwa-sans);
+}
+
+/* Offscreen rendering optimization for below-the-fold sections */
+@layer utilities {
+  .cv-auto {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 480px;
+  }
+}
+
+/* --- LEAFLET MAP OVERRIDES --- */
+.leaflet-popup-content-wrapper {
+  border-radius: 12px !important;
+  box-shadow:
+    0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+  font-family: var(--font-kapwa-sans) !important;
+  font-size: 14px !important;
+  color: var(--color-kapwa-text-support) !important;
+  padding: 16px;
+  min-width: min(280px, 75vw);
+}
+
+.leaflet-popup-tip {
+  background: white !important;
+  box-shadow: none !important;
+}
+
+.leaflet-popup-close-button {
+  color: var(--color-kapwa-text-disabled) !important;
+  padding: 8px !important;
+}
+
 @layer components {
   .sidebar-active {
-    background-color: var(--color-bg-kapwa-bg-brand-weak);
-    color: var(--color-text-kapwa-text-brand);
-    border-color: var(--color-border-kapwa-border-brand);
+    background-color: var(--color-kapwa-bg-brand-weak);
+    color: var(--color-kapwa-text-brand);
+    border-color: var(--color-kapwa-border-brand);
     border-left-width: 2px;
     font-weight: 600;
   }

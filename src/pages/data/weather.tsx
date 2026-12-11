@@ -1,6 +1,16 @@
-import { FC, useEffect, useState } from 'react';
+import { ComponentType, FC, useEffect, useState } from 'react';
 
-import * as LucideIcons from 'lucide-react';
+import {
+  Cloud,
+  CloudDrizzle,
+  CloudLightning,
+  CloudMoon,
+  CloudRain,
+  CloudSnow,
+  CloudSun,
+  Moon,
+  Sun,
+} from 'lucide-react';
 
 import { fetchWeatherData } from '../../lib/weather';
 import { WeatherData } from '../../types';
@@ -12,8 +22,20 @@ const WeatherPage: FC = () => {
   const [selectedCity, setSelectedCity] = useState<string | null>(null);
 
   // Function to get weather icon component
+  const weatherIcons: Record<string, ComponentType<{ className?: string }>> = {
+    Sun,
+    Moon,
+    CloudSun,
+    CloudMoon,
+    Cloud,
+    CloudDrizzle,
+    CloudRain,
+    CloudLightning,
+    CloudSnow,
+  };
+
   const getWeatherIcon = (iconName: string, size = 'h-8 w-8') => {
-    const Icon = LucideIcons[iconName as keyof typeof LucideIcons];
+    const Icon = weatherIcons[iconName];
     return Icon ? <Icon className={size} /> : null;
   };
 

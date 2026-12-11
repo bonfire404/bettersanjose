@@ -63,11 +63,14 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
         },
       }
     );
-  } catch (error: any) {
+  } catch (error: unknown) {
     return new Response(
       JSON.stringify({
         success: false,
-        error: error?.message || 'Failed to fetch regional news',
+        error:
+          error instanceof Error
+            ? error.message
+            : 'Failed to fetch regional news',
       }),
       {
         status: 500,
@@ -77,7 +80,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
         },
       }
     );
-  };
+  }
 };
 
 export const onRequestOptions: PagesFunction = async (context) => {

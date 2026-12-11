@@ -14,15 +14,6 @@ import {
 
 import { cn } from '@/lib/utils';
 
-// ============================================================================
-// TYPES
-// ============================================================================
-
-/**
- * Contact information for display in cards.
- *
- * Used by CardContactInfo to display contact details with appropriate icons.
- */
 interface ContactInfo {
   /** Physical address location */
   address?: string | null;
@@ -113,7 +104,7 @@ export const Card = forwardRef<HTMLElement, CardProps>(
       <article
         ref={ref}
         className={cn(
-          'w-full overflow-hidden rounded-2xl border transition-all duration-300',
+          'w-full overflow-hidden rounded-2xl border transition-[transform,box-shadow,border-color] duration-200 ease-out',
           variants[variant],
           hover &&
             'hover:border-kapwa-border-brand hover:-translate-y-0.5 hover:shadow-lg',
@@ -472,7 +463,7 @@ export const CardGrid = ({
   return (
     <div
       className={cn(
-        'grid gap-6',
+        'grid gap-4 sm:gap-6',
         cols[columns as keyof typeof cols],
         className
       )}

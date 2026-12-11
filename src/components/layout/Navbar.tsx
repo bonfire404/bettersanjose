@@ -1,4 +1,4 @@
-import { FC, useState } from 'react';
+import { FC, useEffect, useState } from 'react';
 
 import { Link, useLocation } from 'react-router-dom';
 
@@ -28,6 +28,21 @@ export const Navbar: FC = () => {
     if (isOpen) setActiveMobileSubmenu(null);
   };
 
+  useEffect(() => {
+    setIsOpen(false);
+    setActiveMobileSubmenu(null);
+    setHoveredDropdown(null);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previousOverflow;
+    };
+  }, [isOpen]);
+
   const closeMenu = () => {
     setIsOpen(false);
     setActiveMobileSubmenu(null);
@@ -46,7 +61,7 @@ export const Navbar: FC = () => {
 
   return (
     <nav
-      className='sticky top-0 z-50 border-b border-kapwa-border-weak bg-kapwa-bg-surface shadow-xs'
+      className='sticky top-0 z-50 transform-gpu border-b border-kapwa-border-weak bg-kapwa-bg-surface/95 shadow-xs backdrop-blur-xs'
       role='navigation'
     >
       {/* 1. TOP BAR: Responsive & Aligned Right */}
@@ -104,14 +119,16 @@ export const Navbar: FC = () => {
           {/* Brand/Logo Section */}
           <Link
             to='/'
-            className='group flex flex-col justify-center min-w-0 py-1 h-full'
+            className='group flex h-full max-w-[60vw] min-w-0 flex-col justify-center py-1 sm:max-w-none'
             onClick={closeMenu}
           >
-            <div className='py-1 overflow-visible'>
+            <div className='overflow-visible py-1'>
               <img
                 src={config.lgu.logoPath}
                 alt={`${config.portal.name} Logo`}
-                className='h-14 w-auto origin-left scale-175 -translate-y-1.5 object-contain object-left transition-transform group-hover:scale-185 sm:h-18 sm:scale-195 sm:group-hover:scale-205 md:h-24 md:scale-225 md:-translate-y-3'
+                decoding='async'
+                fetchPriority='high'
+                className='h-12 w-auto origin-left scale-150 -translate-y-1 object-contain object-left transition-transform duration-200 group-hover:scale-160 sm:h-16 sm:scale-175 sm:group-hover:scale-185 md:h-20 md:scale-200 md:-translate-y-2'
               />
             </div>
           </Link>
@@ -205,7 +222,7 @@ export const Navbar: FC = () => {
 
       {/* 3. MOBILE MENU OVERLAY: RESTORED NESTING */}
       {isOpen && (
-        <div className='animate-in slide-in-from-right fixed inset-0 top-[104px] z-40 overflow-y-auto bg-kapwa-bg-surface duration-300 lg:hidden'>
+        <div className='animate-in slide-in-from-right fixed inset-0 top-[104px] z-40 overflow-y-auto overscroll-contain bg-kapwa-bg-surface duration-200 md:top-[120px] lg:hidden'>
           <div className='flex flex-col p-4 pb-20'>
             {mainNavigation.map(item => {
               const hasChildren = item.children && item.children.length > 0;
@@ -281,7 +298,7 @@ export const Navbar: FC = () => {
                 onClick={closeMenu}
                 className='block p-4 text-xs font-bold tracking-widest uppercase text-kapwa-text-support'
               >
-                About Better LB
+                About {config.portal.name}
               </Link>
               <Link
                 to='/contact'

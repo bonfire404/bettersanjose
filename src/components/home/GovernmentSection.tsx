@@ -45,9 +45,9 @@ const GovernmentSection: FC = () => {
   ];
 
   return (
-    <section className='bg-kapwa-bg-surface py-12'>
+    <section className='border-kapwa-border-weak bg-kapwa-bg-surface-raised border-t py-10 md:py-16'>
       <div className='container mx-auto px-4'>
-        <div className='mb-12 text-center'>
+        <div className='mb-8 text-center md:mb-12'>
           <h2 className='text-kapwa-text-strong mb-4 kapwa-heading-lg font-bold'>
             {t('government.title')}
           </h2>

@@ -7,6 +7,21 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   build: {
     outDir: 'dist',
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          'vendor-react': ['react', 'react-dom', 'react-router-dom'],
+          'vendor-charts': ['recharts'],
+          'vendor-maps': ['leaflet', 'react-leaflet'],
+          'vendor-i18n': [
+            'i18next',
+            'react-i18next',
+            'i18next-browser-languagedetector',
+            'i18next-http-backend',
+          ],
+        },
+      },
+    },
   },
   plugins: [react(), tailwindcss()],
   resolve: {
@@ -14,13 +29,6 @@ export default defineConfig({
       {
         find: '@',
         replacement: path.resolve(__dirname, 'src'),
-      },
-      {
-        find: '@icons-pack/react-simple-icons',
-        replacement: path.resolve(
-          __dirname,
-          'node_modules/@icons-pack/react-simple-icons/index.cjs'
-        ),
       },
     ],
   },

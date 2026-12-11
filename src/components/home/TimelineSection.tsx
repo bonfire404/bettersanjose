@@ -42,10 +42,10 @@ export default function TimelineSection() {
     : highlightsData.slice(0, COLLAPSE_LIMIT);
 
   return (
-    <section className='border-kapwa-border-weak border-t py-12 bg-kapwa-bg-surface-raised'>
-      <div className='container px-4 mx-auto'>
+    <section className='border-kapwa-border-weak bg-kapwa-bg-surface-raised border-t py-10 md:py-16'>
+      <div className='container mx-auto px-4'>
         {/* Header - restored */}
-        <div className='mb-12 text-center'>
+        <div className='mb-8 text-center md:mb-12'>
           <h2 className='text-2xl font-bold md:text-3xl text-kapwa-text-strong'>
             History of {config.lgu.name}
           </h2>
@@ -59,8 +59,8 @@ export default function TimelineSection() {
               {visibleHistory.map((event, idx) => (
                 <div
                   key={idx}
-                  className='relative pl-12 duration-300 group animate-in fade-in slide-in-from-left-4'
-                  style={{ animationDelay: `${idx * 50}ms` }}
+                  className='group animate-in fade-in slide-in-from-left-4 relative pl-10 duration-200 sm:pl-12'
+                  style={{ animationDelay: `${idx * 40}ms` }}
                 >
                   {/* Dot Marker */}
                   <div className='flex absolute left-0 top-3 justify-center items-center w-8 h-8'>
@@ -88,7 +88,7 @@ export default function TimelineSection() {
           </div>
 
           {/* --- RIGHT: Highlights --- */}
-          <div className='hidden space-y-3 lg:block'>
+          <div className='grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-1 lg:content-start'>
             {visibleHighlights.map((item, idx) => {
               const Icon = ICON_MAP[item.icon] || Waves;
               return (

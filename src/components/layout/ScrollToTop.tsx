@@ -1,22 +1,27 @@
-import { useEffect } from 'react';
+import { useLayoutEffect } from 'react';
 
 import { useLocation } from 'react-router-dom';
 
+import { smoothScrollToElement } from '@/lib/scrollUtils';
+
 export const ScrollToTop = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
 
-  useEffect(() => {
-    // Add a small delay to allow page content to load before scrolling
-    const scrollTimeout = setTimeout(() => {
-      window.scrollTo({
-        top: 0,
-        left: 0,
-        behavior: 'smooth',
+  useLayoutEffect(() => {
+    if (hash) {
+      const targetId = decodeURIComponent(hash.slice(1));
+      const frame = requestAnimationFrame(() => {
+        smoothScrollToElement(targetId);
       });
-    }, 100);
+      return () => cancelAnimationFrame(frame);
+    }
 
-    return () => clearTimeout(scrollTimeout);
-  }, [pathname]);
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'instant',
+    });
+  }, [pathname, hash]);
 
   return null;
 };
