@@ -35,7 +35,7 @@ const CriticalHotlinesWidget: FC<CriticalHotlinesWidgetProps> = ({
           </h3>
         </div>
         <Link
-          to='https://hotlines.bettergov.ph/?city=los%20baños&province=antique'
+          to='https://hotlines.bettergov.ph/?city=san%20jose&province=antique'
           className='flex items-center text-sm text-kapwa-text-inverse hover:underline'
         >
           View all <ChevronRightIcon className='ml-1 w-4 h-4' />

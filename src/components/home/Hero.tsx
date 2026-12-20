@@ -78,26 +78,26 @@ const Hero: FC = () => {
 
   const quickAccessCards: QuickAccessCard[] = [
     {
-      title: 'Financial Reports',
-      description: 'Budget & income statements',
+      title: t('hero.cards.financialTitle'),
+      description: t('hero.cards.financialDesc'),
       to: '/transparency/financial',
       icon: <DollarSignIcon className='h-5 w-5 sm:h-6 sm:w-6' />,
     },
     {
-      title: 'Infrastructure',
-      description: 'Track municipal projects',
+      title: t('hero.cards.infrastructureTitle'),
+      description: t('hero.cards.infrastructureDesc'),
       to: '/transparency/infrastructure',
       icon: <BuildingIcon className='h-5 w-5 sm:h-6 sm:w-6' />,
     },
     {
-      title: 'Legislation',
-      description: 'Ordinances & resolutions',
+      title: t('hero.cards.legislationTitle'),
+      description: t('hero.cards.legislationDesc'),
       to: '/openlgu',
       icon: <GavelIcon className='h-5 w-5 sm:h-6 sm:w-6' />,
     },
     {
-      title: 'Statistics',
-      description: 'Population & demographics',
+      title: t('hero.cards.statisticsTitle'),
+      description: t('hero.cards.statisticsDesc'),
       to: '/statistics',
       icon: <BarChart3Icon className='h-5 w-5 sm:h-6 sm:w-6' />,
     },
@@ -131,7 +131,7 @@ const Hero: FC = () => {
             <SearchInput
               value={query}
               onChangeValue={setQuery}
-              placeholder='Search services...'
+              placeholder={t('hero.searchPlaceholder')}
               size='lg'
             />
           </div>

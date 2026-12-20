@@ -23,6 +23,7 @@ import {
 } from 'lucide-react';
 
 import { DetailSection, useBreadcrumbs } from '@/components/layout';
+import { SEO } from '@/components/layout/SEO';
 import {
   Breadcrumb,
   BreadcrumbHome,
@@ -147,6 +148,21 @@ export default function ServiceDetail() {
 
   return (
     <div className='animate-in fade-in mx-auto max-w-7xl space-y-6 duration-500'>
+      <SEO
+        title={`${service.plainLanguageName || service.service} — Municipal Services`}
+        description={
+          service.description ||
+          `Requirements, fees, processing time, and step-by-step guide for ${service.service} in San Jose de Buenavista, Antique.`
+        }
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Services', url: '/services' },
+          {
+            name: service.plainLanguageName || service.service,
+            url: `/services/${service.slug}`,
+          },
+        ]}
+      />
       <Breadcrumb>
         <BreadcrumbList>
           {breadcrumbs.map((crumb, index) => {

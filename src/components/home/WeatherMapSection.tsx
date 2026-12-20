@@ -16,15 +16,16 @@ import {
   CloudSun,
   Droplet,
   Hand,
-  LoaderIcon,
   LucideIcon,
   MapPin,
   Moon,
   Sun,
   Wind,
 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent } from '@/components/ui/Card';
+import { WeatherWidgetSkeleton } from '@/components/ui/Skeletons';
 
 import { config } from '@/lib/lguConfig';
 import { fetchWeatherData } from '@/lib/weather';
@@ -55,6 +56,7 @@ interface LeafletHTMLElement extends HTMLElement {
 }
 
 export default function WeatherMapSection() {
+  const { t } = useTranslation('common');
   const [weather, setWeather] = useState<WeatherData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -235,7 +237,7 @@ export default function WeatherMapSection() {
       <div className='container mx-auto px-4'>
         <div className='mb-8 text-center md:mb-12'>
           <h2 className='kapwa-heading-lg text-kapwa-text-strong font-bold'>
-            Weather and Map of {config.lgu.name}
+            {t('weather.mapTitle', { name: config.lgu.name })}
           </h2>
         </div>
 
@@ -244,10 +246,7 @@ export default function WeatherMapSection() {
           <Card className='w-full lg:col-span-5'>
             <CardContent className='flex h-full flex-col justify-between p-4 sm:p-6'>
               {loading ? (
-                <div className='text-kapwa-text-disabled flex items-center gap-2 py-8'>
-                  <LoaderIcon className='h-5 w-5 animate-spin' />
-                  Loading weather...
-                </div>
+                <WeatherWidgetSkeleton />
               ) : error ? (
                 <p className='text-kapwa-text-danger py-4 text-sm'>{error}</p>
               ) : weather ? (
@@ -308,7 +307,7 @@ export default function WeatherMapSection() {
                 </>
               ) : (
                 <p className='text-kapwa-text-strong'>
-                  No weather data available.
+                  {t('weather.unavailable')}
                 </p>
               )}
             </CardContent>
@@ -344,14 +343,16 @@ export default function WeatherMapSection() {
                 className='bg-kapwa-bg-surface/95 text-kapwa-text-strong border-kapwa-border-weak absolute top-3 right-3 z-10 inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold shadow-md'
               >
                 <Hand className='text-kapwa-text-brand h-3.5 w-3.5' />
-                {mobileMapInteractive ? 'Lock map to scroll' : 'Tap to pan map'}
+                {mobileMapInteractive
+                  ? t('weather.lockToScroll')
+                  : t('weather.tapToPan')}
               </button>
             )}
 
             <div className='border-kapwa-border-weak bg-kapwa-bg-surface flex items-center gap-2 border-t p-3'>
               <MapPin className='text-kapwa-text-brand h-5 w-5 shrink-0' />
               <span className='text-kapwa-text-support truncate text-sm font-medium'>
-                {config.lgu.fullName} Municipal Hall
+                {t('weather.municipalHall', { name: config.lgu.fullName })}
               </span>
             </div>
           </div>

@@ -28,7 +28,7 @@ const NewsSection: FC = () => {
           <div>
             <div className='flex items-center gap-2 mb-1 text-kapwa-text-brand text-xs font-semibold uppercase tracking-wider'>
               <Newspaper className='h-4 w-4' />
-              <span>San Jose Local News & Updates</span>
+              <span>{t('news.badge')}</span>
             </div>
             <h2 className='text-kapwa-text-strong kapwa-heading-lg font-bold'>
               {t('news.title')} - San Jose, Antique
@@ -40,7 +40,7 @@ const NewsSection: FC = () => {
             rel='noopener noreferrer'
             className='text-kapwa-text-brand hover:text-kapwa-text-brand flex items-center font-medium transition-colors text-sm'
           >
-            All Web Outlets
+            {t('news.allOutlets')}
             <ExternalLink className='ml-1 h-4 w-4' />
           </a>
         </div>
@@ -49,7 +49,7 @@ const NewsSection: FC = () => {
         {sanJoseNews.length === 0 ? (
           <div className='text-center py-12 bg-kapwa-bg-subtle rounded-xl'>
             <p className='text-kapwa-text-support text-sm'>
-              No recent news found for San Jose.
+              {t('news.empty')}
             </p>
           </div>
         ) : (
@@ -97,7 +97,7 @@ const NewsSection: FC = () => {
                         {truncateText(item.summary || item.excerpt || item.content || '', 120)}
                       </p>
                       <span className='text-kapwa-text-link group-hover:text-kapwa-text-link-hover mt-auto flex items-center text-xs font-medium transition-colors'>
-                        Read Full Article
+                        {t('news.readMore')}
                         <ExternalLink className='ml-1.5 h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5' />
                       </span>
                     </CardContent>

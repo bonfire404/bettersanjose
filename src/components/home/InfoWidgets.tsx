@@ -7,6 +7,7 @@ import { fetchForexData } from '../../lib/forex';
 import { fetchWeatherData } from '../../lib/weather';
 import { ForexRate, WeatherData } from '../../types';
 import { Card, CardContent, CardHeader } from '../ui/Card';
+import { Skeleton } from '../ui/Skeletons';
 import CriticalHotlinesWidget from '../widgets/CriticalHotlinesWidget';
 
 const InfoWidgets: FC = () => {
@@ -100,8 +101,22 @@ const InfoWidgets: FC = () => {
             </CardHeader>
             <CardContent className='@container'>
               {isLoadingWeather ? (
-                <div className='flex h-40 items-center justify-center'>
-                  <LucideIcons.Loader className='text-kapwa-text-brand h-8 w-8 animate-spin' />
+                <div
+                  role='status'
+                  aria-label='Loading weather'
+                  className='grid grid-cols-2 gap-4 @md:grid-cols-4'
+                >
+                  {[...Array(4)].map((_, i) => (
+                    <div
+                      key={i}
+                      className='border-kapwa-border-weak flex flex-col items-center gap-2 rounded-lg border p-3'
+                    >
+                      <Skeleton className='h-8 w-8 rounded-full' />
+                      <Skeleton className='h-4 w-16' />
+                      <Skeleton className='h-6 w-12' />
+                      <Skeleton className='h-3 w-20' />
+                    </div>
+                  ))}
                 </div>
               ) : weatherError ? (
                 <div className='p-4 text-center text-red-500'>
@@ -178,11 +193,18 @@ const InfoWidgets: FC = () => {
                   </thead>
                   <tbody className='bg-kapwa-bg-surface divide-y divide-gray-200'>
                     {isLoadingForex ? (
-                      <tr>
-                        <td colSpan={3} className='px-3 py-8 text-center'>
-                          <LucideIcons.Loader className='text-kapwa-text-brand mx-auto h-6 w-6 animate-spin' />
-                        </td>
-                      </tr>
+                      <>
+                        {[...Array(4)].map((_, i) => (
+                          <tr key={i}>
+                            <td className='px-3 py-3'>
+                              <Skeleton className='h-4 w-24' />
+                            </td>
+                            <td className='px-3 py-3 text-right'>
+                              <Skeleton className='ml-auto h-4 w-16' />
+                            </td>
+                          </tr>
+                        ))}
+                      </>
                     ) : forexError ? (
                       <tr>
                         <td

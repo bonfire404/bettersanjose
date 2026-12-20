@@ -394,8 +394,11 @@ export default function DocumentEditModal({
           <DialogHeader>
             <DialogTitle>Edit Document</DialogTitle>
           </DialogHeader>
-          <div className='flex items-center justify-center py-12'>
-            <div className='border-t-primary-500 border-kapwa-border-weak h-8 w-8 animate-spin rounded-full border-4' />
+          <div role='status' aria-label='Loading document' className='space-y-3 py-6'>
+            <div className='bg-kapwa-bg-active h-6 w-2/3 animate-pulse rounded' />
+            <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+            <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+            <div className='bg-kapwa-bg-hover h-24 w-full animate-pulse rounded-lg' />
           </div>
         </DialogContent>
       </Dialog>
@@ -721,8 +724,10 @@ export default function DocumentEditModal({
                   </CardContent>
                 </Card>
               ) : sessionLoading ? (
-                <div className='flex items-center justify-center py-12'>
-                  <div className='border-t-primary-500 border-kapwa-border-weak h-8 w-8 animate-spin rounded-full border-4' />
+                <div role='status' aria-label='Loading session' className='space-y-3 py-6'>
+                  <div className='bg-kapwa-bg-active h-5 w-1/2 animate-pulse rounded' />
+                  <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+                  <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
                 </div>
               ) : sessionError ? (
                 <Card variant='default'>

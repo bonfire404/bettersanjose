@@ -27,13 +27,27 @@ export interface SEOProps {
   }>;
 }
 
+const DEFAULT_KEYWORDS = [
+  'San Jose de Buenavista',
+  'Antique',
+  'BetterSJ',
+  'municipal services',
+  "Citizen's Charter",
+  'LGU directory',
+  'Sangguniang Bayan',
+  'barangays',
+  'transparency',
+  'Western Visayas',
+];
+
 export function SEO({
   title,
   description,
-  ogImage = '/logos/png/bettersj-white.jpg',
+  canonical,
+  ogImage = '/logos/png/BetterSJ_logo_dark.png',
   ogType = 'website',
   noIndex = false,
-  keywords = [],
+  keywords = DEFAULT_KEYWORDS,
   jsonLd,
   breadcrumbs,
 }: SEOProps) {
@@ -42,7 +56,6 @@ export function SEO({
 
   const routeMetaMap = routeMeta as Record<string, unknown>;
 
-  // Support query-string specific metadata by normalising the search params
   const normalizeQuery = (search: string): string | null => {
     if (!search || search === '?') return null;
 
@@ -71,7 +84,6 @@ export function SEO({
   };
 
   const normalizedQuery = normalizeQuery(location.search);
-  // Pull static metadata for the current pathname, then layer query overrides or defaults
   const routeEntry = routeMetaMap[location.pathname] ?? null;
 
   const baseMeta = readMeta(routeEntry);
@@ -121,32 +133,67 @@ export function SEO({
     routeDescription = formatStandardDescription(routeSubject);
   }
 
-  // Default values
-  const defaultTitle = `${config.portal.name} | Community Powered ${config.lgu.name} Portal`;
-  const defaultDescription = `${config.portal.description} Access government services, stay updated with the latest news, and find information about ${config.lgu.fullName}.`;
-  const defaultCanonical = location.pathname + location.search;
+  const defaultTitle = `${config.portal.name} | ${config.lgu.fullName}, ${config.lgu.province}`;
+  const defaultDescription = `${config.portal.description} Access municipal services, government directories, barangay profiles, statistics, transparency reports, and local news.`;
+  const defaultCanonical = canonical || location.pathname + location.search;
 
   useEffect(() => {
-    // Force a re-render of this component on route or query-string changes
-    // This ensures the Helmet instance is refreshed
     forceUpdate({});
   }, [location.pathname, location.search]);
-  // Use provided values or defaults
+
   const finalTitle = title || routeTitle || defaultTitle;
   const finalDescription =
     description || routeDescription || defaultDescription;
 
   const siteTitle = config.portal.name;
   const fullTitle = title ? `${title} | ${siteTitle}` : finalTitle;
-  const baseUrl = config.portal.baseUrl;
+  const baseUrl = config.portal.baseUrl.replace(/\/$/, '');
   const fullCanonical = defaultCanonical
-    ? `${baseUrl}${defaultCanonical}`
+    ? defaultCanonical.startsWith('http')
+      ? defaultCanonical
+      : `${baseUrl}${defaultCanonical}`
     : undefined;
   const fullOgImage = ogImage.startsWith('http')
     ? ogImage
     : `${baseUrl}${ogImage}`;
 
-  // Generate breadcrumb structured data
+  const defaultJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        name: config.portal.name,
+        url: baseUrl,
+        description: config.portal.description,
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: `${baseUrl}/search?q={search_term_string}`,
+          'query-input': 'required name=search_term_string',
+        },
+      },
+      {
+        '@type': 'GovernmentOrganization',
+        name: config.lgu.fullName,
+        url: config.lgu.officialWebsite,
+        areaServed: {
+          '@type': 'AdministrativeArea',
+          name: `${config.lgu.fullName}, ${config.lgu.province}, ${config.lgu.region}, Philippines`,
+        },
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'San Jose de Buenavista',
+          addressRegion: config.lgu.province,
+          addressCountry: 'PH',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: config.location.coordinates.lat,
+          longitude: config.location.coordinates.lon,
+        },
+      },
+    ],
+  };
+
   const breadcrumbJsonLd = breadcrumbs
     ? {
         '@context': 'https://schema.org',
@@ -155,10 +202,15 @@ export function SEO({
           '@type': 'ListItem',
           position: index + 1,
           name: breadcrumb.name,
-          item: `${baseUrl}${breadcrumb.url}`,
+          item: breadcrumb.url.startsWith('http')
+            ? breadcrumb.url
+            : `${baseUrl}${breadcrumb.url}`,
         })),
       }
     : null;
+
+  const isAdminPath = location.pathname.startsWith('/admin');
+  const shouldNoIndex = noIndex || isAdminPath;
 
   return (
     <Helmet key={`${location.pathname}${location.search}`}>
@@ -168,17 +220,26 @@ export function SEO({
       {keywords.length > 0 && (
         <meta name='keywords' content={keywords.join(', ')} />
       )}
+      <meta name='theme-color' content={config.portal.brandColor} />
 
       {/* Canonical URL */}
       {fullCanonical && <link rel='canonical' href={fullCanonical} />}
 
       {/* Robots */}
-      {noIndex && <meta name='robots' content='noindex, nofollow' />}
+      <meta
+        name='robots'
+        content={
+          shouldNoIndex
+            ? 'noindex, nofollow'
+            : 'index, follow, max-image-preview:large, max-snippet:-1'
+        }
+      />
 
       {/* Open Graph */}
       <meta property='og:title' content={fullTitle} />
       <meta property='og:description' content={finalDescription} />
       <meta property='og:type' content={ogType} />
+      <meta property='og:locale' content='en_PH' />
       <meta property='og:image' content={fullOgImage} />
       <meta property='og:site_name' content={siteTitle} />
       {fullCanonical && <meta property='og:url' content={fullCanonical} />}
@@ -189,17 +250,29 @@ export function SEO({
       <meta name='twitter:description' content={finalDescription} />
       <meta name='twitter:image' content={fullOgImage} />
 
-      {/* Government Specific Meta Tags */}
+      {/* Geographic & Civic Meta Tags */}
       <meta name='geo.country' content='PH' />
-      <meta name='geo.region' content='PH' />
+      <meta name='geo.region' content='PH-ANT' />
+      <meta
+        name='geo.placename'
+        content='San Jose de Buenavista, Antique'
+      />
+      <meta
+        name='geo.position'
+        content={`${config.location.coordinates.lat};${config.location.coordinates.lon}`}
+      />
+      <meta
+        name='ICBM'
+        content={`${config.location.coordinates.lat}, ${config.location.coordinates.lon}`}
+      />
       <meta name='DC.language' content='en' />
       <meta name='DC.creator' content={config.portal.name} />
       <meta name='DC.publisher' content={config.portal.name} />
 
       {/* Structured Data */}
-      {jsonLd && (
-        <script type='application/ld+json'>{JSON.stringify(jsonLd)}</script>
-      )}
+      <script type='application/ld+json'>
+        {JSON.stringify(jsonLd || defaultJsonLd)}
+      </script>
 
       {/* Breadcrumb Structured Data */}
       {breadcrumbJsonLd && (

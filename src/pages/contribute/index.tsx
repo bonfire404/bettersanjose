@@ -12,7 +12,6 @@ import {
   FileText,
   Github,
   Globe,
-  Loader2,
   RotateCcw,
   Search,
   Square,
@@ -194,7 +193,7 @@ export default function ContributePage() {
           Submission Received
         </h2>
         <p className='text-kapwa-text-support mb-10 text-lg leading-relaxed'>
-          Thank you for helping improve Better LB. Your contribution has been
+          Thank you for helping improve BetterSJ. Your contribution has been
           sent to our auditors for verification.
         </p>
         <div className='flex flex-col justify-center gap-4 sm:flex-row'>
@@ -453,9 +452,10 @@ export default function ContributePage() {
               className='bg-kapwa-bg-brand-default hover:bg-kapwa-bg-brand-hover text-kapwa-text-inverse flex min-h-[48px] flex-1 items-center justify-center gap-2 rounded-2xl py-4 font-bold shadow-xl transition-all disabled:opacity-50'
             >
               {status === 'loading' ? (
-                <>
-                  <Loader2 className='h-4 w-4 animate-spin' /> Sending...
-                </>
+                <span className='inline-flex items-center gap-2'>
+                  <span className='h-3 w-20 animate-pulse rounded bg-white/40' />
+                  Sending...
+                </span>
               ) : (
                 <>
                   <Github className='h-4 w-4' /> Submit to Audit

@@ -1,30 +1,67 @@
 {
+  "banner": {
+    "title": "System Under Development:",
+    "message": "Some municipal records and datasets are still being updated and verified.",
+    "reportUpdate": "Report an update",
+    "dismiss": "Dismiss development notice"
+  },
   "hero": {
     "title": "Welcome to BetterSJ",
-    "subtitle": "The volunteer run portal of the Municipality of San Jose de Buenavista. Find information, access government services, stay updated with the latest news about San Jose de Buenavista.",
+    "subtitle": "The volunteer-run portal of the Municipality of San Jose de Buenavista. Find information, access government services, and stay updated with the latest news about San Jose de Buenavista.",
+    "searchPlaceholder": "Search services...",
     "quickAccess": "Quick Access",
     "nationalId": "National ID",
     "birthCertificate": "Birth Certificate",
-    "businessRegistration": "Business Registration"
+    "businessRegistration": "Business Registration",
+    "cards": {
+      "financialTitle": "Financial Reports",
+      "financialDesc": "Budget & income statements",
+      "infrastructureTitle": "Infrastructure",
+      "infrastructureDesc": "Track municipal projects",
+      "legislationTitle": "Legislation",
+      "legislationDesc": "Ordinances & resolutions",
+      "statisticsTitle": "Statistics",
+      "statisticsDesc": "Population & demographics"
+    }
   },
   "services": {
     "title": "Popular Services",
     "governmentServices": "Government Services",
     "description": "Access official government services quickly and easily. Find what you need for citizenship, business, education, and more.",
+    "viewServices": "View Services",
     "viewAll": "View All Services",
     "viewAllCategory": "View All"
   },
+  "timeline": {
+    "title": "History of {{name}}",
+    "showMore": "Show More",
+    "showLess": "Show Less"
+  },
   "weather": {
-    "title": "Weather Updates"
+    "title": "Weather Updates",
+    "mapTitle": "Weather and Map of {{name}}",
+    "loading": "Loading weather...",
+    "unavailable": "No weather data available.",
+    "tapToPan": "Tap to pan map",
+    "lockToScroll": "Lock map to scroll",
+    "municipalHall": "{{name}} Municipal Hall"
   },
   "forex": {
     "title": "Foreign Exchange Rates"
   },
   "news": {
-    "title": "Latest News & Updates"
+    "title": "Latest News & Updates",
+    "badge": "San Jose Local News & Updates",
+    "allOutlets": "All Web Outlets",
+    "empty": "No recent news found for San Jose.",
+    "readMore": "Read Full Article"
   },
   "footer": {
-    "copyright": "2026 BetterSJ.org - All content is public domain unless otherwise specified."
+    "tagline": "Community Civic Portal",
+    "description": "An open-source initiative providing transparent access to municipal services, local legislation, and public data for the people of {{name}}.",
+    "copyright": "2026 BetterSJ.org - All content is public domain unless otherwise specified.",
+    "builtBy": "Built by Bonfire Base Studio",
+    "sitemap": "Sitemap"
   },
   "navbar": {
     "home": "Home",
@@ -33,50 +70,58 @@
     "government": "Government",
     "legislative": "Legislative",
     "transparency": "Transparency",
-    "contact": "[REDACTED]",
+    "contact": "Contact",
     "legislation": "Legislation",
-    "openlgu": "OpenLGU"
+    "openlgu": "OpenLGU",
+    "joinUs": "Join Us",
+    "about": "About",
+    "officialGov": "Official Gov.ph",
+    "officialGovShort": "Gov.ph",
+    "hotlines": "Hotlines",
+    "search": "Search",
+    "toggleMenu": "Toggle Menu",
+    "selectLanguage": "Select Language",
+    "joinMovement": "Join the Community",
+    "aboutPortal": "About {{name}}",
+    "contactUs": "Contact Us"
   },
   "joinUs": {
-    "stripTitle": "🚀 Join the #CivicTech Revolution",
-    "stripSubtitle": "Help build the future of the Philippines and governance through technology",
+    "stripTitle": "Join the #CivicTech Revolution",
+    "stripSubtitle": "Help build the future of San Jose de Buenavista through open technology",
     "joinNow": "Join Now",
     "discord": "Discord",
     "bannerTitle": "Join the #CivicTech Revolution",
-    "bannerSubtitle": "Help build the future of the Philippines and governance through technology.",
+    "bannerSubtitle": "Help build the future of San Jose de Buenavista through open technology.",
     "bannerHighlight": "Volunteer-led. Open source. Community-driven.",
     "joinMovement": "Join Our Movement",
     "or": "or",
     "joinDiscord": "Join Discord",
-    "features": "🚀 Infrastructure • 💡 Mentorship • 🤝 Community • 🏢 Office Space"
+    "features": "Infrastructure • Mentorship • Community • Open Data"
   },
   "data": {
     "title": "Real-Time Data Services",
-    "description": "Access up-to-date information on weather conditions and foreign exchange rates across the Philippines.",
+    "description": "Access up-to-date information on weather conditions and foreign exchange rates.",
     "weatherForecast": "Weather Forecast",
     "realtimeConditions": "Real-time conditions",
     "viewArrow": "View →",
-    "weatherDescription": "Get current weather conditions and forecasts for major cities across the Philippines. Plan your day with accurate temperature readings and weather alerts.",
-    "manila": "Manila",
-    "cebu": "Cebu",
-    "davao": "Davao",
+    "weatherDescription": "Get current weather conditions and forecasts for San Jose de Buenavista and surrounding areas.",
     "moreCities": "More Cities",
     "forexRates": "Forex Rates",
     "liveExchange": "Live exchange rates",
-    "forexDescription": "Track foreign exchange rates from Bangko Sentral ng Pilipinas (BSP). Convert currencies and view historical rate trends for major world currencies.",
-    "usd": "USD",
-    "eur": "EUR",
-    "jpy": "JPY",
+    "forexDescription": "Track foreign exchange rates from Bangko Sentral ng Pilipinas (BSP).",
     "moreCurrencies": "More Currencies"
   },
   "promotion": {
     "philsysTitle": "PhilSys National ID Registration",
-    "philsysDescription": "Register for your Philippine Identification System (PhilSys) ID card today. The national ID serves as a single government-issued identification document for all citizens.",
+    "philsysDescription": "Register for your Philippine Identification System (PhilSys) ID card today.",
     "registerNow": "Register Now"
   },
   "government": {
     "title": "Local Government of the Municipality of San Jose de Buenavista",
     "description": "Learn about the key offices, councils, and local units that make up the Municipal Government of San Jose de Buenavista.",
+    "barangaysCount": "{{count}} Barangays",
+    "departmentsCount": "{{count}} Departments",
+    "electedOfficialsBadge": "Elected Officials",
     "executiveTitle": "Executive Branch",
     "executiveDescription": "Led by the Mayor, responsible for implementing municipal policies, programs, and ordinances.",
     "legislativeTitle": "Legislative Branch",
@@ -84,12 +129,12 @@
     "barangaysTitle": "Barangays",
     "barangaysDescription": "Local government units within the municipality, led by elected officials who manage community-level services and programs.",
     "departmentsTitle": "Municipal Departments",
-    "departmentsDescription" : "Municipal departments and agencies responsible for specific areas of governance.",
+    "departmentsDescription": "Municipal departments and agencies responsible for specific areas of governance.",
     "electedofficialsTitle": "Elected Officials",
     "electedofficialsDescription": "The elected leadership of the Executive and Legislative branches, responsible for policy implementation and law-making.",
     "learnMore": "Learn More",
     "directoryTitle": "Official Directory",
-    "directoryDescription": "Find contact information for government officials, agencies, and offices at national and local levels.",
+    "directoryDescription": "Find contact information for government officials, agencies, and offices at local levels.",
     "viewDirectory": "View Directory"
   }
 }

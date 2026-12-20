@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import { Calendar, Check, RefreshCw, Users, X } from 'lucide-react';
+import { Calendar, Check, Users, X } from 'lucide-react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
@@ -104,8 +104,11 @@ export default function AttendanceForm({
 
   if (loading) {
     return (
-      <div className='flex items-center justify-center py-12'>
-        <RefreshCw className='text-kapwa-text-disabled h-8 w-8 animate-spin' />
+      <div role='status' aria-label='Loading attendance form' className='space-y-3 py-6'>
+        <div className='bg-kapwa-bg-active h-6 w-48 animate-pulse rounded' />
+        <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+        <div className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+        <div className='bg-kapwa-bg-hover h-10 w-3/4 animate-pulse rounded-lg' />
       </div>
     );
   }

@@ -270,11 +270,10 @@ export default function AuditLog() {
       {loading ? (
         <Card>
           <CardContent>
-            <div className='flex items-center justify-center py-12'>
-              <RefreshCw className='h-6 w-6 animate-spin text-kapwa-text-weak' />
-              <span className='ml-2 kapwa-body-md text-kapwa-text-weak'>
-                Loading audit logs...
-              </span>
+            <div role='status' aria-label='Loading audit logs' className='space-y-3 py-6'>
+              {[...Array(5)].map((_, i) => (
+                <div key={i} className='bg-kapwa-bg-hover h-12 w-full animate-pulse rounded-lg' />
+              ))}
             </div>
           </CardContent>
         </Card>

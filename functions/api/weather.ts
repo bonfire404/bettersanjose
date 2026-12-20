@@ -17,8 +17,9 @@ import type {
  * Development: localhost for local development
  */
 const ALLOWED_ORIGINS = [
-  'https://betterlb.pages.dev',
-  'https://betterlb.gov.ph', // Custom domain if configured
+  'https://bettersj.org',
+  'https://www.bettersj.org',
+  'https://bettersanjose.vercel.app',
   'http://localhost:5173', // Vite dev server
   'http://localhost:8788', // Wrangler dev server
 ];
@@ -49,9 +50,9 @@ function getCorsHeaders(origin: string | null): Record<string, string> {
 
 // CONFIGURATION - Easy to change for other municipalities
 const DEFAULT_CITY: CityCoordinates = {
-  name: 'Los Baños',
-  lat: 14.1763,
-  lon: 121.2219,
+  name: 'San Jose',
+  lat: 10.74679,
+  lon: 121.94148,
 };
 
 // Optional: Add more cities if needed

@@ -198,7 +198,7 @@ export default function PersonSearchAutocomplete({
         />
         <div className='text-kapwa-text-disabled absolute top-1/2 right-3 -translate-y-1/2'>
           {loading ? (
-            <div className='border-t-primary-500 border-kapwa-border-weak h-4 w-4 animate-spin rounded-full border-2' />
+            <div className='bg-kapwa-bg-active h-4 w-4 animate-pulse rounded' />
           ) : (
             <Search className='h-4 w-4' />
           )}

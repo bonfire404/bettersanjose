@@ -81,7 +81,7 @@ const SitemapPage: FC = () => {
         },
         {
           title: 'Hotlines',
-          url: 'https://hotlines.bettergov.ph/?city=los%20baños&province=antique',
+          url: 'https://hotlines.bettergov.ph/?city=san%20jose&province=antique',
           description: 'Emergency and important contact numbers',
         },
       ],

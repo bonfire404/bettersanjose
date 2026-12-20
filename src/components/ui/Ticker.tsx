@@ -4,9 +4,10 @@ import {
   DollarSignIcon,
   EuroIcon,
   JapaneseYenIcon,
-  LoaderIcon,
   PoundSterlingIcon,
 } from 'lucide-react';
+
+import { TickerSkeleton } from './Skeletons';
 
 import { fetchForexData, getCurrencyIconName } from '../../lib/forex';
 import { fetchWeatherData } from '../../lib/weather';
@@ -100,14 +101,7 @@ const Ticker: FC = () => {
   }, [forexRates.length]);
 
   if (isLoading && weatherLoading) {
-    return (
-      <div className='py-1 bg-kapwa-bg-surface-bold px-kapwa-md text-kapwa-text-inverse'>
-        <div className='container flex justify-center items-center mx-auto'>
-          <LoaderIcon className='mr-2 w-4 h-4 animate-spin' />
-          <span className='kapwa-body-xs-default'>Loading data...</span>
-        </div>
-      </div>
-    );
+    return <TickerSkeleton />;
   }
 
   if (
@@ -154,10 +148,7 @@ const Ticker: FC = () => {
           <div className='flex items-center gap-3 border-l border-white/20 pl-3 sm:gap-6 sm:pl-4'>
             {weatherLoading ? (
               <div className='flex items-center space-x-2 whitespace-nowrap'>
-                <LoaderIcon className='h-3 w-3 animate-spin text-white/80' />
-                <span className='kapwa-body-xs-default text-white/80'>
-                  Loading weather...
-                </span>
+                <span className='inline-block h-3.5 w-20 animate-pulse rounded bg-white/20' />
               </div>
             ) : weatherError ? (
               <div className='flex items-center space-x-2 whitespace-nowrap'>

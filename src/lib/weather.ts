@@ -37,14 +37,16 @@ export const fetchWeatherData = async (): Promise<WeatherData[]> => {
     const cityName = config.location.weather.defaultCity;
     const apiKey = import.meta.env.VITE_OPENWEATHER_API_KEY;
 
-    // If VITE_OPENWEATHER_API_KEY is available, fetch directly from OpenWeatherMap
+    // If VITE_OPENWEATHER_API_KEY is available, fetch using exact LGU coordinates
+    // (avoids ambiguous city names like "San Jose" resolving to San Jose, California)
     if (apiKey) {
+      const { lat, lon } = config.location.coordinates;
       const [weatherRes, forecastRes] = await Promise.all([
         fetchWithCache(
-          `https://api.openweathermap.org/data/2.5/weather?q=${encodeURIComponent(cityName)}&units=metric&appid=${apiKey}`
+          `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey}`
         ),
         fetchWithCache(
-          `https://api.openweathermap.org/data/2.5/forecast?q=${encodeURIComponent(cityName)}&units=metric&appid=${apiKey}`
+          `https://api.openweathermap.org/data/2.5/forecast?lat=${lat}&lon=${lon}&units=metric&appid=${apiKey}`
         ),
       ]);
 

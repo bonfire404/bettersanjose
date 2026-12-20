@@ -9,6 +9,7 @@ import {
   PhoneIcon,
   UserIcon,
 } from 'lucide-react';
+import { SEO } from '@/components/layout/SEO';
 import {
   Breadcrumb,
   BreadcrumbHome,
@@ -58,8 +59,21 @@ export default function DepartmentDetail() {
     ? dept.trunkline[0]
     : dept.trunkline;
 
+  const deptTitle = toTitleCase(dept.office_name);
   return (
     <div className='animate-in fade-in space-y-6 pb-20 duration-500'>
+      <SEO
+        title={`${deptTitle} — San Jose de Buenavista`}
+        description={`Contact information, address, department head, and municipal services for ${deptTitle} in San Jose de Buenavista, Antique.`}
+        breadcrumbs={[
+          { name: 'Home', url: '/' },
+          { name: 'Departments', url: '/government/departments' },
+          {
+            name: deptTitle,
+            url: `/government/departments/${dept.slug}`,
+          },
+        ]}
+      />
       {/* Skip Link for Accessibility */}
       <a
         href='#main-content'

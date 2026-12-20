@@ -12,6 +12,8 @@ import {
   Sun,
 } from 'lucide-react';
 
+import { PageLoadingState } from '@/components/ui/Skeletons';
+
 import { fetchWeatherData } from '../../lib/weather';
 import { WeatherData } from '../../types';
 
@@ -104,9 +106,7 @@ const WeatherPage: FC = () => {
     <div className='bg-kapwa-bg-surface-raised min-h-screen'>
       <div className='container mx-auto px-4 py-8'>
         {isLoading ? (
-          <div className='flex h-64 items-center justify-center'>
-            <div className='border-kapwa-border-brand h-12 w-12 animate-spin rounded-full border-t-2 border-b-2'></div>
-          </div>
+          <PageLoadingState message='Loading weather forecast' />
         ) : error ? (
           <div className='bg-kapwa-bg-danger-weak text-kapwa-text-danger rounded-sm border-l-4 border-red-500 p-4 shadow-md'>
             <p className='font-bold'>Error</p>

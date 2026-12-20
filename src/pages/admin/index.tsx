@@ -199,7 +199,7 @@ export default function AdminDashboard() {
             size='sm'
             leftIcon={
               <RefreshCw
-                className={`h-4 w-4 ${loading ? 'animate-spin' : ''}`}
+                className={`h-4 w-4 ${loading ? 'animate-pulse' : ''}`}
               />
             }
             onClick={fetchStats}
@@ -294,7 +294,7 @@ export default function AdminDashboard() {
             size='sm'
             leftIcon={
               <RefreshCw
-                className={`h-4 w-4 ${activityLoading ? 'animate-spin' : ''}`}
+                className={`h-4 w-4 ${activityLoading ? 'animate-pulse' : ''}`}
               />
             }
             onClick={fetchRecentActivity}
@@ -306,8 +306,10 @@ export default function AdminDashboard() {
         <Card variant='default'>
           <CardContent className='p-0'>
             {activityLoading ? (
-              <div className='flex items-center justify-center py-6'>
-                <RefreshCw className='text-kapwa-text-disabled h-6 w-6 animate-spin' />
+              <div role='status' aria-label='Loading recent activity' className='space-y-3 p-4'>
+                {[...Array(3)].map((_, i) => (
+                  <div key={i} className='bg-kapwa-bg-hover h-10 w-full animate-pulse rounded-lg' />
+                ))}
               </div>
             ) : recentActivity.length === 0 ? (
               <div className='text-kapwa-text-disabled py-6 text-center'>

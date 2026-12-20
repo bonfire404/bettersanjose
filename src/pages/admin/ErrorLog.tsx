@@ -105,8 +105,10 @@ export default function ErrorLog() {
 
   if (loading) {
     return (
-      <div className='flex items-center justify-center py-12'>
-        <RefreshCw className='text-kapwa-text-disabled h-8 w-8 animate-spin' />
+      <div role='status' aria-label='Loading error log' className='space-y-3 py-6'>
+        {[...Array(5)].map((_, i) => (
+          <div key={i} className='bg-kapwa-bg-hover h-14 w-full animate-pulse rounded-xl' />
+        ))}
       </div>
     );
   }

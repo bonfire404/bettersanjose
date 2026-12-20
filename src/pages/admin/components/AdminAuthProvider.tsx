@@ -94,8 +94,18 @@ export function AdminAuthProvider({ children }: AdminAuthProviderProps) {
 
   if (loading) {
     return (
-      <div className='flex min-h-screen items-center justify-center'>
-        <div className='border-t-primary-500 border-kapwa-border-weak h-8 w-8 animate-spin rounded-full border-4' />
+      <div
+        role='status'
+        aria-label='Checking session'
+        className='container mx-auto flex min-h-screen flex-col justify-center space-y-4 px-4 py-12'
+      >
+        <div className='bg-kapwa-bg-active h-8 w-56 animate-pulse rounded-lg' />
+        <div className='bg-kapwa-bg-hover h-4 w-80 max-w-full animate-pulse rounded' />
+        <div className='grid grid-cols-1 gap-4 pt-4 sm:grid-cols-3'>
+          <div className='bg-kapwa-bg-hover h-28 animate-pulse rounded-xl' />
+          <div className='bg-kapwa-bg-hover h-28 animate-pulse rounded-xl' />
+          <div className='bg-kapwa-bg-hover h-28 animate-pulse rounded-xl' />
+        </div>
       </div>
     );
   }

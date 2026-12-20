@@ -2,8 +2,9 @@
 import type { Env } from '../types';
 
 const ALLOWED_ORIGINS = [
-  'https://betterlb.pages.dev',
-  'https://betterlb.gov.ph',
+  'https://bettersj.org',
+  'https://www.bettersj.org',
+  'https://bettersanjose.vercel.app',
   'http://localhost:5173',
   'http://localhost:8788',
 ];

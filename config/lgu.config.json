@@ -13,8 +13,8 @@
   },
   "portal": {
     "name": "BetterSJ",
-    "domain": "bettersj.org",
-    "baseUrl": "https://bettersj.org",
+    "domain": "bettersanjose.vercel.app",
+    "baseUrl": "https://bettersanjose.vercel.app",
     "tagline": "Community Powered San Jose, Antique Portal",
     "description": "Community-powered portal of the Municipality of San Jose, Province of Antique.",
     "brandColor": "#059669",

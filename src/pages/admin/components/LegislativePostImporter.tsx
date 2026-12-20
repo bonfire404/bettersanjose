@@ -1336,9 +1336,12 @@ Seconded By: Hon. Miko C. Pelegrina
 
           {/* Step 4: Creating */}
           {step === 'creating' && (
-            <div className='flex flex-col items-center justify-center space-y-4 py-12'>
-              <div className='border-t-primary-500 border-kapwa-border-weak h-12 w-12 animate-spin rounded-full border-4' />
-              <p className='text-kapwa-text-support text-sm'>
+            <div role='status' aria-label='Creating documents' className='space-y-4 py-8'>
+              <div className='bg-kapwa-bg-active mx-auto h-4 w-48 animate-pulse rounded' />
+              <div className='bg-kapwa-bg-hover h-12 w-full animate-pulse rounded-xl' />
+              <div className='bg-kapwa-bg-hover h-12 w-full animate-pulse rounded-xl' />
+              <div className='bg-kapwa-bg-hover h-12 w-3/4 animate-pulse rounded-xl' />
+              <p className='text-kapwa-text-support text-center text-sm'>
                 Creating documents...
               </p>
             </div>

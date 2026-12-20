@@ -12,6 +12,7 @@ import {
   Scroll,
   Waves,
 } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent } from '@/components/ui/Card';
 
@@ -31,6 +32,7 @@ const ICON_MAP: Record<string, LucideIcon> = {
 };
 
 export default function TimelineSection() {
+  const { t } = useTranslation('common');
   const [showAll, setShowAll] = useState(false);
   const COLLAPSE_LIMIT = 5;
 
@@ -47,7 +49,7 @@ export default function TimelineSection() {
         {/* Header - restored */}
         <div className='mb-8 text-center md:mb-12'>
           <h2 className='text-2xl font-bold md:text-3xl text-kapwa-text-strong'>
-            History of {config.lgu.name}
+            {t('timeline.title', { name: config.lgu.name })}
           </h2>
         </div>
 
@@ -135,7 +137,7 @@ export default function TimelineSection() {
                 />
               }
             >
-              {showAll ? 'Show Less' : 'Show More'}
+              {showAll ? t('timeline.showLess') : t('timeline.showMore')}
             </Button>
           </div>
         )}

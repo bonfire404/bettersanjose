@@ -10,11 +10,13 @@ import {
 
 import { NuqsAdapter } from 'nuqs/adapters/react-router/v6';
 
+import { DevelopmentBanner } from '@/components/layout/DevelopmentBanner';
 import { Footer } from '@/components/layout/Footer';
 import { Navbar } from '@/components/layout/Navbar';
 import { SEO } from '@/components/layout/SEO';
 import { ScrollToTop } from '@/components/layout/ScrollToTop';
 import { BackToTop } from '@/components/ui/BackToTop';
+import { PageLoadingState } from '@/components/ui/Skeletons';
 import Ticker from '@/components/ui/Ticker';
 
 // Keep Home eager for instant initial paint (LCP)
@@ -121,15 +123,7 @@ const PersonMergeTool = lazy(
 );
 
 function RouteLoadingFallback() {
-  return (
-    <div
-      className='flex min-h-[50vh] flex-1 items-center justify-center bg-kapwa-bg-surface'
-      role='status'
-      aria-label='Loading page'
-    >
-      <div className='border-kapwa-border-weak border-t-kapwa-border-brand h-8 w-8 animate-spin rounded-full border-3' />
-    </div>
-  );
+  return <PageLoadingState message='Loading page' />;
 }
 
 function App() {
@@ -149,6 +143,7 @@ function AppContent() {
   return (
     <div className='flex min-h-screen flex-col overflow-x-clip bg-kapwa-bg-surface'>
       <SEO />
+      {!isAdminRoute && <DevelopmentBanner />}
       {!isAdminRoute && <Navbar />}
       {!isAdminRoute && <Ticker />}
       <ScrollToTop />

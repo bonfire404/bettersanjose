@@ -153,8 +153,10 @@ export default function AdminDocuments() {
 
   if (loading && documents.length === 0) {
     return (
-      <div className='flex items-center justify-center py-12'>
-        <RefreshCw className='text-kapwa-text-disabled h-8 w-8 animate-spin' />
+      <div role='status' aria-label='Loading documents' className='space-y-3 py-6'>
+        {[...Array(5)].map((_, i) => (
+          <div key={i} className='bg-kapwa-bg-hover h-16 w-full animate-pulse rounded-xl' />
+        ))}
       </div>
     );
   }

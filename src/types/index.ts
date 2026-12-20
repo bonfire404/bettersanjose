@@ -9,7 +9,8 @@
 
 export type LanguageType =
   | 'en' // English
-  | 'fil'; // Filipino (standardized Tagalog)
+  | 'fil' // Filipino (standardized Tagalog)
+  | 'krj'; // Kinaray-a (Antique)
 
 export interface Country {
   name: string;

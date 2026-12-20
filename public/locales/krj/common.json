@@ -1,0 +1,140 @@
+{
+  "banner": {
+    "title": "Ginahimo pa ang Sistema:",
+    "message": "Ang iban nga rekord kag dataset ka banwa gina-update kag ginaberipika pa.",
+    "reportUpdate": "Magpadara ka update",
+    "dismiss": "Siraa ang pahanumdom"
+  },
+  "hero": {
+    "title": "Maayong Pag-abot sa BetterSJ",
+    "subtitle": "Ang ginadumalahan ka mga boluntaryo nga portal ka Banwa ka San Jose de Buenavista. Mangita ka impormasyon, mag-access sa mga serbisyo ka gobyerno, kag magpabilin nga updated sa pinakabag-o nga balita parte sa San Jose de Buenavista.",
+    "searchPlaceholder": "Mangita ka serbisyo...",
+    "quickAccess": "Madasig nga Agyan",
+    "nationalId": "National ID",
+    "birthCertificate": "Birth Certificate",
+    "businessRegistration": "Pagrehistro ka Negosyo",
+    "cards": {
+      "financialTitle": "Ulat sa Kwarta",
+      "financialDesc": "Badyet kag kita ka banwa",
+      "infrastructureTitle": "Imprastraktura",
+      "infrastructureDesc": "Sunda ang mga proyekto ka banwa",
+      "legislationTitle": "Lehislasyon",
+      "legislationDesc": "Mga ordinansa kag resolusyon",
+      "statisticsTitle": "Estadistika",
+      "statisticsDesc": "Populasyon kag demograpiya"
+    }
+  },
+  "services": {
+    "title": "Mga Bantog nga Serbisyo",
+    "governmentServices": "Mga Serbisyo ka Gobyerno",
+    "description": "Madasig kag mahapos nga i-access ang mga opisyal nga serbisyo ka gobyerno. Makita mo rugya ang imo kinahanglanon para sa dokumento, negosyo, edukasyon, kag iban pa.",
+    "viewServices": "Tan-awa ang Serbisyo",
+    "viewAll": "Tan-awa ang Tanan nga Serbisyo",
+    "viewAllCategory": "Tan-awa Tanan"
+  },
+  "timeline": {
+    "title": "Kasaysayan ka {{name}}",
+    "showMore": "Ipakita ang Dugang",
+    "showLess": "Ipakita ang Diutay"
+  },
+  "weather": {
+    "title": "Balita sa Panahon",
+    "mapTitle": "Panahon kag Mapa ka {{name}}",
+    "loading": "Gina-load ang panahon...",
+    "unavailable": "Wara ti available nga datos sa panahon.",
+    "tapToPan": "I-tap para i-hulag ang mapa",
+    "lockToScroll": "I-lock ang mapa para mag-scroll",
+    "municipalHall": "Munisipyo ka {{name}}"
+  },
+  "forex": {
+    "title": "Baylohanay ka Kwarta"
+  },
+  "news": {
+    "title": "Pinakabag-o nga Balita kag Updates",
+    "badge": "Lokal nga Balita kag Updates ka San Jose",
+    "allOutlets": "Tanan nga Balitaan",
+    "empty": "Wara ti bag-o nga balita para sa San Jose.",
+    "readMore": "Basaha ang Bilog nga Artikulo"
+  },
+  "footer": {
+    "tagline": "Portal ka Komunidad",
+    "description": "Isara ka open-source nga proyekto nga nagatao ka klaro nga access sa mga serbisyo, lokal nga layi, kag pampubliko nga datos para sa mga pumuluyo ka {{name}}.",
+    "copyright": "2026 BetterSJ.org - Ang tanan nga sulod public domain luwas lang kon lain ang nakasaad.",
+    "builtBy": "Ginhimo ka Bonfire Base Studio",
+    "sitemap": "Sitemap"
+  },
+  "navbar": {
+    "home": "Umpisa",
+    "services": "Mga Serbisyo",
+    "statistics": "Estadistika",
+    "government": "Gobyerno",
+    "legislative": "Lehislatibo",
+    "transparency": "Transparency",
+    "contact": "Kontak",
+    "legislation": "Lehislasyon",
+    "openlgu": "OpenLGU",
+    "joinUs": "Apil Kanamon",
+    "about": "Parte Kanamon",
+    "officialGov": "Opisyal nga Gov.ph",
+    "officialGovShort": "Gov.ph",
+    "hotlines": "Hotlines",
+    "search": "Pangitaa",
+    "toggleMenu": "Buksi/Siraa ang Menu",
+    "selectLanguage": "Pilia ang Linggwahe",
+    "joinMovement": "Apil sa Komunidad",
+    "aboutPortal": "Parte sa {{name}}",
+    "contactUs": "Kontaka Kami"
+  },
+  "joinUs": {
+    "stripTitle": "Apil sa #CivicTech nga Kalihokan",
+    "stripSubtitle": "Bulig sa paghimo ka maayong palaabuton ka San Jose de Buenavista paagi sa teknolohiya",
+    "joinNow": "Apil Run",
+    "discord": "Discord",
+    "bannerTitle": "Apil sa #CivicTech nga Kalihokan",
+    "bannerSubtitle": "Bulig sa paghimo ka maayong palaabuton ka San Jose de Buenavista paagi sa teknolohiya.",
+    "bannerHighlight": "Ginapamunuan ka boluntaryo. Open source. Para sa komunidad.",
+    "joinMovement": "Apil sa Amon Kalihokan",
+    "or": "ukon",
+    "joinDiscord": "Apil sa Discord",
+    "features": "Imprastraktura • Pagtudlo • Komunidad • Open Data"
+  },
+  "data": {
+    "title": "Real-Time nga Datos",
+    "description": "Mag-access ka bag-o nga impormasyon parte sa panahon kag baylohanay ka kwarta.",
+    "weatherForecast": "Taya ka Panahon",
+    "realtimeConditions": "Karon nga kahimtangan",
+    "viewArrow": "Tan-awa →",
+    "weatherDescription": "Kuhaa ang karon nga kahimtangan ka panahon para sa San Jose de Buenavista.",
+    "moreCities": "Iban pa nga Banwa",
+    "forexRates": "Baylohanay ka Kwarta",
+    "liveExchange": "Karon nga baylohanay",
+    "forexDescription": "Sunda ang baylohanay ka kwarta halin sa Bangko Sentral ng Pilipinas (BSP).",
+    "moreCurrencies": "Iban pa nga Kwarta"
+  },
+  "promotion": {
+    "philsysTitle": "Pagrehistro ka PhilSys National ID",
+    "philsysDescription": "Magparehistro para sa imo Philippine Identification System (PhilSys) ID card kadya.",
+    "registerNow": "Magparehistro Run"
+  },
+  "government": {
+    "title": "Lokal nga Gobyerno ka Banwa ka San Jose de Buenavista",
+    "description": "Kilalaha ang mga opisina, konseho, kag mga lokal nga yunit nga nagabug-os sa Gobyerno ka Banwa ka San Jose de Buenavista.",
+    "barangaysCount": "{{count}} ka Barangay",
+    "departmentsCount": "{{count}} ka Departamento",
+    "electedOfficialsBadge": "Mga Napilian nga Opisyal",
+    "executiveTitle": "Sanga nga Ehekutibo",
+    "executiveDescription": "Ginapamunuan ka Mayor nga responsable sa pagpatuman ka mga polisiya, programa, kag ordinansa ka banwa.",
+    "legislativeTitle": "Sanga nga Lehislatibo",
+    "legislativeDescription": "Ginabug-os ka Sangguniang Bayan nga responsable sa paghimo ka mga lokal nga layi.",
+    "barangaysTitle": "Mga Barangay",
+    "barangaysDescription": "Mga lokal nga yunit sa sulod ka banwa nga ginapamunuan ka mga napilian nga opisyal nga nagadumala sa serbisyo ka komunidad.",
+    "departmentsTitle": "Mga Departamento ka Banwa",
+    "departmentsDescription": "Mga departamento kag opisina ka banwa nga responsable sa mga espesipiko nga serbisyo.",
+    "electedofficialsTitle": "Mga Napilian nga Opisyal",
+    "electedofficialsDescription": "Ang mga napilian nga lider ka Ehekutibo kag Lehislatibo nga responsable sa polisiya kag layi.",
+    "learnMore": "Dugang nga Impormasyon",
+    "directoryTitle": "Opisyal nga Direktoryo",
+    "directoryDescription": "Pangitaa ang impormasyon sa pagkontak ka mga opisyal kag opisina ka gobyerno.",
+    "viewDirectory": "Tan-awa ang Direktoryo"
+  }
+}

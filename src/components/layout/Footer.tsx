@@ -50,13 +50,11 @@ export const Footer: FC = () => {
                 className='h-10 w-auto max-w-[220px] object-contain object-left md:h-12'
               />
               <div className='text-[10px] font-bold tracking-widest text-kapwa-text-disabled uppercase'>
-                {config.portal.footerTagline}
+                {t('footer.tagline')}
               </div>
             </div>
             <p className='max-w-sm text-sm leading-relaxed text-kapwa-text-disabled'>
-              An open-source initiative providing transparent access to
-              municipal services, local legislation, and public data for the
-              people of {config.lgu.name}.
+              {t('footer.description', { name: config.lgu.name })}
             </p>
             <div className='flex space-x-4'>
               {footerNavigation.socialLinks.map(link => (
@@ -118,7 +116,7 @@ export const Footer: FC = () => {
               rel='noreferrer'
               className='text-[10px] font-bold tracking-widest text-kapwa-text-disabled uppercase hover:text-kapwa-text-inverse'
             >
-              Built by Bonfire Base Studio
+              {t('footer.builtBy')}
             </a>
             <a
               href='https://github.com/bonfire404/bettersanjose'
@@ -132,7 +130,7 @@ export const Footer: FC = () => {
               to='/sitemap'
               className='text-[10px] font-bold tracking-widest text-kapwa-text-disabled uppercase hover:text-kapwa-text-inverse'
             >
-              Sitemap
+              {t('footer.sitemap')}
             </Link>
             {/* <Link to='/accessibility' className='text-[10px] font-bold text-kapwa-text-disabled hover:text-kapwa-text-inverse uppercase tracking-widest'>Accessibility</Link> */}
           </div>

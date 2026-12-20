@@ -1,0 +1,93 @@
+{
+  "title": "Parte sa BetterSJ",
+  "whyBuilding": {
+    "title": "Andut Ginahimo Namon Dya nga Proyekto",
+    "intro": "Ang kahimtangan ka mga website ka gobyerno sa Pilipinas, labi na ang mayor nga portal",
+    "govPhLink": "www.gov.ph",
+    "challenges": ", may mga pagpanghangkat para sa mga pumuluyo:",
+    "challengesList": [
+      "Kinahanglan ka regular nga pag-update ka impormasyon agud makita ka mga pumuluyo ang pinakabag-o nga serbisyo.",
+      "Kinahanglan ka mas mahapos nga pagpangita kag mas klaro nga mga link para madasig makita ang kinahanglanon.",
+      "Ang pareho kag maayo nga disenyo sa tanan nga pahina nagatao ka mas organisado nga eksperyensya.",
+      "Ang dugang nga accessibility nagabulig agud mangin bukas kag mahapos gamiton ka tanan nga pumuluyo.",
+      "Dya nga mga pagpauswag mahimo mangin modelo para sa iban pa nga website ka lokal nga gobyerno."
+    ],
+    "conclusion": "Dya nga mga problema nagahimo ka sablag sa mga pumuluyo nga nagakinahanglan ka serbisyo kag impormasyon ka gobyerno."
+  },
+  "mission": {
+    "title": "Amon Misyon",
+    "intro": "Isara kami ka proyekto nga ginapamunuan ka mga boluntaryo agud magtao ka mas maayo nga portal para sa San Jose de Buenavista, Antique.",
+    "goalsIntro": "Amon mga handum amo ang",
+    "goalsList": [
+      "Paghimo ka portal nga ginadumalahan ka mga boluntaryo kag nagapakita ka kultura ka Antique",
+      "Open Source kag Open Data nga mga proyekto para sa mas maayo nga pagbuligay",
+      "Paghimo ka mahapos nga nabigasyon kag pagpangita",
+      "Pagsiguro ka accessibility para sa tanan nga pumuluyo, lakip ang mga may kapansanan",
+      "Pagtao ka husto kag updated nga impormasyon parte sa serbisyo ka gobyerno",
+      "Pagtukod ka modelo kon paano dapat maghulag ang digital nga serbisyo publiko"
+    ]
+  },
+  "features": {
+    "title": "Mga Feature",
+    "list": [
+      "Moderno kag responsive nga disenyo para sa tanan nga device",
+      "Kompleto nga direktoryo ka mga serbisyo kag opisina ka gobyerno",
+      "Mahapos nga nabigasyon kag pagpangita",
+      "Accessibility features para sa tanan nga gumagamit",
+      "Regular nga pag-update kag pagmentinar"
+    ]
+  },
+  "volunteer": {
+    "title": "Apil Kanamon bilang Boluntaryo",
+    "intro": "Nagapangita kami ka mga dedikado nga indibidwal nga gusto magbulig sa pagpauswag ka BetterSJ:",
+    "technical": {
+      "title": "Teknikal",
+      "skills": [
+        "Frontend kag backend developers",
+        "UX/UI designers",
+        "Accessibility experts",
+        "QA testers"
+      ]
+    },
+    "content": {
+      "title": "Sulod kag Impormasyon",
+      "skills": [
+        "Mga manunulat kag editor",
+        "Mga manugbadbad (Kinaray-a, Filipino, kag iban pa nga lokal nga linggwahe)",
+        "Project managers",
+        "Mga mananaliksik"
+      ]
+    },
+    "callToAction": {
+      "title": "Handa kaw magbulig?",
+      "description": "Kon gusto mo mag-ambag, magkontak lang kanamon sa",
+      "email": "bonfire@base69.studio",
+      "alternative": "ukon magbukas ka issue sa amon repository."
+    }
+  },
+  "bugReport": {
+    "title": "Mag-report ka Bug",
+    "intro": "May nakita kaw nga problema sa website? Buligi kami nga maayad dya!",
+    "steps": [
+      "Magbukas ka issue sa amon repository",
+      "Gamita ang bug report template",
+      "Ihatag ang tanan nga detalye, lakip ang:"
+    ],
+    "bugDetails": [
+      "Ang imo ginahimo",
+      "Ang imo ginalauman nga matabo",
+      "Ang tuod-tuod nga natabo",
+      "Screenshots kon may ara"
+    ],
+    "alternative": {
+      "text": "Pwede man mag-email kanamon sa",
+      "email": "bonfire@base69.studio"
+    }
+  },
+  "license": {
+    "title": "Lisensya",
+    "description": "Dya nga proyekto ginpagwa sa idalom ka",
+    "ccLink": "Creative Commons CC0",
+    "explanation": "dedikasyon. Buot hambalon dya nga pwede gamiton ka bisan sin-o para sa bisan ano nga katuyuan sa public domain."
+  }
+}

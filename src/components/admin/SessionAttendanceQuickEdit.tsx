@@ -138,8 +138,10 @@ export default function SessionAttendanceQuickEdit({
 
   if (loading) {
     return (
-      <div className='flex items-center justify-center py-8'>
-        <div className='border-t-primary-500 border-kapwa-border-weak h-6 w-6 animate-spin rounded-full border-3' />
+      <div role='status' aria-label='Loading attendance' className='space-y-2 py-4'>
+        <div className='bg-kapwa-bg-active h-4 w-1/2 animate-pulse rounded' />
+        <div className='bg-kapwa-bg-hover h-8 w-full animate-pulse rounded-md' />
+        <div className='bg-kapwa-bg-hover h-8 w-full animate-pulse rounded-md' />
       </div>
     );
   }

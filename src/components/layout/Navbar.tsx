@@ -72,13 +72,13 @@ export const Navbar: FC = () => {
               to='/join-us'
               className='text-kapwa-text-brand hover:text-kapwa-text-link-hover hidden text-[10px] font-bold tracking-widest whitespace-nowrap uppercase md:inline-flex md:text-xs'
             >
-              🚀 Join Us
+              🚀 {t('navbar.joinUs')}
             </Link>
             <Link
               to='/about'
               className='hover:text-kapwa-text-brand hidden text-[10px] font-bold tracking-widest whitespace-nowrap text-kapwa-text-support uppercase md:inline-flex md:text-xs'
             >
-              About
+              {t('navbar.about')}
             </Link>
             <a
               href={config.lgu.officialWebsite}
@@ -86,18 +86,22 @@ export const Navbar: FC = () => {
               rel='noreferrer'
               className='hover:text-kapwa-text-brand inline-flex text-[9px] font-bold tracking-widest whitespace-nowrap text-kapwa-text-support uppercase sm:text-[10px] md:text-xs'
             >
-              <span className='inline sm:hidden'>Gov.ph</span>
-              <span className='hidden sm:inline'>Official Gov.ph</span>
+              <span className='inline sm:hidden'>
+                {t('navbar.officialGovShort')}
+              </span>
+              <span className='hidden sm:inline'>
+                {t('navbar.officialGov')}
+              </span>
             </a>
             <Link
               to='https://hotlines.bettergov.ph/?city=san%20jose&province=antique'
               className='hover:text-kapwa-text-brand inline-flex text-[9px] font-bold tracking-widest whitespace-nowrap text-kapwa-text-support uppercase sm:text-[10px] md:text-xs'
             >
-              Hotlines
+              {t('navbar.hotlines')}
             </Link>
             <div className='flex items-center pl-2 border-l shrink-0 border-kapwa-border-weak'>
               <select
-                aria-label='Select Language'
+                aria-label={t('navbar.selectLanguage')}
                 value={i18n.language}
                 onChange={e => changeLanguage(e.target.value as LanguageType)}
                 className='cursor-pointer bg-transparent text-[9px] font-bold tracking-widest text-kapwa-text-support uppercase outline-none sm:text-[10px] md:text-xs'
@@ -291,21 +295,21 @@ export const Navbar: FC = () => {
                 onClick={closeMenu}
                 className='block p-4 text-xs font-black tracking-widest uppercase text-kapwa-text-brand'
               >
-                🚀 Join the Revolution
+                🚀 {t('navbar.joinMovement')}
               </Link>
               <Link
                 to='/about'
                 onClick={closeMenu}
                 className='block p-4 text-xs font-bold tracking-widest uppercase text-kapwa-text-support'
               >
-                About {config.portal.name}
+                {t('navbar.aboutPortal', { name: config.portal.name })}
               </Link>
               <Link
                 to='/contact'
                 onClick={closeMenu}
                 className='block p-4 text-xs font-bold tracking-widest uppercase text-kapwa-text-support'
               >
-                Contact Us
+                {t('navbar.contactUs')}
               </Link>
             </div>
           </div>

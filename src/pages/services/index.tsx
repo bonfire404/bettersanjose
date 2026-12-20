@@ -6,6 +6,7 @@ import { SearchXIcon } from 'lucide-react';
 
 import { Badge } from '@/components/ui/Badge';
 import { CardGrid } from '@/components/ui/Card';
+import { CardSkeleton } from '@/components/ui/Skeletons';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { filterServices } from '@/lib/services';
 
@@ -172,9 +173,13 @@ export default function ServicesPage() {
         {filteredServices.length > currentPage * ITEMS_PER_PAGE && (
           <div
             ref={loadMoreRef}
-            className='flex justify-center py-12 col-span-full'
+            role='status'
+            aria-label='Loading more services'
+            className='col-span-full grid grid-cols-1 gap-4 py-6 sm:grid-cols-2 lg:grid-cols-3'
           >
-            <div className='border-kapwa-border-brand h-6 w-6 animate-spin rounded-full border-2 border-t-transparent' />
+            <CardSkeleton />
+            <CardSkeleton />
+            <CardSkeleton />
           </div>
         )}
       </CardGrid>

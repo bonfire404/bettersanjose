@@ -1,30 +1,140 @@
 {
+  "banner": {
+    "title": "Nasa Ilalim ng Development:",
+    "message": "Ang ilang talaan at dataset ng munisipyo ay kasalukuyan pang ina-update at bineberipika.",
+    "reportUpdate": "Mag-ulat ng update",
+    "dismiss": "Isara ang paalala"
+  },
   "hero": {
     "title": "Maligayang Pagdating sa BetterSJ",
-    "subtitle": "Ang volunteer-run portal ng Munisipalidad ng San Jose de Buenavista. Maghanap ng impormasyon, i-access ang mga serbisyo ng pamahalaan, manatiling updated sa pinakabagong balita tungkol sa San Jose de Buenavista.",
-    "quickAccess": "Mabilisang Puntahan"
+    "subtitle": "Ang volunteer-run portal ng Munisipalidad ng San Jose de Buenavista. Maghanap ng impormasyon, i-access ang mga serbisyo ng pamahalaan, at manatiling updated sa pinakabagong balita tungkol sa San Jose de Buenavista.",
+    "searchPlaceholder": "Maghanap ng serbisyo...",
+    "quickAccess": "Mabilisang Puntahan",
+    "nationalId": "National ID",
+    "birthCertificate": "Birth Certificate",
+    "businessRegistration": "Pagpaparehistro ng Negosyo",
+    "cards": {
+      "financialTitle": "Ulat Pinansyal",
+      "financialDesc": "Badyet at kita ng munisipyo",
+      "infrastructureTitle": "Imprastraktura",
+      "infrastructureDesc": "Subaybayan ang mga proyekto",
+      "legislationTitle": "Lehislasyon",
+      "legislationDesc": "Mga ordinansa at resolusyon",
+      "statisticsTitle": "Estadistika",
+      "statisticsDesc": "Populasyon at demograpiya"
+    }
   },
   "services": {
-    "title": "Mga Sikat na Serbisyo"
+    "title": "Mga Sikat na Serbisyo",
+    "governmentServices": "Mga Serbisyo ng Pamahalaan",
+    "description": "Mabilis at madaling i-access ang mga opisyal na serbisyo ng pamahalaan. Hanapin ang kailangan mo para sa dokumento, negosyo, edukasyon, at iba pa.",
+    "viewServices": "Tingnan ang Serbisyo",
+    "viewAll": "Tingnan Lahat ng Serbisyo",
+    "viewAllCategory": "Tingnan Lahat"
+  },
+  "timeline": {
+    "title": "Kasaysayan ng {{name}}",
+    "showMore": "Magpakita pa",
+    "showLess": "Magpakita ng mas kaunti"
   },
   "weather": {
-    "title": "Mga Update sa Panahon"
+    "title": "Mga Update sa Panahon",
+    "mapTitle": "Panahon at Mapa ng {{name}}",
+    "loading": "Nilo-load ang panahon...",
+    "unavailable": "Walang available na datos sa panahon.",
+    "tapToPan": "I-tap upang igalaw ang mapa",
+    "lockToScroll": "I-lock ang mapa para mag-scroll",
+    "municipalHall": "Munisipyo ng {{name}}"
   },
   "forex": {
     "title": "Palitan ng Pera"
   },
   "news": {
-    "title": "Pinakabagong Balita at Updates"
+    "title": "Pinakabagong Balita at Updates",
+    "badge": "Lokal na Balita at Updates ng San Jose",
+    "allOutlets": "Lahat ng Pinagmulan",
+    "empty": "Walang bagong balita para sa San Jose.",
+    "readMore": "Basahin ang Buong Artikulo"
   },
   "footer": {
-    "copyright": "2026 BetterSJ.org - Lahat ng nilalaman ay public domain maliban kung iba ang nakasaad."
+    "tagline": "Portal ng Komunidad",
+    "description": "Isang open-source na inisyatiba na nagbibigay ng malinaw na access sa mga serbisyo, lokal na batas, at pampublikong datos para sa mga mamamayan ng {{name}}.",
+    "copyright": "2026 BetterSJ.org - Lahat ng nilalaman ay public domain maliban kung iba ang nakasaad.",
+    "builtBy": "Ginawa ng Bonfire Base Studio",
+    "sitemap": "Sitemap"
   },
   "navbar": {
-    "philippines": "Pilipinas",
+    "home": "Tahanan",
     "services": "Mga Serbisyo",
-    "travel": "Paglalakbay",
+    "statistics": "Estadistika",
     "government": "Pamahalaan",
-    "flood control projects": "Mga Proyekto sa Pagkontrol ng Baha",
-    "openlgu": "OpenLGU"
+    "legislative": "Lehislatibo",
+    "transparency": "Transparency",
+    "contact": "Kontak",
+    "legislation": "Lehislasyon",
+    "openlgu": "OpenLGU",
+    "joinUs": "Sumali",
+    "about": "Tungkol",
+    "officialGov": "Opisyal na Gov.ph",
+    "officialGovShort": "Gov.ph",
+    "hotlines": "Hotlines",
+    "search": "Maghanap",
+    "toggleMenu": "I-toggle ang Menu",
+    "selectLanguage": "Pumili ng Wika",
+    "joinMovement": "Sumali sa Komunidad",
+    "aboutPortal": "Tungkol sa {{name}}",
+    "contactUs": "Makipag-ugnayan"
+  },
+  "joinUs": {
+    "stripTitle": "Sumali sa #CivicTech Revolution",
+    "stripSubtitle": "Tumulong sa pagbuo ng kinabukasan ng San Jose de Buenavista sa pamamagitan ng teknolohiya",
+    "joinNow": "Sumali Na",
+    "discord": "Discord",
+    "bannerTitle": "Sumali sa #CivicTech Revolution",
+    "bannerSubtitle": "Tumulong sa pagbuo ng kinabukasan ng San Jose de Buenavista sa pamamagitan ng teknolohiya.",
+    "bannerHighlight": "Pinamumunuan ng boluntaryo. Open source. Para sa komunidad.",
+    "joinMovement": "Sumali sa Aming Kilusan",
+    "or": "o",
+    "joinDiscord": "Sumali sa Discord",
+    "features": "Imprastraktura • Mentorship • Komunidad • Open Data"
+  },
+  "data": {
+    "title": "Real-Time na Serbisyo sa Datos",
+    "description": "Mag-access ng napapanahong impormasyon sa panahon at palitan ng pera.",
+    "weatherForecast": "Taya ng Panahon",
+    "realtimeConditions": "Kasalukuyang kondisyon",
+    "viewArrow": "Tingnan →",
+    "weatherDescription": "Kunin ang kasalukuyang kalagayan ng panahon at taya para sa San Jose de Buenavista.",
+    "moreCities": "Iba pang Lungsod",
+    "forexRates": "Palitan ng Pera",
+    "liveExchange": "Kasalukuyang palitan",
+    "forexDescription": "Subaybayan ang palitan ng pera mula sa Bangko Sentral ng Pilipinas (BSP).",
+    "moreCurrencies": "Iba pang Pera"
+  },
+  "promotion": {
+    "philsysTitle": "Rehistrasyon ng PhilSys National ID",
+    "philsysDescription": "Magparehistro para sa iyong Philippine Identification System (PhilSys) ID card ngayon.",
+    "registerNow": "Magparehistro Na"
+  },
+  "government": {
+    "title": "Lokal na Pamahalaan ng Munisipalidad ng San Jose de Buenavista",
+    "description": "Alamin ang tungkol sa mga pangunahing opisina, konseho, at lokal na yunit ng Pamahalaang Munisipal ng San Jose de Buenavista.",
+    "barangaysCount": "{{count}} na Barangay",
+    "departmentsCount": "{{count}} na Departamento",
+    "electedOfficialsBadge": "Mga Halal na Opisyal",
+    "executiveTitle": "Sangay ng Ehekutibo",
+    "executiveDescription": "Pinamumunuan ng Mayor, responsable sa pagpapatupad ng mga polisiya, programa, at ordinansa.",
+    "legislativeTitle": "Sangay ng Lehislatibo",
+    "legislativeDescription": "Binubuo ng Sangguniang Bayan, responsable sa paggawa ng mga lokal na batas.",
+    "barangaysTitle": "Mga Barangay",
+    "barangaysDescription": "Mga lokal na yunit sa loob ng munisipyo na pinamumunuan ng mga halal na opisyal.",
+    "departmentsTitle": "Mga Departamento ng Munisipyo",
+    "departmentsDescription": "Mga departamento at ahensya ng munisipyo na responsable sa pamamahala.",
+    "electedofficialsTitle": "Mga Halal na Opisyal",
+    "electedofficialsDescription": "Ang mga halal na pinuno ng Ehekutibo at Lehislatibo.",
+    "learnMore": "Alamin Pa",
+    "directoryTitle": "Opisyal na Direktoryo",
+    "directoryDescription": "Maghanap ng impormasyon sa pagkontak ng mga opisyal at opisina ng pamahalaan.",
+    "viewDirectory": "Tingnan ang Direktoryo"
   }
 }
