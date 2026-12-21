@@ -60,7 +60,7 @@ BetterSJ is designed to be easily adapted for any Local Government Unit (LGU) in
 | `lgu.type` | LGU type | "municipality" or "city" |
 | `lgu.officialWebsite` | Official LGU website | "[sanjosedebuenavista.gov.ph](https://sanjosedebuenavista.gov.ph)" |
 | `portal.name` | Portal name | "BetterSJ" |
-| `portal.baseUrl` | Portal base URL | "[bettersj.org](https://bettersj.org)" |
+| `portal.baseUrl` | Portal base URL | "[bettersanjose.org](https://bettersanjose.vercel.app)" |
 | `portal.tagline` | Portal tagline | "Community Powered San Jose, Antique Portal" |
 
 **Note:** See [`FORKING.md`](./FORKING.md) for comprehensive forking instructions including database setup for legislative data.
@@ -268,7 +268,7 @@ BetterSJ aggregates data from multiple sources:
 
 ## 📞 Contact and Support
 
-- **Website**: [bettersj.org](https://bettersj.org)
+- **Website**: [bettersanjose.org](https://bettersanjose.vercel.app) *(links to Vercel while domain setup is pending)*
 - **GitHub Repository**: [github.com/bonfire404/bettersanjose](https://github.com/bonfire404/bettersanjose)
 - **Maintainer**: Maintained by [Bonfire Base Studio](https://bonfire.base69.studio)
 - **Email**: [bonfire@base69.studio](mailto:bonfire@base69.studio)
