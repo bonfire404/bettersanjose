@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
 
-import { ExternalLink, LucideIcon } from 'lucide-react';
+import { ArrowSquareOut as ExternalLink, Icon as LucideIcon } from '@phosphor-icons/react';
 
 import { cn } from '@/lib/utils';
 

@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-import { Plus, Search, User } from 'lucide-react';
+import { Plus, MagnifyingGlass as Search, User } from '@phosphor-icons/react';
 
 interface Person {
   id: string;

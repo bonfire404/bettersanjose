@@ -2,19 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  Calendar,
-  Check,
-  CheckSquare,
-  ChevronLeft,
-  ChevronRight,
-  Edit3,
-  FileText,
-  RefreshCw,
-  Square,
-  User,
-  Users,
-} from 'lucide-react';
+import { CalendarBlank as Calendar, Check, CheckSquare, CaretLeft as ChevronLeft, CaretRight as ChevronRight, PencilSimple as Edit3, FileText, ArrowsClockwise as RefreshCw, Square, User, Users } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

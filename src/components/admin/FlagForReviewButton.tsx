@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { Banner } from '@bettergov/kapwa/banner';
 import { Label } from '@bettergov/kapwa/label';
 import { Button } from '@bettergov/kapwa/button';
-import { AlertTriangle, Check, Flag } from 'lucide-react';
+import { Warning as AlertTriangle, Check, Flag } from '@phosphor-icons/react';
 
 interface BannerState {
   message: string;

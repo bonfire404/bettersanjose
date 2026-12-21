@@ -1,12 +1,6 @@
 import { Link } from 'react-router-dom';
 
-import {
-  BookOpen,
-  Calendar,
-  ChevronRight,
-  FileText,
-  ScrollText,
-} from 'lucide-react';
+import { BookOpen, CalendarBlank as Calendar, CaretRight as ChevronRight, FileText, Scroll as ScrollText } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

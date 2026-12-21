@@ -1,4 +1,4 @@
-import { Calendar, ChevronDown, ChevronRight, FileText } from 'lucide-react';
+import { CalendarBlank as Calendar, CaretDown as ChevronDown, CaretRight as ChevronRight, FileText } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

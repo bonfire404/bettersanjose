@@ -1,4 +1,4 @@
-import { Banknote, ChevronDown, ChevronUp } from 'lucide-react';
+import { Money as Banknote, CaretDown as ChevronDown, CaretUp as ChevronUp } from '@phosphor-icons/react';
 import { useState } from 'react';
 import type { ServiceFee } from '@/types/servicesTypes';
 

@@ -2,15 +2,7 @@ import { Suspense, lazy, useCallback, useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  AlertCircle,
-  CheckCircle,
-  ExternalLink,
-  Facebook,
-  FileText,
-  RefreshCw,
-  Search,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, CheckCircle, ArrowSquareOut as ExternalLink, FacebookLogo as Facebook, FileText, ArrowsClockwise as RefreshCw, MagnifyingGlass as Search } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card } from '@/components/ui/Card';

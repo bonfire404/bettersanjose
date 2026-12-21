@@ -1,12 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  MailIcon,
-  MapPinIcon,
-  PhoneIcon,
-  GlobeIcon,
-  ClockIcon,
-} from 'lucide-react';
+import { EnvelopeSimple as MailIcon, MapPin as MapPinIcon, Phone as PhoneIcon, Globe as GlobeIcon, Clock as ClockIcon } from '@phosphor-icons/react';
 
 import { PageHero, type BreadcrumbItem, DetailSection } from './PageLayouts';
 import {

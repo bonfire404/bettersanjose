@@ -1,18 +1,6 @@
 import { FC } from 'react';
 
-import {
-  AlertCircleIcon,
-  CheckCircleIcon,
-  EyeIcon,
-  GlobeIcon,
-  InfoIcon,
-  KeyboardIcon,
-  MailIcon,
-  MousePointerIcon,
-  PhoneIcon,
-  SmartphoneIcon,
-  Volume2Icon,
-} from 'lucide-react';
+import { WarningCircle as AlertCircleIcon, CheckCircle as CheckCircleIcon, Eye as EyeIcon, Globe as GlobeIcon, Info as InfoIcon, Keyboard as KeyboardIcon, EnvelopeSimple as MailIcon, Cursor as MousePointerIcon, Phone as PhoneIcon, DeviceMobile as SmartphoneIcon, SpeakerHigh as Volume2Icon } from '@phosphor-icons/react';
 
 import {
   PageHeader,
@@ -309,10 +297,10 @@ const AccessibilityPage: FC = () => {
                   Send us your accessibility feedback or request assistance.
                 </p>
                 <a
-                  href='mailto:accessibility@bettergov.ph'
+                  href='mailto:bonfire@base69.studio'
                   className='text-kapwa-text-brand hover:text-kapwa-text-brand font-medium'
                 >
-                  accessibility@bettergov.ph
+                  bonfire@base69.studio
                 </a>
               </div>
 

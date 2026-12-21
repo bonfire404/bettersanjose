@@ -2,7 +2,7 @@ import { FC } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { AlertCircleIcon, ChevronRightIcon, PhoneIcon } from 'lucide-react';
+import { WarningCircle as AlertCircleIcon, CaretRight as ChevronRightIcon, Phone as PhoneIcon } from '@phosphor-icons/react';
 
 import hotlinesData from '../../data/philippines_hotlines.json';
 

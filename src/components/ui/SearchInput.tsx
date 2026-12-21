@@ -1,7 +1,7 @@
 // src/components/ui/SearchInput.tsx
 import { InputHTMLAttributes, ReactNode } from 'react';
 
-import { SearchIcon, XIcon } from 'lucide-react';
+import { MagnifyingGlass as SearchIcon, X as XIcon } from '@phosphor-icons/react';
 
 import { cn } from '../../lib/utils';
 

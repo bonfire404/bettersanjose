@@ -2,14 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  AlertCircle,
-  CheckCircle,
-  RefreshCw,
-  RotateCcw,
-  Trash2,
-  Users,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, CheckCircle, ArrowsClockwise as RefreshCw, ArrowCounterClockwise as RotateCcw, Trash as Trash2, Users } from '@phosphor-icons/react';
 
 import { Card, CardContent } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';

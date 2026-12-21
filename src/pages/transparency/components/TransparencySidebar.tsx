@@ -1,4 +1,4 @@
-import { CreditCard, Hammer, Truck } from 'lucide-react';
+import { CreditCard, Hammer, Truck } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 
 import { Link, useOutletContext } from 'react-router-dom';
 
-import { Calendar, ChevronRight, FileText, Users } from 'lucide-react';
+import { CalendarBlank as Calendar, CaretRight as ChevronRight, FileText, Users } from '@phosphor-icons/react';
 import {
   IndexPageLayout,
   type BreadcrumbItem,

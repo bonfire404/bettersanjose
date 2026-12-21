@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import { AlertCircle, UserCheck, UserX } from 'lucide-react';
+import { WarningCircle as AlertCircle, UserCheck, UserMinus as UserX } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 

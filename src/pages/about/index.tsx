@@ -3,19 +3,7 @@ import { FC } from 'react';
 import { Link } from 'react-router-dom';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  BuildingIcon,
-  GlobeIcon,
-  HeartIcon,
-  LightbulbIcon,
-  MessageCircleIcon,
-  RocketIcon,
-  ServerIcon,
-  StarIcon,
-  TargetIcon,
-  UsersIcon,
-  ZapIcon,
-} from 'lucide-react';
+import { Building as BuildingIcon, Globe as GlobeIcon, Heart as HeartIcon, Lightbulb as LightbulbIcon, ChatCircle as MessageCircleIcon, RocketLaunch as RocketIcon, HardDrives as ServerIcon, Star as StarIcon, Target as TargetIcon, Users as UsersIcon, Lightning as ZapIcon } from '@phosphor-icons/react';
 import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 

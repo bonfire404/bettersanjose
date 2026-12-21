@@ -1,16 +1,6 @@
 import { Link } from 'react-router-dom';
 
-import {
-  ChevronRight,
-  ExternalLink,
-  FileText,
-  HardHat,
-  HeartHandshake,
-  Landmark,
-  Search,
-  ShoppingBag,
-  Users,
-} from 'lucide-react';
+import { CaretRight as ChevronRight, ArrowSquareOut as ExternalLink, FileText, HardHat, Handshake as HeartHandshake, Bank as Landmark, MagnifyingGlass as Search, ShoppingBag, Users } from '@phosphor-icons/react';
 
 import { DetailSection } from '@/components/layout/PageLayouts';
 import { Badge } from '@/components/ui/Badge';

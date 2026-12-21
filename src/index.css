@@ -156,6 +156,33 @@
       opacity: 1;
     }
   }
+
+  @keyframes pageEnter {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeUp {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+:root {
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-soft: cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 @layer base {
@@ -219,6 +246,29 @@
   .cv-auto {
     content-visibility: auto;
     contain-intrinsic-size: auto 480px;
+  }
+
+  .animate-page-enter {
+    animation: pageEnter 280ms var(--ease-out-expo) both;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 480ms var(--ease-out-expo) both;
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+    transition:
+      opacity 560ms var(--ease-out-expo),
+      transform 560ms var(--ease-out-expo);
+    will-change: opacity, transform;
+  }
+
+  .reveal-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    will-change: auto;
   }
 }
 

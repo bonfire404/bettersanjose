@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 
-import { Coins, Landmark, Wallet } from 'lucide-react';
+import { Coins, Bank as Landmark, Wallet } from '@phosphor-icons/react';
 
 import { StatGrid } from '@/components/ui/StatCard';
 import { Badge } from '@/components/ui/Badge';

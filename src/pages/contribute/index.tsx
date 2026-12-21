@@ -2,20 +2,7 @@ import { useMemo, useState } from 'react';
 
 import { Link, useSearchParams } from 'react-router-dom';
 
-import {
-  AlertCircle,
-  AlertTriangle,
-  CheckCircle2,
-  CheckSquare,
-  ClipboardList,
-  Eye,
-  FileText,
-  Github,
-  Globe,
-  RotateCcw,
-  Search,
-  Square,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, Warning as AlertTriangle, CheckCircle as CheckCircle2, CheckSquare, ClipboardText as ClipboardList, Eye, FileText, GithubLogo as Github, Globe, ArrowCounterClockwise as RotateCcw, MagnifyingGlass as Search, Square } from '@phosphor-icons/react';
 import { useForm } from 'react-hook-form';
 
 import { DetailSection, ModuleHeader } from '@/components/layout/PageLayouts';

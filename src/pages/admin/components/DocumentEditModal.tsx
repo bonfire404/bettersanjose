@@ -2,15 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  AlertCircle,
-  Calendar,
-  ExternalLink,
-  FileText,
-  Save,
-  User,
-  X,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, CalendarBlank as Calendar, ArrowSquareOut as ExternalLink, FileText, FloppyDisk as Save, User, X } from '@phosphor-icons/react';
 
 import PersonSearchAutocomplete from '@/components/admin/PersonSearchAutocomplete';
 import SessionAttendanceQuickEdit from '@/components/admin/SessionAttendanceQuickEdit';

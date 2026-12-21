@@ -1,4 +1,4 @@
-import { Landmark, ReceiptText, Scale, Vault } from 'lucide-react';
+import { Bank as Landmark, Receipt as ReceiptText, Scales as Scale, Vault } from '@phosphor-icons/react';
 
 import { StatsCard } from '@/components/data-display/StatsUI';
 

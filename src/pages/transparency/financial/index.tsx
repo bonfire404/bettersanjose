@@ -1,10 +1,4 @@
-import {
-  BarChart2Icon,
-  Info,
-  Landmark,
-  ReceiptText,
-  ShieldCheck,
-} from 'lucide-react';
+import { ChartBar as BarChart2Icon, Info, Bank as Landmark, Receipt as ReceiptText, ShieldCheck } from '@phosphor-icons/react';
 
 import {
   Breadcrumb,

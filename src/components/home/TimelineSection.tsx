@@ -1,17 +1,7 @@
 import { useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  ChevronDown,
-  Feather,
-  Gavel,
-  Leaf,
-  LucideIcon,
-  MapPin,
-  Mountain,
-  Scroll,
-  Waves,
-} from 'lucide-react';
+import { CaretDown as ChevronDown, Feather, Gavel, Leaf, Icon as LucideIcon, MapPin, Mountains as Mountain, Scroll, Waves } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent } from '@/components/ui/Card';

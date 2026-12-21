@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import { Calendar, Check, Users, X } from 'lucide-react';
+import { CalendarBlank as Calendar, Check, Users, X } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';

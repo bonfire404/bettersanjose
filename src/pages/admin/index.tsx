@@ -3,17 +3,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  Activity,
-  AlertTriangle,
-  ArrowRight,
-  Calendar,
-  CheckCircle,
-  FileText,
-  GitMerge,
-  RefreshCw,
-  User,
-} from 'lucide-react';
+import { Pulse as Activity, Warning as AlertTriangle, ArrowRight, CalendarBlank as Calendar, CheckCircle, FileText, GitMerge, ArrowsClockwise as RefreshCw, User } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';

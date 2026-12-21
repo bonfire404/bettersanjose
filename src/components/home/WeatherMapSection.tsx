@@ -6,22 +6,7 @@ import L from 'leaflet';
 import icon from 'leaflet/dist/images/marker-icon.png';
 import iconShadow from 'leaflet/dist/images/marker-shadow.png';
 import 'leaflet/dist/leaflet.css';
-import {
-  Cloud,
-  CloudDrizzle,
-  CloudLightning,
-  CloudMoon,
-  CloudRain,
-  CloudSnow,
-  CloudSun,
-  Droplet,
-  Hand,
-  LucideIcon,
-  MapPin,
-  Moon,
-  Sun,
-  Wind,
-} from 'lucide-react';
+import { Cloud, CloudRain as CloudDrizzle, CloudLightning, CloudMoon, CloudRain, CloudSnow, CloudSun, Drop as Droplet, Hand, Icon as LucideIcon, MapPin, Moon, Sun, Wind } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent } from '@/components/ui/Card';

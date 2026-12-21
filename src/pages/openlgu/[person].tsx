@@ -3,20 +3,7 @@ import { Link, useOutletContext, useParams } from 'react-router-dom';
 /* eslint-disable @typescript-eslint/no-explicit-any */
 // Type assertions for extended person properties
 
-import {
-  BookOpen,
-  Calendar,
-  CalendarCheck,
-  CheckCircle2,
-  ChevronRight,
-  Crown,
-  FileText,
-  ScrollText,
-  Shield,
-  User,
-  Users,
-  XCircle,
-} from 'lucide-react';
+import { BookOpen, CalendarBlank as Calendar, CalendarCheck, CheckCircle as CheckCircle2, CaretRight as ChevronRight, Crown, FileText, Scroll as ScrollText, Shield, User, Users, XCircle } from '@phosphor-icons/react';
 
 import { DetailSection, useBreadcrumbs } from '@/components/layout';
 import {

@@ -2,16 +2,7 @@ import { FC, ReactNode } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import {
-  Briefcase,
-  Building2,
-  ChevronRight,
-  FileCheck,
-  FileText,
-  Globe,
-  Home,
-  Waves,
-} from 'lucide-react';
+import { Briefcase, Buildings as Building2, CaretRight as ChevronRight, SealCheck as FileCheck, FileText, Globe, House as Home, Waves } from '@phosphor-icons/react';
 
 import { SEO } from '@/components/layout/SEO';
 

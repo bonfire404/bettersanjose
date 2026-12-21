@@ -8,16 +8,7 @@ import {
 /* eslint-disable @typescript-eslint/no-explicit-any */
 // Type assertions for extended document properties
 
-import {
-  Activity,
-  Calendar,
-  Download,
-  FileText,
-  Gavel,
-  Hash,
-  Landmark,
-  Users,
-} from 'lucide-react';
+import { Pulse as Activity, CalendarBlank as Calendar, DownloadSimple as Download, FileText, Gavel, Hash, Bank as Landmark, Users } from '@phosphor-icons/react';
 
 import FlagForReviewButton from '@/components/admin/FlagForReviewButton';
 import { DetailSection, useBreadcrumbs } from '@/components/layout';

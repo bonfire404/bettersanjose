@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import { Building2Icon, HomeIcon, UsersIcon } from 'lucide-react';
+import { Buildings as Building2Icon, House as HomeIcon, Users as UsersIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Badge } from '@/components/ui/Badge';

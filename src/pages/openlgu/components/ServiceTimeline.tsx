@@ -1,4 +1,4 @@
-import { Calendar, FileText, Users } from 'lucide-react';
+import { CalendarBlank as Calendar, FileText, Users } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 

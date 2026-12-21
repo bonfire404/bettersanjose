@@ -1,6 +1,6 @@
 import { Link, Outlet, useLocation } from 'react-router-dom';
 
-import { Building2Icon, ChevronRight, HomeIcon, UsersIcon } from 'lucide-react';
+import { Buildings as Building2Icon, CaretRight as ChevronRight, House as HomeIcon, Users as UsersIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { PageHeader, SectionBlock } from '@/components/layout';

@@ -1,7 +1,7 @@
 // Changed icon for variety
 import { useNavigate, useParams } from 'react-router-dom';
 
-import { MapPinIcon } from 'lucide-react';
+import { MapPin as MapPinIcon } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

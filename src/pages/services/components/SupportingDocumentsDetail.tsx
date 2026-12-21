@@ -1,12 +1,4 @@
-import {
-  CheckCircle2Icon,
-  ChevronDown,
-  ChevronUp,
-  FileText,
-  Info,
-  AlertCircle,
-  ChevronRight,
-} from 'lucide-react';
+import { CheckCircle as CheckCircle2Icon, CaretDown as ChevronDown, CaretUp as ChevronUp, FileText, Info, WarningCircle as AlertCircle, CaretRight as ChevronRight } from '@phosphor-icons/react';
 import { useState } from 'react';
 import { SupportingDocumentsDetail as SupportingDocumentsDetailType } from '@/types/citizens-charter';
 

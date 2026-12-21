@@ -7,7 +7,7 @@ import {
 } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import { Github, LogOut, Shield } from 'lucide-react';
+import { GithubLogo as Github, SignOut as LogOut, Shield } from '@phosphor-icons/react';
 
 import { Card, CardContent } from '@/components/ui/Card';
 

@@ -1,4 +1,4 @@
-import { Trophy, Users, Wallet } from 'lucide-react';
+import { Trophy, Users, Wallet } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

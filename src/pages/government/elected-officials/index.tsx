@@ -1,21 +1,10 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { SiFacebook } from '@icons-pack/react-simple-icons';
+import { FacebookLogo as SiFacebook } from '@phosphor-icons/react';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  ArrowRight,
-  BookOpenIcon,
-  Briefcase,
-  Gavel,
-  GlobeIcon,
-  Landmark,
-  MapPinIcon,
-  ShieldCheck,
-  UserIcon,
-  UsersIcon,
-} from 'lucide-react';
+import { ArrowRight, BookOpen as BookOpenIcon, Briefcase, Gavel, Globe as GlobeIcon, Bank as Landmark, MapPin as MapPinIcon, ShieldCheck, User as UserIcon, Users as UsersIcon } from '@phosphor-icons/react';
 
 import {
   ContactContainer,
@@ -40,6 +29,7 @@ interface ExecutiveOfficial {
   phone?: string;
   email?: string;
   website?: string;
+  photoUrl?: string;
   isElected: boolean;
   personId?: string;
 }
@@ -54,10 +44,40 @@ interface CouncilMember {
   role: string;
   contact?: string;
   website?: string;
+  photoUrl?: string;
   personId?: string;
 }
 
 // --- Sub-components ---
+
+function OfficialAvatar({
+  photoUrl,
+  alt,
+  className,
+  fallback,
+}: {
+  photoUrl?: string;
+  alt: string;
+  className: string;
+  fallback: JSX.Element;
+}) {
+  const [failed, setFailed] = useState(false);
+
+  if (photoUrl && !failed) {
+    return (
+      <img
+        src={photoUrl}
+        alt={alt}
+        loading='lazy'
+        decoding='async'
+        onError={() => setFailed(true)}
+        className={`${className} object-cover object-top`}
+      />
+    );
+  }
+
+  return fallback;
+}
 
 function ElectedLeaderCard({ leader }: { leader: ExecutiveOfficial }) {
   const isMayor =
@@ -68,15 +88,24 @@ function ElectedLeaderCard({ leader }: { leader: ExecutiveOfficial }) {
     <Card hover={!!leader.personId} className='group h-full'>
       <CardContent className='flex h-full flex-col items-center space-y-4 py-6 text-center'>
         <div className='relative'>
-          <div
-            className={`flex h-20 w-20 items-center justify-center rounded-full border-4 shadow-sm ${
-              isMayor
-                ? 'bg-kapwa-bg-surface border-kapwa-border-brand text-kapwa-text-brand'
-                : 'bg-kapwa-bg-surface text-kapwa-text-disabled border-kapwa-bg-accent-orange-default'
+          <OfficialAvatar
+            photoUrl={leader.photoUrl}
+            alt={`Hon. ${toTitleCase(leader.name)}`}
+            className={`h-20 w-20 rounded-full border-4 shadow-sm ${
+              isMayor ? 'border-kapwa-border-brand' : 'border-kapwa-bg-accent-orange-default'
             }`}
-          >
-            <Icon className='h-10 w-10' />
-          </div>
+            fallback={
+              <div
+                className={`flex h-20 w-20 items-center justify-center rounded-full border-4 shadow-sm ${
+                  isMayor
+                    ? 'bg-kapwa-bg-surface border-kapwa-border-brand text-kapwa-text-brand'
+                    : 'bg-kapwa-bg-surface text-kapwa-text-disabled border-kapwa-bg-accent-orange-default'
+                }`}
+              >
+                <Icon className='h-10 w-10' />
+              </div>
+            }
+          />
           {isMayor && (
             <div className='bg-kapwa-bg-brand-default text-kapwa-text-inverse absolute -right-1 -bottom-1 rounded-full border-2 border-white p-1.5 shadow-md'>
               <ShieldCheck className='h-3.5 w-3.5' />
@@ -156,9 +185,16 @@ function CouncilMemberCard({
       <CardContent className='flex h-full flex-col space-y-4 p-4'>
         {/* Row 1: Icon, Role, Name */}
         <div className='flex items-start gap-3'>
-          <div className='border-kapwa-border-brand bg-kapwa-bg-surface text-kapwa-text-brand group-hover:bg-kapwa-bg-brand-default group-hover:text-kapwa-text-inverse shrink-0 rounded-lg border p-2 shadow-sm transition-colors'>
-            <UserIcon className='h-5 w-5' />
-          </div>
+          <OfficialAvatar
+            photoUrl={member.photoUrl}
+            alt={toTitleCase(member.name)}
+            className='border-kapwa-border-brand h-10 w-10 shrink-0 rounded-lg border shadow-sm'
+            fallback={
+              <div className='border-kapwa-border-brand bg-kapwa-bg-surface text-kapwa-text-brand group-hover:bg-kapwa-bg-brand-default group-hover:text-kapwa-text-inverse shrink-0 rounded-lg border p-2 shadow-sm transition-colors'>
+                <UserIcon className='h-5 w-5' />
+              </div>
+            }
+          />
           <div className='min-w-0 flex-1'>
             <p className='text-kapwa-text-brand mb-0.5 text-[10px] font-bold tracking-widest uppercase'>
               {member.role}

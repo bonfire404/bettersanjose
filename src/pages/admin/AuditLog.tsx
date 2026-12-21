@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import { Download, FileText, RefreshCw } from 'lucide-react';
+import { DownloadSimple as Download, FileText, ArrowsClockwise as RefreshCw } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

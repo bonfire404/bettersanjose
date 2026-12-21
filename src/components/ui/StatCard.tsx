@@ -1,6 +1,6 @@
 import { HTMLAttributes, ReactNode } from 'react';
 
-import { ArrowDownRight, ArrowUpRight, LucideIcon } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Icon as LucideIcon } from '@phosphor-icons/react';
 
 import { Card, CardContent } from './Card';
 

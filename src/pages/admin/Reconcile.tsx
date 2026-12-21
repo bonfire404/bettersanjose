@@ -1,20 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  Check,
-  ChevronLeft,
-  ChevronRight,
-  Edit3,
-  Facebook,
-  FileText,
-  GitMerge,
-  Globe,
-  RefreshCw,
-  Save,
-  Undo,
-  User,
-} from 'lucide-react';
+import { Check, CaretLeft as ChevronLeft, CaretRight as ChevronRight, PencilSimple as Edit3, FacebookLogo as Facebook, FileText, GitMerge, Globe, ArrowsClockwise as RefreshCw, FloppyDisk as Save, ArrowArcLeft as Undo, User } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';

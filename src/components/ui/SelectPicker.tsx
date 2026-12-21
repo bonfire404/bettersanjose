@@ -7,7 +7,7 @@ import {
   useState,
 } from 'react';
 
-import { ChevronDownIcon, SearchIcon, XIcon } from 'lucide-react';
+import { CaretDown as ChevronDownIcon, MagnifyingGlass as SearchIcon, X as XIcon } from '@phosphor-icons/react';
 
 import { cn } from '../../lib/utils';
 

@@ -7,58 +7,59 @@
     "trunkline": "(036) 540-7153",
     "website": "https://sanjoseantique.gov.ph",
     "email": "vice_mayor@sanjoseantique.gov.ph",
+    "term": "2025–2028",
     "officials": [
       {
         "role": "Vice Mayor & Presiding Officer",
-        "name": "Cris John P. Banusing II",
+        "name": "Cris John \"Boboy\" P. Banusing II",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "banusing-cris-john-p"
       },
       {
-        "role": "Municipal Councilor",
-        "name": "Lesley Lotilla",
+        "role": "Municipal Councilor (IND)",
+        "name": "Dok Lesley Lotilla",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "lotilla-lesley"
       },
       {
-        "role": "Municipal Councilor",
-        "name": "Aimee Plameras",
+        "role": "Municipal Councilor (NPC)",
+        "name": "Inday Aimee Plameras",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "plameras-aimee"
       },
       {
-        "role": "Municipal Councilor",
+        "role": "Municipal Councilor (IND)",
         "name": "Dodong Alocilja",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "alocilja-dodong"
       },
       {
-        "role": "Municipal Councilor",
+        "role": "Municipal Councilor (IND)",
         "name": "Dagny Beriong",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "beriong-dagny"
       },
       {
-        "role": "Municipal Councilor",
+        "role": "Municipal Councilor (Aksyon)",
         "name": "Joey Molina",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "molina-joey"
       },
       {
-        "role": "Municipal Councilor",
-        "name": "Tawe Galindo",
+        "role": "Municipal Councilor (PFP)",
+        "name": "Jo Reuel \"Tawe\" Catong Galindo",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "galindo-tawe"
       },
       {
-        "role": "Municipal Councilor",
-        "name": "RG Gayatin",
+        "role": "Municipal Councilor (Aksyon)",
+        "name": "Ronald \"RG\" Villavert Gayatin",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "gayatin-rg"
       },
       {
-        "role": "Municipal Councilor",
-        "name": "Ferdinand Viesca",
+        "role": "Municipal Councilor (NPC)",
+        "name": "Ferdinand Catong Viesca",
         "website": "https://sanjoseantique.gov.ph",
         "personId": "viesca-ferdinand"
       }
@@ -66,45 +67,45 @@
     "permanent_committees": [
       {
         "committee": "Appropriations, Ways and Means",
-        "chairperson": "Lesley Lotilla",
+        "chairperson": "Dok Lesley Lotilla",
         "members": [
-          { "name": "Aimee Plameras", "role": "Vice Chair" },
+          { "name": "Inday Aimee Plameras", "role": "Vice Chair" },
           { "name": "Dodong Alocilja", "role": "Member" },
           { "name": "Dagny Beriong", "role": "Member" }
         ]
       },
       {
         "committee": "Social Welfare, Senior Citizens and PWD",
-        "chairperson": "Aimee Plameras",
+        "chairperson": "Inday Aimee Plameras",
         "members": [
           { "name": "Joey Molina", "role": "Vice Chair" },
-          { "name": "Tawe Galindo", "role": "Member" },
-          { "name": "RG Gayatin", "role": "Member" }
+          { "name": "Jo Reuel \"Tawe\" Catong Galindo", "role": "Member" },
+          { "name": "Ronald \"RG\" Villavert Gayatin", "role": "Member" }
         ]
       },
       {
         "committee": "Livelihood and Cooperative",
         "chairperson": "Dodong Alocilja",
         "members": [
-          { "name": "Ferdinand Viesca", "role": "Vice Chair" },
+          { "name": "Ferdinand Catong Viesca", "role": "Vice Chair" },
           { "name": "Dagny Beriong", "role": "Member" },
-          { "name": "Tawe Galindo", "role": "Member" }
+          { "name": "Jo Reuel \"Tawe\" Catong Galindo", "role": "Member" }
         ]
       },
       {
         "committee": "Health, Sanitation and Environment",
-        "chairperson": "Lesley Lotilla",
+        "chairperson": "Dok Lesley Lotilla",
         "members": [
-          { "name": "Aimee Plameras", "role": "Vice Chair" },
+          { "name": "Inday Aimee Plameras", "role": "Vice Chair" },
           { "name": "Joey Molina", "role": "Member" }
         ]
       },
       {
         "committee": "Rules, Privileges and Laws",
-        "chairperson": "Cris John P. Banusing II",
+        "chairperson": "Cris John \"Boboy\" P. Banusing II",
         "members": [
-          { "name": "Ferdinand Viesca", "role": "Vice Chair" },
-          { "name": "Lesley Lotilla", "role": "Member" }
+          { "name": "Ferdinand Catong Viesca", "role": "Vice Chair" },
+          { "name": "Dok Lesley Lotilla", "role": "Member" }
         ]
       }
     ]

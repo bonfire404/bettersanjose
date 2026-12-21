@@ -1,11 +1,6 @@
 import { ReactNode } from 'react';
 
-import {
-  ArrowDownRight,
-  ArrowUpRight,
-  LucideIcon,
-  ShieldCheck,
-} from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Icon as LucideIcon, ShieldCheck } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

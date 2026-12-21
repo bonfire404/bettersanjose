@@ -2,13 +2,7 @@ import { FC } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import {
-  SiDiscord,
-  SiFacebook,
-  SiGithub,
-  SiInstagram,
-  SiYoutube,
-} from '@icons-pack/react-simple-icons';
+import { DiscordLogo as SiDiscord, FacebookLogo as SiFacebook, GithubLogo as SiGithub, InstagramLogo as SiInstagram, YoutubeLogo as SiYoutube } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { config } from '@/lib/lguConfig';

@@ -1,4 +1,4 @@
-import { FileText } from 'lucide-react';
+import { FileText } from '@phosphor-icons/react';
 import { DetailSection } from '@/components/layout/PageLayouts';
 import { RequirementCard } from './RequirementCard';
 import { Requirement } from '@/types/citizens-charter';

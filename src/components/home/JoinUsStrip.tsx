@@ -2,7 +2,7 @@ import { FC } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { ArrowRightIcon, UsersIcon, ZapIcon } from 'lucide-react';
+import { ArrowRight as ArrowRightIcon, Users as UsersIcon, Lightning as ZapIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 const JoinUsStrip: FC = () => {

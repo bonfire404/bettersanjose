@@ -2,7 +2,7 @@ import { FC, useEffect, useState } from 'react';
 
 import { Link, useLocation } from 'react-router-dom';
 
-import { ChevronDownIcon, MenuIcon, SearchIcon, XIcon } from 'lucide-react';
+import { CaretDown as ChevronDownIcon, List as MenuIcon, MagnifyingGlass as SearchIcon, X as XIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Button } from '@bettergov/kapwa/button';

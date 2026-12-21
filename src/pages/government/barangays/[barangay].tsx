@@ -1,6 +1,6 @@
 import { useParams } from 'react-router-dom';
 
-import { Briefcase, GraduationCapIcon, UsersIcon } from 'lucide-react';
+import { Briefcase, GraduationCap as GraduationCapIcon, Users as UsersIcon } from '@phosphor-icons/react';
 
 import { BarangayHeader } from '@/components/government/BarangayHeader';
 import {

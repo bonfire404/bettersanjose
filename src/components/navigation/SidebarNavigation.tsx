@@ -2,7 +2,7 @@ import { ReactNode } from 'react';
 
 import { Link, useLocation } from 'react-router-dom';
 
-import { LucideIcon } from 'lucide-react';
+import { Icon as LucideIcon } from '@phosphor-icons/react';
 
 // 1. The Outer Wrapper
 export function SidebarContainer({

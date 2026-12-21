@@ -1,21 +1,7 @@
 import { FC } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  ArrowRightIcon,
-  BuildingIcon,
-  CodeIcon,
-  GlobeIcon,
-  HeartIcon,
-  LightbulbIcon,
-  MessageCircleIcon,
-  RocketIcon,
-  ServerIcon,
-  StarIcon,
-  TargetIcon,
-  UsersIcon,
-  ZapIcon,
-} from 'lucide-react';
+import { ArrowRight as ArrowRightIcon, Building as BuildingIcon, Code as CodeIcon, Globe as GlobeIcon, Heart as HeartIcon, Lightbulb as LightbulbIcon, ChatCircle as MessageCircleIcon, RocketLaunch as RocketIcon, HardDrives as ServerIcon, Star as StarIcon, Target as TargetIcon, Users as UsersIcon, Lightning as ZapIcon } from '@phosphor-icons/react';
 import { Helmet } from 'react-helmet-async';
 
 const JoinUs: FC = () => {

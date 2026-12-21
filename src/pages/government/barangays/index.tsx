@@ -2,7 +2,7 @@ import { useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { ArrowRight, MapPinIcon, Phone, User2 } from 'lucide-react';
+import { ArrowRight, MapPin as MapPinIcon, Phone, User as User2 } from '@phosphor-icons/react';
 
 import { PageHero } from '@/components/layout/PageLayouts';
 import { Card, CardContent } from '@/components/ui/Card';

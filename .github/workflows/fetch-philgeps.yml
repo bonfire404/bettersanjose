@@ -1,0 +1,34 @@
+name: Auto Fetch PhilGEPS Procurement Data (Weekly)
+
+on:
+  schedule:
+    # Run every Sunday at 03:00 UTC (11:00 AM PHT)
+    - cron: '0 3 * * 0'
+  workflow_dispatch:
+
+jobs:
+  update-philgeps:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install DuckDB
+        run: python -m pip install --quiet duckdb
+
+      - name: Fetch San Jose de Buenavista PhilGEPS snapshot
+        run: python scripts/fetch_philgeps.py
+
+      - name: Commit and push updated PhilGEPS data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: auto-update San Jose PhilGEPS procurement snapshot [skip ci]"
+          file_pattern: "src/data/transparency/philgeps-san-jose.json"

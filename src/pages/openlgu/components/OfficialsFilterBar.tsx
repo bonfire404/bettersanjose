@@ -1,5 +1,5 @@
 import { Button } from '@bettergov/kapwa/button';
-import { X } from 'lucide-react';
+import { X } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import SelectPicker from '@/components/ui/SelectPicker';

@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 
 import { CHART_THEME, standardAxisProps } from '@/constants/charts';
-import { Info, LineChart as LineIcon, TrendingUp, Users } from 'lucide-react';
+import { Info, ChartLine as LineIcon, TrendUp as TrendingUp, Users } from '@phosphor-icons/react';
 import {
   CartesianGrid,
   Legend,

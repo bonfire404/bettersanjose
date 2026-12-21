@@ -1,22 +1,7 @@
 import { Link } from 'react-router-dom';
 
 import { format, isValid } from 'date-fns';
-import {
-  AlertCircle,
-  ArrowRightIcon,
-  BookOpenIcon,
-  BriefcaseIcon,
-  ClockIcon,
-  DollarSignIcon,
-  FileTextIcon,
-  HammerIcon,
-  HeartIcon,
-  LeafIcon,
-  LucideIcon,
-  ShieldCheck,
-  ShieldIcon,
-  UsersIcon,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, ArrowRight as ArrowRightIcon, BookOpen as BookOpenIcon, Briefcase as BriefcaseIcon, Clock as ClockIcon, CurrencyDollar as DollarSignIcon, FileText as FileTextIcon, Hammer as HammerIcon, Heart as HeartIcon, Leaf as LeafIcon, Icon as LucideIcon, ShieldCheck, Shield as ShieldIcon, Users as UsersIcon } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

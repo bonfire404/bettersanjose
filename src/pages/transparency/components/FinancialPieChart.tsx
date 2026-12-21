@@ -1,13 +1,6 @@
 import { useMemo, useState } from 'react';
 
-import {
-  ChevronDown,
-  ChevronUp,
-  LucideIcon,
-  Tag,
-  Undo2,
-  ZoomIn,
-} from 'lucide-react';
+import { CaretDown as ChevronDown, CaretUp as ChevronUp, Icon as LucideIcon, Tag, ArrowUUpLeft as Undo2, MagnifyingGlassPlus as ZoomIn } from '@phosphor-icons/react';
 import {
   Cell,
   Pie,

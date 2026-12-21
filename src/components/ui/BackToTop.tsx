@@ -1,6 +1,6 @@
 import { FC, useEffect, useState } from 'react';
 
-import { ArrowUpIcon } from 'lucide-react';
+import { ArrowUp as ArrowUpIcon } from '@phosphor-icons/react';
 
 import { scrollToTop } from '@/lib/scrollUtils';
 import { cn } from '@/lib/utils';

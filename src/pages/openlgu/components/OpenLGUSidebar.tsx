@@ -1,11 +1,4 @@
-import {
-  Landmark,
-  LayoutGrid,
-  Scale,
-  Scroll,
-  Signature,
-  Users,
-} from 'lucide-react';
+import { Bank as Landmark, SquaresFour as LayoutGrid, Scales as Scale, Scroll, Signature, Users } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

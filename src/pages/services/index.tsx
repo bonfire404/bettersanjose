@@ -2,7 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
 import { useOutletContext } from 'react-router-dom';
 
-import { SearchXIcon } from 'lucide-react';
+import { MagnifyingGlassMinus as SearchXIcon } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { CardGrid } from '@/components/ui/Card';

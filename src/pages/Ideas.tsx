@@ -3,14 +3,7 @@ import { FC, ReactNode, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  GithubIcon,
-  LightbulbIcon,
-  PlusIcon,
-  StarIcon,
-  TrendingUpIcon,
-  UsersIcon,
-} from 'lucide-react';
+import { GithubLogo as GithubIcon, Lightbulb as LightbulbIcon, Plus as PlusIcon, Star as StarIcon, TrendUp as TrendingUpIcon, Users as UsersIcon } from '@phosphor-icons/react';
 import { Helmet } from 'react-helmet-async';
 
 import { Card, CardContent } from '../components/ui/Card';

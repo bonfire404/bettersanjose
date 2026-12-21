@@ -1,11 +1,5 @@
 import { useState } from 'react';
-import {
-  Building2,
-  ChevronDown,
-  ChevronUp,
-  CheckCircle2,
-  Layers,
-} from 'lucide-react';
+import { Buildings as Building2, CaretDown as ChevronDown, CaretUp as ChevronUp, CheckCircle as CheckCircle2, Stack as Layers } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { getAllOfficeDivisions } from '@/lib/services';

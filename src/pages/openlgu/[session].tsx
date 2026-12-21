@@ -6,14 +6,7 @@ import type {
   Person,
   Session,
 } from '@/types';
-import {
-  Calendar,
-  CheckCircle2,
-  Gavel,
-  ScrollText,
-  Users,
-  XCircle,
-} from 'lucide-react';
+import { CalendarBlank as Calendar, CheckCircle as CheckCircle2, Gavel, Scroll as ScrollText, Users, XCircle } from '@phosphor-icons/react';
 
 import { DetailSection } from '@/components/layout/PageLayouts';
 import {

@@ -2,14 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  AlertTriangle,
-  Calendar,
-  ChevronDown,
-  ChevronUp,
-  Trash2,
-  User,
-} from 'lucide-react';
+import { Warning as AlertTriangle, CalendarBlank as Calendar, CaretDown as ChevronDown, CaretUp as ChevronUp, Trash as Trash2, User } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

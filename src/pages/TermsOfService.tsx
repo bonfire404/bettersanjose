@@ -1,13 +1,6 @@
 import { FC } from 'react';
 
-import {
-  AlertTriangle,
-  ExternalLink,
-  FileText,
-  Mail,
-  Scale,
-  Shield,
-} from 'lucide-react';
+import { Warning as AlertTriangle, ArrowSquareOut as ExternalLink, FileText, EnvelopeSimple as Mail, Scales as Scale, Shield } from '@phosphor-icons/react';
 import { Helmet } from 'react-helmet-async';
 
 const TermsOfService: FC = () => {
@@ -350,10 +343,10 @@ const TermsOfService: FC = () => {
                   <p className='font-semibold'>
                     Please contact us at:{' '}
                     <a
-                      href='mailto:volunteers@bettergov.ph'
+                      href='mailto:bonfire@base69.studio'
                       className='text-kapwa-text-brand hover:text-kapwa-text-brand'
                     >
-                      volunteers@bettergov.ph
+                      bonfire@base69.studio
                     </a>
                   </p>
                 </div>
@@ -413,10 +406,10 @@ const TermsOfService: FC = () => {
               </p>
               <p className='text-kapwa-text-brand-bold text-xl font-semibold'>
                 <a
-                  href='mailto:volunteers@bettergov.ph'
+                  href='mailto:bonfire@base69.studio'
                   className='hover:text-kapwa-text-brand transition-colors'
                 >
-                  volunteers@bettergov.ph
+                  bonfire@base69.studio
                 </a>
               </p>
               <p className='text-kapwa-text-brand-bold mt-4 italic'>

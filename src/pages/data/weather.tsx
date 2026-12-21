@@ -1,16 +1,6 @@
 import { ComponentType, FC, useEffect, useState } from 'react';
 
-import {
-  Cloud,
-  CloudDrizzle,
-  CloudLightning,
-  CloudMoon,
-  CloudRain,
-  CloudSnow,
-  CloudSun,
-  Moon,
-  Sun,
-} from 'lucide-react';
+import { Cloud, CloudRain as CloudDrizzle, CloudLightning, CloudMoon, CloudRain, CloudSnow, CloudSun, Moon, Sun } from '@phosphor-icons/react';
 
 import { PageLoadingState } from '@/components/ui/Skeletons';
 

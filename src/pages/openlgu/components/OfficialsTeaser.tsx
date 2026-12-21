@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { Crown, Shield, User } from 'lucide-react';
+import { Crown, Shield, User } from '@phosphor-icons/react';
 
 import { PageLoadingState } from '@/components/ui';
 import { Badge } from '@/components/ui/Badge';

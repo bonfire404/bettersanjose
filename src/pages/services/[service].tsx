@@ -1,26 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 
 import { format, isValid } from 'date-fns';
-import {
-  AlertCircle,
-  ArrowRight,
-  Banknote,
-  BookOpen,
-  Building2,
-  Calendar,
-  CalendarCheck,
-  CheckCircle2Icon,
-  ClipboardList,
-  Clock,
-  Edit3,
-  ExternalLink,
-  FileText,
-  HeartHandshake,
-  Info,
-  LinkIcon,
-  LucideIcon,
-  Users,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, ArrowRight, Money as Banknote, BookOpen, Buildings as Building2, CalendarBlank as Calendar, CalendarCheck, CheckCircle as CheckCircle2Icon, ClipboardText as ClipboardList, Clock, PencilSimple as Edit3, ArrowSquareOut as ExternalLink, FileText, Handshake as HeartHandshake, Info, Link as LinkIcon, Icon as LucideIcon, Users } from '@phosphor-icons/react';
 
 import { DetailSection, useBreadcrumbs } from '@/components/layout';
 import { SEO } from '@/components/layout/SEO';

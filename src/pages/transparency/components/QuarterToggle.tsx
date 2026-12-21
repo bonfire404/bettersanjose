@@ -1,4 +1,4 @@
-import { Calendar, PieChart } from 'lucide-react';
+import { CalendarBlank as Calendar, ChartPie as PieChart } from '@phosphor-icons/react';
 
 interface QuarterToggleProps {
   quarters: string[];

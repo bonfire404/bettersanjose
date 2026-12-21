@@ -1,6 +1,8 @@
 import { FC, useState } from 'react';
 
-import { AlertTriangleIcon, XIcon } from 'lucide-react';
+import { Link } from 'react-router-dom';
+
+import { Warning as AlertTriangleIcon, X as XIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 const DISMISS_KEY = 'bettersj_dev_banner_dismissed';
@@ -41,12 +43,12 @@ export const DevelopmentBanner: FC = () => {
           <p className='leading-snug'>
             <strong className='font-semibold'>{t('banner.title')}</strong>{' '}
             {t('banner.message')}{' '}
-            <a
-              href='mailto:bonfire@base69.studio?subject=BetterSJ%20Data%20Update'
+            <Link
+              to='/contact'
               className='font-medium text-amber-900 underline decoration-amber-600 underline-offset-2 hover:text-amber-700'
             >
               {t('banner.reportUpdate')}
-            </a>
+            </Link>
           </p>
         </div>
         <button

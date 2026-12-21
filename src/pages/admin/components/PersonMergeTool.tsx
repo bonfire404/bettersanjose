@@ -2,16 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { Banner } from '@bettergov/kapwa/banner';
 import { Button } from '@bettergov/kapwa/button';
-import {
-  CheckCircle,
-  ChevronRight,
-  Flag,
-  GitMerge,
-  RefreshCw,
-  SkipForward,
-  Trash2,
-  Users,
-} from 'lucide-react';
+import { CheckCircle, CaretRight as ChevronRight, Flag, GitMerge, ArrowsClockwise as RefreshCw, SkipForward, Trash as Trash2, Users } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';

@@ -1,4 +1,4 @@
-import { BookOpenIcon, BuildingIcon } from 'lucide-react';
+import { BookOpen as BookOpenIcon, Building as BuildingIcon } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

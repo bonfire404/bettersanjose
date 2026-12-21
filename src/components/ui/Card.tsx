@@ -5,12 +5,7 @@ import {
   forwardRef,
 } from 'react';
 
-import {
-  ExternalLinkIcon,
-  MailIcon,
-  MapPinIcon,
-  PhoneIcon,
-} from 'lucide-react';
+import { ArrowSquareOut as ExternalLinkIcon, EnvelopeSimple as MailIcon, MapPin as MapPinIcon, Phone as PhoneIcon } from '@phosphor-icons/react';
 
 import { cn } from '@/lib/utils';
 
@@ -104,10 +99,10 @@ export const Card = forwardRef<HTMLElement, CardProps>(
       <article
         ref={ref}
         className={cn(
-          'w-full overflow-hidden rounded-2xl border transition-[transform,box-shadow,border-color] duration-200 ease-out',
+          'w-full overflow-hidden rounded-2xl border transition-[transform,box-shadow,border-color] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)]',
           variants[variant],
           hover &&
-            'hover:border-kapwa-border-brand hover:-translate-y-0.5 hover:shadow-lg',
+            'hover:border-kapwa-border-brand hover:-translate-y-1 hover:shadow-xl active:translate-y-0 active:scale-[0.995]',
           className
         )}
         {...props}

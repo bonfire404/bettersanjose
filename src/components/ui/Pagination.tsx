@@ -1,5 +1,5 @@
 import { Button } from '@bettergov/kapwa/button';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { CaretLeft as ChevronLeft, CaretRight as ChevronRight } from '@phosphor-icons/react';
 
 interface PaginationProps {
   currentPage: number;

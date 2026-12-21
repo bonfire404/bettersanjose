@@ -1,17 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  BarChart3,
-  Briefcase,
-  Building2,
-  Download,
-  ExternalLink,
-  FileText,
-  Search,
-  Tags,
-  TrendingUp,
-} from 'lucide-react';
+import { ChartBar as BarChart3, Briefcase, Buildings as Building2, DownloadSimple as Download, ArrowSquareOut as ExternalLink, FileText, MagnifyingGlass as Search, TagSimple as Tags, TrendUp as TrendingUp } from '@phosphor-icons/react';
 
 import { StatsCard } from '@/components/data-display/StatsUI';
 import { ModuleHeader } from '@/components/layout/PageLayouts';
@@ -21,25 +11,42 @@ import { EmptyState } from '@/components/ui/EmptyState';
 import { PaginationControls } from '@/components/ui/Pagination';
 import SearchInput from '@/components/ui/SearchInput';
 
+import {
+  PHILGEPS_CONTRACTS,
+  PHILGEPS_UPDATED_AT,
+} from '@/data/transparency/philgepsProjects';
 import { formatPesoAdaptive } from '@/lib/format';
 import { config } from '@/lib/lguConfig';
-import { INDICES, PhilgepsDoc, client } from '@/lib/meilisearch';
 
-// Helper Interface for Aggregate Data (matching BetterGov structure)
-interface AggregateStats {
-  count: number;
-  total: number;
-}
+// Removed unused AggregateStats interface (computed directly from local snapshot)
 
 export default function ProcurementPage() {
-  // --- State (Aligned with EnhancedSearchInterface) ---
+  // --- State ---
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState<PhilgepsDoc[]>([]);
-  const [loading, setLoading] = useState(true);
+  const loading = false;
 
   // Pagination
   const [resultsPerPage, setResultsPerPage] = useState(10);
   const [currentPage, setCurrentPage] = useState(1);
+
+  // Client-side search across verified local PhilGEPS snapshot
+  const results = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return PHILGEPS_CONTRACTS;
+    return PHILGEPS_CONTRACTS.filter(
+      item =>
+        item.reference_id.toLowerCase().includes(q) ||
+        item.contract_no.toLowerCase().includes(q) ||
+        item.award_title.toLowerCase().includes(q) ||
+        item.notice_title.toLowerCase().includes(q) ||
+        item.awardee_name.toLowerCase().includes(q) ||
+        item.organization_name.toLowerCase().includes(q) ||
+        item.business_category.toLowerCase().includes(q)
+    );
+  }, [query]);
+
+  // Reset to page 1 when search query changes
+  useEffect(() => setCurrentPage(1), [query]);
 
   const totalPages = Math.ceil(results.length / resultsPerPage);
   const paginatedResults = results.slice(
@@ -47,16 +54,8 @@ export default function ProcurementPage() {
     (currentPage - 1) * resultsPerPage + resultsPerPage
   );
 
-  // Statistics
-  const [precomputedStats, setPrecomputedStats] =
-    useState<AggregateStats | null>(null);
-  const [chartDataResults, setChartDataResults] = useState<
-    Partial<PhilgepsDoc>[]
-  >([]); // Full dataset for charts
-
   // Constants
   const ORG_NAME = config.transparency.procurement.organizationName;
-  const ORG_FILTER = `organization_name = "${ORG_NAME}"`;
   const orgDashboardUrl = `${config.transparency.procurement.externalDashboard}${encodeURIComponent(ORG_NAME)}`;
 
   // Helper function to get badge variant based on award status
@@ -113,85 +112,17 @@ export default function ProcurementPage() {
     return 'primary';
   };
 
-  // --- Data Loading ---
-  useEffect(() => {
-    const fetchData = async () => {
-      setLoading(true);
-
-      try {
-        const index = client.index(INDICES.PHILGEPS);
-        const orgIndex = client.index(INDICES.PHILGEPS_ORGS);
-
-        // 1. Search Documents (Paginated)
-        const searchPromise = index.search(query, {
-          filter: ORG_FILTER,
-          sort: ['award_date:desc'],
-          limit: resultsPerPage,
-          offset: (currentPage - 1) * resultsPerPage,
-        });
-
-        // 2. Fetch Precomputed Stats (Fast Total)
-        const statsPromise =
-          !precomputedStats && !query
-            ? orgIndex.search(ORG_NAME, { limit: 1 })
-            : Promise.resolve(null);
-
-        // 3. Fetch Data for Visualizations
-        // We need a larger dataset to calculate the "Unique Categories" and "Average Cost" accurately
-        const chartPromise = index.search(query, {
-          filter: ORG_FILTER,
-          attributesToRetrieve: ['contract_amount', 'business_category'],
-          limit: 5000,
-        });
-
-        const [searchRes, statsRes, chartRes] = await Promise.all([
-          searchPromise,
-          statsPromise,
-          chartPromise,
-        ]);
-
-        setResults(searchRes.hits as unknown as PhilgepsDoc[]);
-
-        if (statsRes && statsRes.hits.length > 0) {
-          setPrecomputedStats(statsRes.hits[0] as unknown as AggregateStats);
-        }
-
-        setChartDataResults(
-          chartRes.hits as {
-            contract_amount: number;
-            business_category: string;
-          }[]
-        );
-      } catch (err) {
-        console.error('Search error:', err);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    const timer = setTimeout(fetchData, 400);
-    return () => clearTimeout(timer);
-  }, [query, currentPage, resultsPerPage]); // eslint-disable-line react-hooks/exhaustive-deps -- ORG_NAME and ORG_FILTER are config-derived constants; precomputedStats is only read conditionally
-
   // --- Derived Statistics ---
   const detailedStats = useMemo(() => {
-    // Use precomputed totals if available (more accurate), otherwise sum the deep fetch
-    const totalContractAmount =
-      precomputedStats?.total ||
-      chartDataResults.reduce(
-        (sum, item) => sum + Number(item.contract_amount || 0),
-        0
-      );
-    const totalContractCount =
-      precomputedStats?.count || chartDataResults.length;
-
-    // Calculate Averages
+    const totalContractAmount = results.reduce(
+      (sum, item) => sum + Number(item.contract_amount || 0),
+      0
+    );
+    const totalContractCount = results.length;
     const averageCost =
       totalContractCount > 0 ? totalContractAmount / totalContractCount : 0;
-
-    // Unique Categories
     const uniqueCategories = new Set(
-      chartDataResults.map(i => i.business_category).filter(Boolean)
+      results.map(i => i.business_category).filter(Boolean)
     );
 
     return {
@@ -200,7 +131,7 @@ export default function ProcurementPage() {
       totalContractCount,
       averageCost,
     };
-  }, [chartDataResults, precomputedStats]);
+  }, [results]);
 
   // --- Helpers ---
   const formatDate = (dateStr: string) =>
@@ -242,7 +173,7 @@ export default function ProcurementPage() {
     <div className='animate-in fade-in mx-auto max-w-full space-y-8 px-4 pb-20 duration-500 md:px-8'>
       <ModuleHeader
         title='Procurement Transparency'
-        description='Real-time database of bids and awards from the Municipality of San Jose de Buenavista.'
+        description={`Verified PhilGEPS bids and awards for San Jose de Buenavista, Antique. Auto-updated weekly (snapshot: ${PHILGEPS_UPDATED_AT ? PHILGEPS_UPDATED_AT.slice(0, 10) : 'pending'}).`}
       >
         <div className='flex w-full flex-col items-center gap-4 md:w-auto md:flex-row'>
           <SearchInput

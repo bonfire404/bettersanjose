@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { BookOpenIcon, ChevronLeft, User2, UsersIcon } from 'lucide-react';
+import { BookOpen as BookOpenIcon, CaretLeft as ChevronLeft, User as User2, Users as UsersIcon } from '@phosphor-icons/react';
 
 import { PageHero } from '@/components/layout/PageLayouts';
 import { Card, CardContent } from '@/components/ui/Card';

@@ -8,7 +8,7 @@ import {
 
 import { Link } from 'react-router-dom';
 
-import { ChevronRightIcon, HomeIcon } from 'lucide-react';
+import { CaretRight as ChevronRightIcon, House as HomeIcon } from '@phosphor-icons/react';
 
 import { cn } from '../../lib/utils';
 

@@ -1,4 +1,4 @@
-import { GlobeIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
+import { Globe as GlobeIcon, MapPin as MapPinIcon, Phone as PhoneIcon } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 

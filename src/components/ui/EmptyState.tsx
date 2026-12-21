@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 
-import { ArrowLeft, LucideIcon, PlusCircle, SearchX } from 'lucide-react';
+import { ArrowLeft, Icon as LucideIcon, PlusCircle, MagnifyingGlassMinus as SearchX } from '@phosphor-icons/react';
 
 interface EmptyStateProps {
   title?: string;

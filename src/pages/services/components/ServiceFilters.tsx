@@ -1,4 +1,4 @@
-import { Building2, CheckCircle2, FileText, Layers } from 'lucide-react';
+import { Buildings as Building2, CheckCircle as CheckCircle2, FileText, Stack as Layers } from '@phosphor-icons/react';
 
 import { ScrollArea } from '@/components/ui/ScrollArea';
 import { getAllOfficeDivisions } from '@/lib/services';

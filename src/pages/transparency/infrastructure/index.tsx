@@ -2,18 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 
 import { useNavigate } from 'react-router-dom';
 
-import {
-  AlertCircle,
-  BarChart3,
-  CalendarCheck,
-  ExternalLink,
-  FileText,
-  HardHat,
-  Layers,
-  MapPin,
-  TrendingUp,
-  Wallet,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, ChartBar as BarChart3, CalendarCheck, ArrowSquareOut as ExternalLink, FileText, HardHat, Stack as Layers, MapPin, TrendUp as TrendingUp, Wallet } from '@phosphor-icons/react';
 
 import { StatsCard } from '@/components/data-display/StatsUI';
 import { ModuleHeader } from '@/components/layout/PageLayouts';
@@ -24,9 +13,9 @@ import { PaginationControls } from '@/components/ui/Pagination';
 import SearchInput from '@/components/ui/SearchInput';
 import SelectPicker from '@/components/ui/SelectPicker';
 
+import { DPWH_PROJECTS, DPWH_SNAPSHOT_DATE } from '@/data/transparency/dpwhProjects';
 import { formatPesoAdaptive } from '@/lib/format';
 import { config } from '@/lib/lguConfig';
-import { DPWHProject, INDICES, client } from '@/lib/meilisearch';
 
 export default function InfrastructurePage() {
   const navigate = useNavigate();
@@ -47,9 +36,8 @@ export default function InfrastructurePage() {
   // Filters & Search
   const [query, setQuery] = useState('');
   const [selectedStatuses, setSelectedStatuses] = useState<string[]>([]);
-  const [results, setResults] = useState<DPWHProject[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(false);
+  const loading = false;
+  const error = false;
 
   const STATUS_OPTIONS = [
     { label: 'Active', value: 'On-Going' },
@@ -96,6 +84,27 @@ export default function InfrastructurePage() {
     return 'warning';
   };
 
+  // Client-side search & status filtering over verified local DPWH snapshot
+  const results = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return DPWH_PROJECTS.filter(item => {
+      if (
+        selectedStatuses.length > 0 &&
+        !selectedStatuses.includes(item.status)
+      ) {
+        return false;
+      }
+      if (!q) return true;
+      return (
+        item.contractId.toLowerCase().includes(q) ||
+        item.description.toLowerCase().includes(q) ||
+        item.contractor.toLowerCase().includes(q) ||
+        item.category.toLowerCase().includes(q) ||
+        String(item.infraYear).toLowerCase().includes(q)
+      );
+    });
+  }, [query, selectedStatuses]);
+
   // Reset to page 1 when filters change
   useEffect(() => setCurrentPage(1), [query, selectedStatuses]);
 
@@ -134,58 +143,6 @@ export default function InfrastructurePage() {
     };
   }, [results]);
 
-  //  Fetch Data
-  useEffect(() => {
-    const fetchData = async () => {
-      setLoading(true);
-      setError(false);
-      try {
-        const index = client.index(INDICES.DPWH);
-
-        const provinceFilter = config.lgu.districtEngineeringOffice
-          ? `location.province = "${config.lgu.districtEngineeringOffice}" OR location.province = "${config.lgu.province}"`
-          : `location.province = "${config.lgu.province}"`;
-
-        const filterConditions: string[] = [
-          `location.region = "${config.lgu.region}"`,
-          provinceFilter,
-          selectedStatuses.length > 0
-            ? `(${selectedStatuses.map(s => `status = "${s}"`).join(' OR ')})`
-            : '',
-        ].filter(Boolean);
-
-        let searchString = config.transparency.infrastructure.searchString;
-        if (query) searchString += ` ${query}`;
-
-        const response = await index.search(searchString, {
-          filter: filterConditions.join(' AND '),
-          sort: ['infraYear:desc', 'budget:desc'],
-          limit: 200,
-        });
-
-        const hits = response.hits as unknown as DPWHProject[];
-        const exactMatches = hits.filter(h => {
-          const mun = h.location.municipality?.toLowerCase() || '';
-          const desc = h.description?.toLowerCase() || '';
-          const target = config.transparency.infrastructure.exactMatchTargets;
-          return target.some(
-            (t: string) => mun.includes(t) || desc.includes(t)
-          );
-        });
-
-        setResults(exactMatches);
-      } catch (err) {
-        console.error('Search Error:', err);
-        setError(true);
-      } finally {
-        setLoading(false);
-      }
-    };
-
-    const timer = setTimeout(fetchData, 400);
-    return () => clearTimeout(timer);
-  }, [query, selectedStatuses]);
-
   //  Pagination helpers
   const [resultsPerPage, setResultsPerPage] = useState(10);
   const [currentPage, setCurrentPage] = useState(1);
@@ -201,7 +158,7 @@ export default function InfrastructurePage() {
       {/* Header + Search + Status Toggle  */}
       <ModuleHeader
         title='Infrastructure Projects'
-        description='Monitoring of national DPWH infrastructure projects within San Jose de Buenavista.'
+        description={`Monitoring of national DPWH infrastructure projects within San Jose de Buenavista. Snapshot updated ${DPWH_SNAPSHOT_DATE}.`}
       >
         <div className='flex w-full flex-col items-center gap-4 md:w-auto md:flex-row'>
           <SearchInput

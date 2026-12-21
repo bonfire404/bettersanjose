@@ -2,7 +2,7 @@ import { FC, useMemo } from 'react';
 
 import { Link } from 'react-router-dom';
 
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Card, CardContent, CardGrid } from '@/components/ui/Card';

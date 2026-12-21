@@ -1,14 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 
-import {
-  ArrowRight,
-  Briefcase,
-  CheckCircle2,
-  GlobeIcon,
-  MailIcon,
-  PhoneIcon,
-  UserIcon,
-} from 'lucide-react';
+import { ArrowRight, Briefcase, CheckCircle as CheckCircle2, Globe as GlobeIcon, EnvelopeSimple as MailIcon, Phone as PhoneIcon, User as UserIcon } from '@phosphor-icons/react';
 import { SEO } from '@/components/layout/SEO';
 import {
   Breadcrumb,

@@ -3,16 +3,7 @@ import { FC, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 import { Button } from '@bettergov/kapwa/button';
-import {
-  ArrowRightIcon,
-  ChevronDownIcon,
-  ChevronUpIcon,
-  GlobeIcon,
-  HeartHandshakeIcon,
-  MailIcon,
-  MessageCircleIcon,
-  UsersIcon,
-} from 'lucide-react';
+import { ArrowRight as ArrowRightIcon, CaretDown as ChevronDownIcon, CaretUp as ChevronUpIcon, Check as CheckIcon, Copy as CopyIcon, Globe as GlobeIcon, Handshake as HeartHandshakeIcon, EnvelopeSimple as MailIcon, ChatCircle as MessageCircleIcon, Users as UsersIcon } from '@phosphor-icons/react';
 import { Helmet } from 'react-helmet-async';
 
 const ContactUs: FC = () => {
@@ -22,8 +13,9 @@ const ContactUs: FC = () => {
       title: 'Email Us',
       description:
         'Send us an email for general inquiries and collaboration opportunities',
-      contact: 'volunteers@bettergov.ph',
-      action: 'mailto:volunteers@bettergov.ph',
+      contact: 'bonfire@base69.studio',
+      action:
+        'https://mail.google.com/mail/?view=cm&to=bonfire@base69.studio&su=BetterSJ%20Data%20Update',
       color: 'bg-kapwa-bg-brand-weak text-kapwa-text-brand',
     },
     {
@@ -87,6 +79,17 @@ const ContactUs: FC = () => {
   ];
 
   const [openFaq, setOpenFaq] = useState<number | null>(null);
+  const [copiedEmail, setCopiedEmail] = useState(false);
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText('bonfire@base69.studio');
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
+    } catch {
+      // Ignore clipboard failures in restricted contexts
+    }
+  };
 
   return (
     <div className='bg-kapwa-bg-surface-raised min-h-screen'>
@@ -148,20 +151,44 @@ const ContactUs: FC = () => {
               <p className='text-kapwa-text-support mb-4 text-sm'>
                 {method.description}
               </p>
-              <Button
-                href={method.action}
-                variant='link'
-                size='sm'
-                rightIcon={<ArrowRightIcon className='h-4 w-4' />}
-                target={method.action.startsWith('http') ? '_blank' : undefined}
-                rel={
-                  method.action.startsWith('http')
-                    ? 'noopener noreferrer'
-                    : undefined
-                }
-              >
-                {method.contact}
-              </Button>
+              <div className='flex flex-wrap items-center gap-2'>
+                <Button
+                  href={method.action}
+                  variant='link'
+                  size='sm'
+                  rightIcon={<ArrowRightIcon className='h-4 w-4' />}
+                  target={
+                    method.action.startsWith('http') ? '_blank' : undefined
+                  }
+                  rel={
+                    method.action.startsWith('http')
+                      ? 'noopener noreferrer'
+                      : undefined
+                  }
+                >
+                  {method.contact}
+                </Button>
+                {method.contact === 'bonfire@base69.studio' && (
+                  <button
+                    type='button'
+                    onClick={handleCopyEmail}
+                    aria-label='Copy email address'
+                    className='text-kapwa-text-support hover:text-kapwa-text-brand inline-flex items-center gap-1 rounded-md border border-kapwa-border-weak px-2 py-1 text-xs font-medium transition-colors hover:bg-kapwa-bg-hover'
+                  >
+                    {copiedEmail ? (
+                      <>
+                        <CheckIcon className='h-3.5 w-3.5 text-emerald-600' />
+                        Copied
+                      </>
+                    ) : (
+                      <>
+                        <CopyIcon className='h-3.5 w-3.5' />
+                        Copy
+                      </>
+                    )}
+                  </button>
+                )}
+              </div>
             </div>
           ))}
         </div>

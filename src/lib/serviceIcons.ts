@@ -1,17 +1,4 @@
-import {
-  Briefcase,
-  DollarSign,
-  FileText,
-  GraduationCap,
-  Hammer,
-  HeartHandshake,
-  Leaf,
-  ShieldCheck,
-  Sprout,
-  Stethoscope,
-  Store,
-  type LucideIcon,
-} from 'lucide-react';
+import { Briefcase, CurrencyDollar as DollarSign, FileText, GraduationCap, Hammer, Handshake as HeartHandshake, Leaf, ShieldCheck, Plant as Sprout, Stethoscope, Storefront as Store, type Icon as LucideIcon } from '@phosphor-icons/react';
 
 // Icon mapping by category slug (used in ServicesSidebar)
 export const categoryIconsBySlug: Record<string, LucideIcon> = {

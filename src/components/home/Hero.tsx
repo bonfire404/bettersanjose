@@ -3,13 +3,7 @@ import { FC, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 import Fuse from 'fuse.js';
-import {
-  BarChart3Icon,
-  BuildingIcon,
-  DollarSignIcon,
-  FileTextIcon,
-  GavelIcon,
-} from 'lucide-react';
+import { ChartBar as BarChart3Icon, Building as BuildingIcon, CurrencyDollar as DollarSignIcon, FileText as FileTextIcon, Gavel as GavelIcon } from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { Badge } from '@/components/ui/Badge';

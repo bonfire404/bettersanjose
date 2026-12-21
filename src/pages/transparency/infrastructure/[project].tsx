@@ -2,24 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { Link, useParams } from 'react-router-dom';
 
-import {
-  AlertCircle,
-  ArrowLeft,
-  Calendar,
-  Coins,
-  DollarSign,
-  Download,
-  ExternalLink,
-  FileText,
-  Gavel,
-  ImageIcon,
-  Layers,
-  MapPin,
-  Search,
-  TrendingUp,
-  Users,
-  Video,
-} from 'lucide-react';
+import { WarningCircle as AlertCircle, ArrowLeft, CalendarBlank as Calendar, Coins, CurrencyDollar as DollarSign, DownloadSimple as Download, ArrowSquareOut as ExternalLink, FileText, Gavel, Image as ImageIcon, Stack as Layers, MapPin, MagnifyingGlass as Search, TrendUp as TrendingUp, Users, VideoCamera as Video } from '@phosphor-icons/react';
 
 // --- Components ---
 import { DetailSection } from '@/components/layout/PageLayouts';
@@ -36,6 +19,7 @@ import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';
 import { EmptyState } from '@/components/ui/EmptyState';
 
+import { findDpwhProjectById } from '@/data/transparency/dpwhProjects';
 import { formatPesoAdaptive } from '@/lib/format';
 
 // --- Strict Types (Matched to API Response) ---
@@ -185,7 +169,7 @@ export default function InfrastructureDetail() {
       setError(null);
 
       try {
-        // USE API DIRECTLY FOR FULL DETAILS
+        // Try live API for enriched details (bidders, components, links)
         const response = await fetch(
           `https://api.dpwh.bettergov.ph/projects/${contractId}`
         );
@@ -197,8 +181,41 @@ export default function InfrastructureDetail() {
         const result = await response.json();
         setProject(result.data);
       } catch (err) {
-        console.error('Error loading project detail:', err);
-        setError('Project not found or service unavailable.');
+        // Fallback cleanly to verified local DPWH snapshot
+        const local = findDpwhProjectById(contractId);
+        if (local) {
+          setProject({
+            contractId: local.contractId,
+            description: local.description,
+            category: local.category,
+            status: local.status,
+            budget: local.budget,
+            amountPaid: local.amountPaid,
+            progress: local.progress,
+            location: {
+              region: local.location.region,
+              province: local.location.province,
+              municipality: local.location.municipality,
+              infraType: local.location.infraType,
+              coordinates: local.location.coordinates,
+            },
+            infraType: local.infraType,
+            contractor: local.contractor,
+            startDate: local.startDate || '',
+            completionDate: local.completionDate ?? null,
+            infraYear: String(local.infraYear || ''),
+            programName: local.programName,
+            sourceOfFunds: local.sourceOfFunds,
+            isVerifiedByDpwh: true,
+            isVerifiedByPublic: false,
+            isLive: false,
+            latitude: 0,
+            longitude: 0,
+          });
+        } else {
+          console.error('Error loading project detail:', err);
+          setError('Project not found or service unavailable.');
+        }
       } finally {
         setLoading(false);
       }

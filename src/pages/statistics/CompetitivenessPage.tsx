@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 
 import { CHART_THEME, standardAxisProps } from '@/constants/charts';
-import { ArrowUp, BarChart3, Target, TrendingUp, Trophy } from 'lucide-react';
+import { ArrowUp, ChartBar as BarChart3, Target, TrendUp as TrendingUp, Trophy } from '@phosphor-icons/react';
 import {
   CartesianGrid,
   Legend,

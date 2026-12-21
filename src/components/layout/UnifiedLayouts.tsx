@@ -9,7 +9,7 @@ import {
   useCallback,
 } from 'react';
 
-import { HomeIcon } from 'lucide-react';
+import { House as HomeIcon } from '@phosphor-icons/react';
 import { useLocation } from 'react-router-dom';
 
 import { cn } from '@/lib/utils';

@@ -1,4 +1,4 @@
-import { LucideIcon, UserIcon } from 'lucide-react';
+import { Icon as LucideIcon, User as UserIcon } from '@phosphor-icons/react';
 
 import { Badge } from '@/components/ui/Badge';
 import { Card, CardContent } from '@/components/ui/Card';

@@ -149,7 +149,11 @@ function AppContent() {
       <ScrollToTop />
 
       <Suspense fallback={<RouteLoadingFallback />}>
-        <Routes>
+        <div
+          key={location.pathname}
+          className='animate-page-enter flex grow flex-col'
+        >
+          <Routes>
           {/* Standard Global Pages */}
           <Route path='/' element={<Home />} />
           <Route path='/about' element={<AboutPage />} />
@@ -252,6 +256,7 @@ function AppContent() {
           {/* Catch-all 404 */}
           <Route path='*' element={<NotFound />} />
         </Routes>
+        </div>
       </Suspense>
 
       {!isAdminRoute && <Footer />}

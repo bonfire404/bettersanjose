@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { FileText, ArrowRightIcon } from 'lucide-react';
+import { FileText, ArrowRight as ArrowRightIcon } from '@phosphor-icons/react';
 import { Requirement } from '@/types/citizens-charter';
 
 interface RequirementCardProps {

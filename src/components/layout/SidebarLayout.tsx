@@ -2,7 +2,7 @@ import { ReactNode, useEffect, useState } from 'react';
 
 import { useLocation } from 'react-router-dom';
 
-import { Menu, PanelLeftClose, PanelLeftOpen, X } from 'lucide-react';
+import { List as Menu, SidebarSimple as PanelLeftClose, SidebarSimple as PanelLeftOpen, X } from '@phosphor-icons/react';
 
 import { cn } from '@/lib/utils';
 

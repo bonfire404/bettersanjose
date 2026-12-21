@@ -2,18 +2,7 @@ import { useMemo, useState } from 'react';
 
 import { Link, useOutletContext, useParams } from 'react-router-dom';
 
-import {
-  BookOpen,
-  Calendar,
-  ChevronDown,
-  ChevronRight,
-  Crown,
-  FileText,
-  ScrollText,
-  Shield,
-  User,
-  Users,
-} from 'lucide-react';
+import { BookOpen, CalendarBlank as Calendar, CaretDown as ChevronDown, CaretRight as ChevronRight, Crown, FileText, Scroll as ScrollText, Shield, User, Users } from '@phosphor-icons/react';
 
 import { DetailSection, useBreadcrumbs } from '@/components/layout';
 import {

@@ -1,4 +1,4 @@
-import { ClipboardList, ExternalLink } from 'lucide-react';
+import { ClipboardText as ClipboardList, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import { DetailSection } from '@/components/layout/PageLayouts';
 import { ClientStep } from '@/types/citizens-charter';
 

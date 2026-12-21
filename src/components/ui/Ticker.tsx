@@ -1,11 +1,6 @@
 import { FC, useEffect, useState } from 'react';
 
-import {
-  DollarSignIcon,
-  EuroIcon,
-  JapaneseYenIcon,
-  PoundSterlingIcon,
-} from 'lucide-react';
+import { CurrencyDollar as DollarSignIcon, CurrencyEur as EuroIcon, CurrencyJpy as JapaneseYenIcon, CurrencyGbp as PoundSterlingIcon } from '@phosphor-icons/react';
 
 import { TickerSkeleton } from './Skeletons';
 

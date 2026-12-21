@@ -1,6 +1,6 @@
 import { useNavigate, useParams } from 'react-router-dom';
 
-import { Building2Icon } from 'lucide-react';
+import { Buildings as Building2Icon } from '@phosphor-icons/react';
 
 import {
   SidebarContainer,

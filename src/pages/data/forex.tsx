@@ -1,14 +1,6 @@
 import { ComponentType, FC, useEffect, useState } from 'react';
 
-import {
-  DollarSign,
-  Euro,
-  JapaneseYen,
-  PoundSterling,
-  Search,
-  SearchX,
-  X,
-} from 'lucide-react';
+import { CurrencyDollar as DollarSign, CurrencyEur as Euro, CurrencyJpy as JapaneseYen, CurrencyGbp as PoundSterling, MagnifyingGlass as Search, MagnifyingGlassMinus as SearchX, X } from '@phosphor-icons/react';
 import {
   CartesianGrid,
   Legend,

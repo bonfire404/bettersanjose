@@ -1,6 +1,19 @@
 import { FC, useEffect, useState } from 'react';
 
-import * as LucideIcons from 'lucide-react';
+import {
+  ChartBar,
+  Cloud,
+  CloudLightning,
+  CloudMoon,
+  CloudRain,
+  CloudSnow,
+  CloudSun,
+  type Icon as PhosphorIcon,
+  Moon,
+  Sun,
+  WarningCircle,
+  Wind,
+} from '@phosphor-icons/react';
 import { useTranslation } from 'react-i18next';
 
 import { fetchForexData } from '../../lib/forex';
@@ -9,6 +22,19 @@ import { ForexRate, WeatherData } from '../../types';
 import { Card, CardContent, CardHeader } from '../ui/Card';
 import { Skeleton } from '../ui/Skeletons';
 import CriticalHotlinesWidget from '../widgets/CriticalHotlinesWidget';
+
+const WEATHER_ICON_MAP: Record<string, PhosphorIcon> = {
+  Sun,
+  Moon,
+  Cloud,
+  CloudSun,
+  CloudMoon,
+  CloudRain,
+  CloudDrizzle: CloudRain,
+  CloudLightning,
+  CloudSnow,
+  Wind,
+};
 
 const InfoWidgets: FC = () => {
   const { t } = useTranslation('common');
@@ -21,8 +47,8 @@ const InfoWidgets: FC = () => {
 
   // Function to get weather icon component
   const getWeatherIcon = (iconName: string) => {
-    const Icon = LucideIcons[iconName as keyof typeof LucideIcons];
-    return Icon ? <Icon className='h-8 w-8' /> : null;
+    const Icon = WEATHER_ICON_MAP[iconName] || Cloud;
+    return <Icon className='h-8 w-8' />;
   };
 
   // Fetch weather data
@@ -95,7 +121,7 @@ const InfoWidgets: FC = () => {
           <Card>
             <CardHeader className='bg-kapwa-bg-brand-weak'>
               <h3 className='text-kapwa-text-strong flex items-center text-xl font-semibold'>
-                <LucideIcons.Cloud className='text-kapwa-text-brand mr-2 h-5 w-5' />
+                <Cloud className='text-kapwa-text-brand mr-2 h-5 w-5' />
                 {t('weather.title')}
               </h3>
             </CardHeader>
@@ -120,7 +146,7 @@ const InfoWidgets: FC = () => {
                 </div>
               ) : weatherError ? (
                 <div className='p-4 text-center text-red-500'>
-                  <LucideIcons.AlertCircle className='mx-auto mb-2 h-8 w-8' />
+                  <WarningCircle className='mx-auto mb-2 h-8 w-8' />
                   <p>{weatherError}</p>
                 </div>
               ) : (
@@ -174,7 +200,7 @@ const InfoWidgets: FC = () => {
           <Card>
             <CardHeader className='bg-kapwa-bg-brand-weak'>
               <h3 className='text-kapwa-text-strong flex items-center text-xl font-semibold'>
-                <LucideIcons.BarChart3 className='text-kapwa-text-brand mr-2 h-5 w-5' />
+                <ChartBar className='text-kapwa-text-brand mr-2 h-5 w-5' />
                 {t('forex.title')}
               </h3>
             </CardHeader>
@@ -211,7 +237,7 @@ const InfoWidgets: FC = () => {
                           colSpan={3}
                           className='px-3 py-4 text-center text-red-500'
                         >
-                          <LucideIcons.AlertCircle className='mx-auto mb-2 h-6 w-6' />
+                          <WarningCircle className='mx-auto mb-2 h-6 w-6' />
                           <p>{forexError}</p>
                         </td>
                       </tr>
