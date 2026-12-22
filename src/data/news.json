@@ -14,7 +14,24 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/21/155574.webp",
-    "age_hours": 3.8
+    "age_hours": 13.5
+  },
+  {
+    "id": "news-bf43afc9c3af",
+    "title": "1st Runner Up | Lin-ay kang San Jose de Buenavista",
+    "summary": "Jenny Mae A. Lozada",
+    "excerpt": "Jenny Mae A. Lozada",
+    "content": "Jenny Mae A. Lozada",
+    "url": "https://www.facebook.com/ProvinceOfAntique/posts/lin-ay-kang-antique-2026-1st-runner-up-lin-ay-kang-san-jose-de-buenavista-jenny/1620194353486115/",
+    "sourceUrl": "https://www.facebook.com/ProvinceOfAntique/posts/lin-ay-kang-antique-2026-1st-runner-up-lin-ay-kang-san-jose-de-buenavista-jenny/1620194353486115/",
+    "publishedAt": "2026-12-19T16:53:14+00:00",
+    "date": "2026-12-19T16:53:14+00:00",
+    "timestamp": 1797699194,
+    "source": "Facebook",
+    "category": "san-jose-official",
+    "municipality": "San Jose",
+    "imageUrl": "/images/news/news-bf43afc9c3af.jpg",
+    "age_hours": 55.2
   },
   {
     "id": "news-babf1f67eeee",
@@ -31,6 +48,6 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-babf1f67eeee.jpg",
-    "age_hours": 45.7
+    "age_hours": 55.4
   }
 ]
