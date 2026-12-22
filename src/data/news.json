@@ -1,22 +1,5 @@
 [
   {
-    "id": "news-dac2e54363fc",
-    "title": "Navy flagship BRP Jose Rizal arrives in Cebu",
-    "summary": "MANILA, Philippines — The Philippine Navy’s flagship BRP Jose Rizal (FFG-14) arrived in Lapu-Lapu City, Cebu, on Dec. 18 ahead of scheduled shipboard tours, the Naval Forces Central said on Tuesday. The missile-capable frigate docked at Captain Veloso Pier at Naval Base Rafael Ramos, the headquarters of the Navy’s operational command in Visayas. “The arrival",
-    "excerpt": "MANILA, Philippines — The Philippine Navy’s flagship BRP Jose Rizal (FFG-14) arrived in Lapu-Lapu City, Cebu, on Dec. 18 ahead of scheduled shipboard tours, the Naval Forces Central said on Tuesday. The missile-capable frigate docked at Captain Veloso Pier at Naval Base Rafael Ramos, the headquarters of the Navy’s operational command in Visayas. “The arrival",
-    "content": "MANILA, Philippines — The Philippine Navy’s flagship BRP Jose Rizal (FFG-14) arrived in Lapu-Lapu City, Cebu, on Dec. 18 ahead of scheduled shipboard tours, the Naval Forces Central said on Tuesday. The missile-capable frigate docked at Captain Veloso Pier at Naval Base Rafael Ramos, the headquarters of the Navy’s operational command in Visayas. “The arrival",
-    "url": "https://newsinfo.inquirer.net/2361722/navy-flagship-brp-jose-rizal-arrives-in-cebu",
-    "sourceUrl": "https://newsinfo.inquirer.net/2361722/navy-flagship-brp-jose-rizal-arrives-in-cebu",
-    "publishedAt": "2026-12-22T15:24:02+00:00",
-    "date": "2026-12-22T15:24:02+00:00",
-    "timestamp": 1797953042,
-    "source": "Philippine Daily Inquirer",
-    "category": "san-jose-official",
-    "municipality": "San Jose",
-    "imageUrl": "https://newsinfo.inquirer.net/files/2026/12/News1346939.jpg",
-    "age_hours": -1.8
-  },
-  {
     "id": "news-2d15fc1ea5c7",
     "title": ": Participants of the Malay Ati Competition 2026 officially begin their performances in front of San Jose de Buenavista Municipal Hall—the first judging area for the three competing teams—today, Dec. 22. The competition will culminate with their final performances at EBJ Freedom Park. | via Nica Joyce Cepe Photos by Jan Franco Alian and Kurt Vinz Rubido",
     "summary": "",
@@ -31,7 +14,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-2d15fc1ea5c7.jpg",
-    "age_hours": 5.0
+    "age_hours": 14.2
   },
   {
     "id": "news-971d8efbebcc",
@@ -48,7 +31,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-971d8efbebcc.jpg",
-    "age_hours": 6.0
+    "age_hours": 15.2
   },
   {
     "id": "news-72ede7e6c15b",
@@ -65,40 +48,6 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-72ede7e6c15b.jpg",
-    "age_hours": 10.7
-  },
-  {
-    "id": "news-bf43afc9c3af",
-    "title": "1st Runner Up | Lin-ay kang San Jose de Buenavista",
-    "summary": "Jenny Mae A. Lozada",
-    "excerpt": "Jenny Mae A. Lozada",
-    "content": "Jenny Mae A. Lozada",
-    "url": "https://www.facebook.com/ProvinceOfAntique/posts/lin-ay-kang-antique-2026-1st-runner-up-lin-ay-kang-san-jose-de-buenavista-jenny/1620194353486115/",
-    "sourceUrl": "https://www.facebook.com/ProvinceOfAntique/posts/lin-ay-kang-antique-2026-1st-runner-up-lin-ay-kang-san-jose-de-buenavista-jenny/1620194353486115/",
-    "publishedAt": "2026-12-19T16:53:14+00:00",
-    "date": "2026-12-19T16:53:14+00:00",
-    "timestamp": 1797699194,
-    "source": "Facebook",
-    "category": "san-jose-official",
-    "municipality": "San Jose",
-    "imageUrl": "/images/news/news-bf43afc9c3af.jpg",
-    "age_hours": 68.7
-  },
-  {
-    "id": "news-babf1f67eeee",
-    "title": "LIN-AY KANG ANTIQUE 1ST RUNNER UP- SAN JOSE DE BUENAVISTA",
-    "summary": "",
-    "excerpt": "",
-    "content": "LIN-AY KANG ANTIQUE 1ST RUNNER UP- SAN JOSE DE BUENAVISTA",
-    "url": "https://www.facebook.com/BuenavistaCableTv/posts/lin-ay-kang-antique-1st-runner-up-san-jose-de-buenavista-lin-aykangantique2026-b/1631113539061318/",
-    "sourceUrl": "https://www.facebook.com/BuenavistaCableTv/posts/lin-ay-kang-antique-1st-runner-up-san-jose-de-buenavista-lin-aykangantique2026-b/1631113539061318/",
-    "publishedAt": "2026-12-19T16:41:45+00:00",
-    "date": "2026-12-19T16:41:45+00:00",
-    "timestamp": 1797698505,
-    "source": "Facebook",
-    "category": "san-jose-official",
-    "municipality": "San Jose",
-    "imageUrl": "/images/news/news-babf1f67eeee.jpg",
-    "age_hours": 68.9
+    "age_hours": 19.9
   }
 ]
