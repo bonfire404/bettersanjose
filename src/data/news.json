@@ -14,7 +14,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "https://newsinfo.inquirer.net/files/2026/04/Western-Visayas-INQUIRER-FILES-2.png",
-    "age_hours": -4.4
+    "age_hours": 1.9
   },
   {
     "id": "news-48b4142987f1",
@@ -31,7 +31,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-48b4142987f1.jpg",
-    "age_hours": 39.3
+    "age_hours": 45.6
   },
   {
     "id": "news-88cea45ae49f",
@@ -48,23 +48,6 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-88cea45ae49f.jpg",
-    "age_hours": 62.9
-  },
-  {
-    "id": "news-72ede7e6c15b",
-    "title": "Project Aruga recognizes vital contributions of auxiliary caregivers in San Jose de Buenavista SAN JOSE DE BUENAVISTA, Antique – Auxiliary Caregivers under Project Aruga were recognized and commended for their dedication and valuable contributions to supporting individuals and families in need during an appreciation activity held on December 21, 2026, at Eagle's Hotel in Antique. The activity highlighted the important role of auxiliary caregivers in strengthening community-based support systems through the provision of caregiving assistance, emotional support, and compassionate service to individuals who need help. Beyond their caregiving duties, the auxiliary caregivers also help connect individuals and families to available social services and community resources, ensuring that those in need receive appropriate assistance and support. Their commitment and service reflect the importance of compassion, inclusion, and shared responsibility in building a community where everyone is v",
-    "summary": "",
-    "excerpt": "",
-    "content": "Project Aruga recognizes vital contributions of auxiliary caregivers in San Jose de Buenavista SAN JOSE DE BUENAVISTA, Antique – Auxiliary Caregivers under Project Aruga were recognized and commended for their dedication and valuable contributions to supporting individuals and families in need during an appreciation activity held on December 21, 2026, at Eagle's Hotel in Antique. The activity highlighted the important role of auxiliary caregivers in strengthening community-based support systems through the provision of caregiving assistance, emotional support, and compassionate service to individuals who need help. Beyond their caregiving duties, the auxiliary caregivers also help connect individuals and families to available social services and community resources, ensuring that those in need receive appropriate assistance and support. Their commitment and service reflect the importance of compassion, inclusion, and shared responsibility in building a community where everyone is v",
-    "url": "https://www.facebook.com/dswd06/posts/project-aruga-recognizes-vital-contributions-of-auxiliary-caregivers-in-san-jose/1630850475753446/",
-    "sourceUrl": "https://www.facebook.com/dswd06/posts/project-aruga-recognizes-vital-contributions-of-auxiliary-caregivers-in-san-jose/1630850475753446/",
-    "publishedAt": "2026-12-22T02:54:09+00:00",
-    "date": "2026-12-22T02:54:09+00:00",
-    "timestamp": 1797908049,
-    "source": "Facebook",
-    "category": "san-jose-official",
-    "municipality": "San Jose",
-    "imageUrl": "/images/news/news-72ede7e6c15b.jpg",
-    "age_hours": 67.6
+    "age_hours": 69.2
   }
 ]
