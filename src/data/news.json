@@ -14,7 +14,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157556.webp",
-    "age_hours": 0.5
+    "age_hours": 9.4
   },
   {
     "id": "news-30b644f39560",
@@ -31,24 +31,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "https://mb.com.ph/manilabulletin/uploads/images/2027/01/01/157540.webp",
-    "age_hours": 1.8
-  },
-  {
-    "id": "news-2de94f24f79a",
-    "title": "New mom Melanie Alagos is among 27 mothers who gave birth on New Year’s Day (Jan",
-    "summary": "1, 2027) at the Angel Salazar Memorial General Hospital in San Jose de Buenavista, Antique. She said her first child, Amarah Athea, is a great blessing to her and her husband, Ken. | via Annabel Consuelo J. Petinglay",
-    "excerpt": "1, 2027) at the Angel Salazar Memorial General Hospital in San Jose de Buenavista, Antique. She said her first child, Amarah Athea, is a great blessing to her and her husband, Ken. | via Annabel Consuelo J. Petinglay",
-    "content": "1, 2027) at the Angel Salazar Memorial General Hospital in San Jose de Buenavista, Antique. She said her first child, Amarah Athea, is a great blessing to her and her husband, Ken. | via Annabel Consuelo J. Petinglay",
-    "url": "https://www.facebook.com/pnagovph/posts/new-mom-melanie-alagos-is-among-27-mothers-who-gave-birth-on-new-years-day-jan-1/1613563770820071/",
-    "sourceUrl": "https://www.facebook.com/pnagovph/posts/new-mom-melanie-alagos-is-among-27-mothers-who-gave-birth-on-new-years-day-jan-1/1613563770820071/",
-    "publishedAt": "2027-01-01T03:40:27+00:00",
-    "date": "2027-01-01T03:40:27+00:00",
-    "timestamp": 1798774827,
-    "source": "Facebook",
-    "category": "san-jose-official",
-    "municipality": "San Jose",
-    "imageUrl": "/images/news/news-2de94f24f79a.jpg",
-    "age_hours": 2.0
+    "age_hours": 10.7
   },
   {
     "id": "news-686c07d3374a",
@@ -65,7 +48,24 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-686c07d3374a.jpg",
-    "age_hours": 2.0
+    "age_hours": 10.9
+  },
+  {
+    "id": "news-f91763f8ac29",
+    "title": "Welcome 2027 with long life, good fortune, and a loaded bilao of flavor!",
+    "summary": "🍜Bring everyone together with Costa Madrangca’s Sotanghon Guisado in Bilao good for 10–15 pax! Generously topped with tender chicken, crisp veggies, toasted garlic, green onions, and fresh calamansi it’s the ultimate centerpiece for New Year’s Eve Media Noche, birthdays, and family celebrations! 📍 Costa Madrangca, San Jose de Buenavista, Antique 📞 Order & Inquire Now: 0917 837 5128 ✉️ reservations.costamadrangca@gmail.com",
+    "excerpt": "🍜Bring everyone together with Costa Madrangca’s Sotanghon Guisado in Bilao good for 10–15 pax! Generously topped with tender chicken, crisp veggies, toasted garlic, green onions, and fresh calamansi it’s the ultimate centerpiece for New Year’s Eve Media Noche, birthdays, and family celebrations! 📍 Costa Madrangca, San Jose de Buenavista, Antique 📞 Order & Inquire Now: 0917 837 5128 ✉️ reservations.costamadrangca@gmail.com",
+    "content": "🍜Bring everyone together with Costa Madrangca’s Sotanghon Guisado in Bilao good for 10–15 pax! Generously topped with tender chicken, crisp veggies, toasted garlic, green onions, and fresh calamansi it’s the ultimate centerpiece for New Year’s Eve Media Noche, birthdays, and family celebrations! 📍 Costa Madrangca, San Jose de Buenavista, Antique 📞 Order & Inquire Now: 0917 837 5128 ✉️ reservations.costamadrangca@gmail.com",
+    "url": "https://www.facebook.com/costa.madrangca.2024/posts/welcome-2027-with-long-life-good-fortune-and-a-loaded-bilao-of-flavor-bring-ever/1194188783159751/",
+    "sourceUrl": "https://www.facebook.com/costa.madrangca.2024/posts/welcome-2027-with-long-life-good-fortune-and-a-loaded-bilao-of-flavor-bring-ever/1194188783159751/",
+    "publishedAt": "2026-12-31T03:26:39+00:00",
+    "date": "2026-12-31T03:26:39+00:00",
+    "timestamp": 1798687599,
+    "source": "Facebook",
+    "category": "san-jose-official",
+    "municipality": "San Jose",
+    "imageUrl": "/images/news/news-f91763f8ac29.jpg",
+    "age_hours": 35.2
   },
   {
     "id": "news-b4b41ec8d87f",
@@ -82,7 +82,7 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-b4b41ec8d87f.jpg",
-    "age_hours": 28.6
+    "age_hours": 37.5
   },
   {
     "id": "news-42d8d9a36995",
@@ -99,6 +99,6 @@
     "category": "san-jose-official",
     "municipality": "San Jose",
     "imageUrl": "/images/news/news-42d8d9a36995.jpg",
-    "age_hours": 41.7
+    "age_hours": 50.7
   }
 ]
